@@ -1,0 +1,15 @@
+# PARAPHRASE — 同义替换表
+
+格式：`原文词 ↔ 题干词`，右侧标注出处。
+
+| 原文 | 题干/改写 | 出处 |
+|---|---|---|
+| less well-known than he deserves | less famous than he should be | 9FD1 T1P1 Q8 |
+| eminent | famous | 9FD1 T1P1 Q9 |
+| predated | earlier than | 9FD1 T1P1 Q2 附近 |
+| deception | lie / falsehood | 9FD1 T2P1 P1–P2 |
+| self-preservation（save their own skins） | self-preservation | 9FD1 T2P1 Q2 |
+| catch deceit | detect a lie | 9FD1 T2P1 Q4 |
+| physical cues | body behavior | 9FD1 T2P1 Q6 |
+| inadmissible in court | can't be used as evidence in a court of law | 9FD1 T2P1 Q7 |
+| consciously control their facial expressions | mask their true feelings | 9FD1 T2P1 Q9 |

@@ -32,6 +32,15 @@ assets/style.css               样式
 
 长期记录放在另一个目录（不进这个仓库）：`learning/READING_PROGRESS.md`、`READING_ERRORS.md`、`PARAPHRASE.md`。
 
+## 两台机器怎么同步
+
+这个仓库同时装三样东西：网站、教练规则（`AGENTS.md`）、学习进度（`learning/`）。换机器不丢上下文靠的是它们，不靠聊天记录。
+
+- 开工前：`git pull --rebase`，然后按 `AGENTS.md` 的顺序读 `learning/STATE.md` → `READING_PROGRESS.md` → `READING_ERRORS.md` → `PARAPHRASE.md`。
+- 收工后：更新 `learning/STATE.md`（写到「下一句该干什么」）和进度记录，`git add -A && git commit -m "..." && git push`。
+- 只在一边改同一文件；两边都改了就先 `git pull --rebase`，冲突在网页文件上时以最新一遍内容为准重生成。
+- 网页内容同步：新篇目加 `passages/xxx.html`，并在 `index.html` 的路线图改状态。
+
 ## 版权
 
 原文与题目版权归原出版方及雅思官方所有。本站仅作个人学习记录，不用于商业分发。
