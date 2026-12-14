@@ -7,7 +7,6 @@
   const voiceSelect = document.getElementById('voice-select');
   const readAllBtn = document.getElementById('read-all');
   const readStopBtn = document.getElementById('read-stop');
-  const sentenceButtons = Array.from(document.querySelectorAll('.speak-btn'));
   const passageEl = document.querySelector('.passage');
   const audioDir = passageEl ? (passageEl.dataset.audioDir || '') : '';
   const naturalMode = Boolean(audioDir);
@@ -25,6 +24,10 @@
   let browserVoices = [];
   let currentAudio = null;
   let runId = 0;
+
+  // 复用同一个 Audio 元素，避免每次点击都重新请求/解码造成卡顿
+  const audioCache = new Map();
+  let preloadGeneration = 0;
 
   function setStatus(text) {
     if (statusEl) statusEl.textContent = text || '';
@@ -58,6 +61,18 @@
     if (!audioDir || !Number.isFinite(groupNumber) || !Number.isFinite(sentenceNumber)) return null;
     const group = String(groupNumber).padStart(2, '0');
     return audioDir + '/' + voiceId + '/g' + group + '-s' + sentenceNumber + '.mp3';
+  }
+
+  function getAudio(url) {
+    let audio = audioCache.get(url);
+    if (!audio) {
+      audio = new Audio();
+      audio.preload = 'auto';
+      audio.src = url;
+      audioCache.set(url, audio);
+      try { audio.load(); } catch (err) { /* ignore */ }
+    }
+    return audio;
   }
 
   function populateVoiceSelect() {
@@ -109,6 +124,7 @@
         selectedBrowserVoice = bestVoice(browserVoices, selectedNaturalVoice.lang);
         stopAll();
         setStatus('已切换声音：' + selectedNaturalVoice.label);
+        preloadAll();
       } else {
         selectedBrowserVoice = browserVoices.find((voice) => voice.name === voiceSelect.value) || null;
         if (selectedBrowserVoice) {
@@ -165,16 +181,16 @@
 
   function stopCurrentAudio() {
     if (!currentAudio) return;
-    currentAudio.onended = null;
-    currentAudio.onerror = null;
+    const audio = currentAudio;
+    currentAudio = null;
+    audio.onended = null;
+    audio.onerror = null;
     try {
-      currentAudio.pause();
-      currentAudio.removeAttribute('src');
-      currentAudio.load();
+      audio.pause();
+      audio.currentTime = 0;
     } catch (err) {
       // ignore
     }
-    currentAudio = null;
   }
 
   function stopAll() {
@@ -203,29 +219,33 @@
     synth.speak(utterance);
   }
 
+  function clearPlaying() {
+    if (!passageEl) return;
+    passageEl.querySelectorAll('.snt.now').forEach((el) => el.classList.remove('now'));
+  }
+
   function playItem(item, token, done) {
     const url = naturalMode ? audioUrl(item.group, item.sentence, selectedNaturalVoice.id) : null;
 
     if (url) {
-      const audio = new Audio(url);
+      const audio = getAudio(url);
       currentAudio = audio;
       let settled = false;
-
-      const clearAudio = () => {
-        if (currentAudio === audio) currentAudio = null;
-      };
 
       const finish = () => {
         if (settled) return;
         settled = true;
-        clearAudio();
+        if (currentAudio === audio) currentAudio = null;
         if (token === runId) done();
       };
 
       const fail = () => {
         if (settled) return;
         settled = true;
-        clearAudio();
+        audio.onended = null;
+        audio.onerror = null;
+        if (currentAudio === audio) currentAudio = null;
+        if (audioCache.get(url) === audio) audioCache.delete(url);
         if (token !== runId) return;
         setStatus('自然语音文件不可用，改用浏览器语音…');
         speakBrowser(item.text, token, done, (err) => {
@@ -235,6 +255,7 @@
 
       audio.onended = finish;
       audio.onerror = fail;
+      try { audio.currentTime = 0; } catch (err) { /* ignore */ }
       const playPromise = audio.play();
       if (playPromise && typeof playPromise.catch === 'function') playPromise.catch(fail);
       return;
@@ -279,8 +300,32 @@
     return items;
   }
 
+  // 预加载当前声音的全部句子，播放时几乎不再等网络
+  function preloadAll() {
+    if (!naturalMode) return;
+    const generation = ++preloadGeneration;
+    const urls = collectPassageItems()
+      .map((item) => audioUrl(item.group, item.sentence, selectedNaturalVoice.id))
+      .filter(Boolean);
+    let index = 0;
+    const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 50));
+    const step = () => {
+      if (generation !== preloadGeneration) return;
+      const started = Date.now();
+      let count = 0;
+      while (index < urls.length && count < 6 && Date.now() - started < 40) {
+        getAudio(urls[index]);
+        index += 1;
+        count += 1;
+      }
+      if (index < urls.length) idle(step, { timeout: 600 });
+    };
+    idle(step, { timeout: 600 });
+  }
+
   function playSequence(items, doneLabel) {
     stopAll();
+    clearPlaying();
     const token = runId;
     if (!items.length) return;
     let index = 0;
@@ -294,10 +339,102 @@
       const item = items[index];
       index += 1;
       setStatus('朗读中：' + item.label);
-      playItem(item, token, () => setTimeout(next, 220));
+      playItem(item, token, next);
     };
 
     next();
+  }
+
+  // 原文里每句独立成块：点句子读这一句，点角标数字连读整组
+  function decoratePassage() {
+    if (!passageEl) return;
+    passageEl.querySelectorAll('.sg').forEach((sg) => {
+      const mark = sg.querySelector('.gmark');
+      const groupNumber = mark ? parseInt(mark.textContent.trim(), 10) : NaN;
+      const clone = sg.cloneNode(true);
+      clone.querySelectorAll('.gmark').forEach((el) => el.remove());
+      const text = clone.textContent.replace(/\s+/g, ' ').trim();
+      const sentences = splitSentences(text);
+      if (!sentences.length) return;
+
+      const frag = document.createDocumentFragment();
+      if (mark && Number.isFinite(groupNumber)) {
+        const playGroup = document.createElement('button');
+        playGroup.type = 'button';
+        playGroup.className = 'gmark gplay';
+        playGroup.textContent = mark.textContent.trim();
+        playGroup.title = '点数字：连读第 ' + groupNumber + ' 组';
+        playGroup.setAttribute('aria-label', '朗读第 ' + groupNumber + ' 组');
+        playGroup.dataset.group = String(groupNumber);
+        frag.appendChild(playGroup);
+      }
+
+      sentences.forEach((sentence, index) => {
+        const span = document.createElement('span');
+        span.className = 'snt';
+        span.textContent = sentence;
+        span.title = '点一下读这一句';
+        span.setAttribute('role', 'button');
+        span.tabIndex = 0;
+        if (Number.isFinite(groupNumber)) span.dataset.group = String(groupNumber);
+        span.dataset.sentence = String(index + 1);
+        frag.appendChild(span);
+        if (index < sentences.length - 1) frag.appendChild(document.createTextNode(' '));
+      });
+
+      sg.replaceChildren(frag);
+    });
+
+    if (passageEl.dataset.speechBound === '1') return;
+    passageEl.dataset.speechBound = '1';
+
+    const activate = (target) => {
+      if (!target) return false;
+      const sentenceEl = target.closest && target.closest('.snt');
+      if (sentenceEl) {
+        const group = parseInt(sentenceEl.dataset.group, 10);
+        const sentence = parseInt(sentenceEl.dataset.sentence, 10);
+        stopAll();
+        clearPlaying();
+        sentenceEl.classList.add('now');
+        const token = runId;
+        setStatus('朗读中：第 ' + (Number.isFinite(group) ? group : '?') + ' 组 · 句 ' + sentence);
+        playItem({ text: sentenceEl.textContent.trim(), group, sentence }, token, () => {
+          clearPlaying();
+          setStatus('这一句读完，可以跟读一遍。');
+        });
+        return true;
+      }
+
+      const groupBtn = target.closest && target.closest('.gplay');
+      if (groupBtn) {
+        const sg = groupBtn.closest('.sg');
+        const group = parseInt(groupBtn.dataset.group, 10);
+        const spans = sg ? Array.from(sg.querySelectorAll('.snt')) : [];
+        const items = spans.map((span, index) => ({
+          text: span.textContent.trim(),
+          label: (Number.isFinite(group) ? '第 ' + group + ' 组' : '') + ' · 句 ' + (index + 1),
+          group,
+          sentence: index + 1,
+        }));
+        playSequence(items, '第 ' + group + ' 组读完');
+        return true;
+      }
+      return false;
+    };
+
+    passageEl.addEventListener('click', (event) => {
+      activate(event.target);
+    });
+
+    passageEl.addEventListener('keydown', (event) => {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      const target = event.target;
+      if (target && (target.classList.contains('snt') || target.classList.contains('gplay'))) {
+        event.preventDefault();
+        activate(target);
+      }
+    });
   }
 
   if (readAllBtn) {
@@ -314,6 +451,7 @@
   if (readStopBtn) {
     readStopBtn.addEventListener('click', () => {
       stopAll();
+      clearPlaying();
       setStatus('已停止');
     });
   }
@@ -361,6 +499,9 @@
       playItem({ text, group: NaN, sentence: NaN }, token, () => setStatus('这一句读完，可以跟读一遍。'));
     });
   });
+
+  decoratePassage();
+  preloadAll();
 
   window.addEventListener('beforeunload', () => {
     stopAll();

@@ -263,6 +263,12 @@ code { font-family: Consolas, "SFMono-Regular", monospace; font-size: 15px; back
 .speech-bar button { padding: 6px 12px; font-size: 14px; }
 .speech-bar select { max-width: 280px; font: inherit; font-size: 13px; color: var(--ink-soft); background: var(--paper-2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
 .speech-status { font-size: 13px; color: var(--ink-soft); }
+.gmark.gplay { border: 0; background: none; padding: 0; cursor: pointer; font-family: var(--sans); font-size: 12px; font-weight: 700; color: var(--accent); line-height: 1; }
+.gmark.gplay:hover { color: #1d4a3e; text-decoration: underline; }
+.passage .sg .snt { cursor: pointer; border-radius: 4px; transition: background .12s; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.passage .sg .snt:hover { background: #eef3ec; }
+.passage .sg .snt.now { background: #d6e7df; }
+.passage .sg .snt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .sentence { margin: 0 0 6px; }
 .speak-btn { padding: 2px 9px; font-size: 12px; margin-right: 8px; vertical-align: 2px; border-radius: 999px; }
 .ipa { font-family: "Segoe UI", "Lucida Grande", "Doulos SIL", sans-serif; font-size: 16px; color: var(--ink-soft); margin: -2px 0 12px; word-break: break-word; }
