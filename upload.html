@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上传与记录 · ReadCoach</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="inner">
+    <span class="brand"><a href="index.html">ReadCoach</a></span>
+    <nav>
+      <a href="index.html">路线图</a>
+      <a href="library.html">资料库</a>
+      <a href="#note">写笔记</a>
+      <a href="#files">传文件</a>
+      <a href="#inbox">已上传</a>
+      <a href="index.html#method">方法</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <h1>上传与记录</h1>
+  <p class="sub">把练习产出的笔记、答案、整理好的文章页或截图保存到本仓库的 <code>inbox/</code> 文件夹。本页需要本地服务（<code>python tools/serve.py</code>）；在 GitHub Pages 上只读，无法写入。</p>
+
+  <div id="notice" class="note" hidden></div>
+
+  <h2 id="note">写一条笔记</h2>
+  <form id="note-form">
+    <div class="form-row">
+      <label for="note-title">标题</label>
+      <input id="note-title" type="text" placeholder="例如：Test 2 P1 第 2 段句组 1" required>
+    </div>
+    <div class="form-row">
+      <label for="note-content">内容</label>
+      <textarea id="note-content" rows="10" placeholder="中文意思、生词、定位句、错因……" required></textarea>
+    </div>
+    <button type="submit">保存到 inbox</button>
+  </form>
+
+  <h2 id="files">上传文件</h2>
+  <p class="sub">支持 Markdown / 文本 / HTML / JSON / CSV / 图片（png、jpg、webp、gif）等，单个文件不超过 10 MB。</p>
+  <form id="file-form">
+    <div class="form-row">
+      <input id="file-input" type="file" multiple
+        accept=".md,.markdown,.txt,.json,.csv,.html,.htm,.css,.js,.svg,.xml,.yaml,.yml,.py,.log,.png,.jpg,.jpeg,.webp,.gif">
+    </div>
+    <button type="submit">上传到 inbox</button>
+  </form>
+
+  <h2 id="inbox">已上传</h2>
+  <div id="inbox-list" class="sub">加载中…</div>
+
+  <h2>发布到 GitHub</h2>
+  <p class="sub">本地保存的文件还在仓库工作区里。要发布到线上：在 GitHub 打开仓库，使用 “Add file → Upload files” 上传，或提交后推送。</p>
+  <p><a class="btn-link" href="https://github.com/shihao-Amber/readcoach" target="_blank" rel="noopener">打开 GitHub 仓库 ↗</a></p>
+  <p class="note">注意：本仓库是公开仓库。上传并推送到 GitHub 后，内容所有人可见；私人记录建议只留在本地，或另建私有仓库。</p>
+
+  <nav class="pill-nav">
+    <a href="index.html">回到路线图</a>
+  </nav>
+
+</div>
+
+<footer class="site">
+  <div class="wrap">ReadCoach · 本地使用</div>
+</footer>
+
+<script>
+const notice = document.getElementById('notice');
+
+function showNotice(message, kind = 'info') {
+  notice.hidden = false;
+  notice.textContent = message;
+  notice.style.borderLeftColor = kind === 'error' ? 'var(--bad)' : 'var(--accent)';
+}
+
+function formatSize(n) {
+  if (n < 1024) return n + ' B';
+  if (n < 1024 * 1024) return (n / 1024).toFixed(1) + ' KB';
+  return (n / 1024 / 1024).toFixed(1) + ' MB';
+}
+
+async function apiJson(url, options) {
+  const res = await fetch(url, options);
+  let data = null;
+  try { data = await res.json(); } catch (e) {}
+  if (!res.ok || !data || data.ok === false) {
+    throw new Error((data && data.error) || ('请求失败（HTTP ' + res.status + '）'));
+  }
+  return data;
+}
+
+async function refreshInbox() {
+  const box = document.getElementById('inbox-list');
+  try {
+    const data = await apiJson('/api/uploads', {cache: 'no-store'});
+    box.replaceChildren();
+    box.classList.remove('sub');
+    if (!data.items.length) {
+      const p = document.createElement('p');
+      p.className = 'sub';
+      p.textContent = '还没有上传内容。';
+      box.appendChild(p);
+      return;
+    }
+    const table = document.createElement('table');
+    table.innerHTML = '<thead><tr><th>文件</th><th>大小</th><th>时间</th></tr></thead><tbody></tbody>';
+    const tbody = table.querySelector('tbody');
+    for (const item of data.items) {
+      const tr = document.createElement('tr');
+      const nameTd = document.createElement('td');
+      const link = document.createElement('a');
+      link.href = item.url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.textContent = item.name;
+      nameTd.appendChild(link);
+      const sizeTd = document.createElement('td');
+      sizeTd.textContent = formatSize(item.size);
+      const timeTd = document.createElement('td');
+      timeTd.textContent = item.modified;
+      tr.append(nameTd, sizeTd, timeTd);
+      tbody.appendChild(tr);
+    }
+    box.appendChild(table);
+  } catch (err) {
+    box.replaceChildren();
+    box.classList.remove('sub');
+    const p = document.createElement('p');
+    p.className = 'note';
+    p.textContent = '读不到 inbox：' + err.message + '。请确认正在使用本地服务（python tools/serve.py），并通过 http://127.0.0.1:8765/upload.html 打开本页。';
+    box.appendChild(p);
+  }
+}
+
+document.getElementById('note-form').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const button = form.querySelector('button');
+  button.disabled = true;
+  try {
+    const data = await apiJson('/api/upload', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({
+        kind: 'note',
+        title: document.getElementById('note-title').value,
+        content: document.getElementById('note-content').value
+      })
+    });
+    showNotice('已保存：' + data.name);
+    form.reset();
+    await refreshInbox();
+  } catch (err) {
+    showNotice('保存失败：' + err.message, 'error');
+  } finally {
+    button.disabled = false;
+  }
+});
+
+function readFile(file) {
+  return new Promise((resolve, reject) => {
+    const isImage = /\.(png|jpe?g|webp|gif)$/i.test(file.name);
+    const reader = new FileReader();
+    reader.onerror = () => reject(new Error('读取失败'));
+    reader.onload = () => {
+      const result = String(reader.result || '');
+      resolve(isImage
+        ? {name: file.name, encoding: 'base64', content: result.split(',')[1] || ''}
+        : {name: file.name, encoding: 'utf8', content: result});
+    };
+    if (isImage) reader.readAsDataURL(file); else reader.readAsText(file, 'utf-8');
+  });
+}
+
+document.getElementById('file-form').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const input = document.getElementById('file-input');
+  const button = event.currentTarget.querySelector('button');
+  const files = Array.from(input.files || []);
+  if (!files.length) {
+    showNotice('先选择文件。', 'error');
+    return;
+  }
+  button.disabled = true;
+  const results = [];
+  try {
+    for (const file of files) {
+      const payload = await readFile(file);
+      payload.kind = 'file';
+      try {
+        const data = await apiJson('/api/upload', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify(payload)
+        });
+        results.push('✓ ' + data.name);
+      } catch (err) {
+        results.push('✗ ' + file.name + '：' + err.message);
+      }
+    }
+    showNotice(results.join('　'));
+    input.value = '';
+    await refreshInbox();
+  } finally {
+    button.disabled = false;
+  }
+});
+
+refreshInbox();
+</script>
+
+</body>
+</html>

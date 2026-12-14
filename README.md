@@ -1,36 +1,42 @@
 # ReadCoach
 
-雅思阅读精读训练台。教材：《9分达人雅思阅读真题还原及解析 1》（王毅 编著，中国对外翻译出版公司，2011）。
+雅思阅读精读训练台。路线图教材：《9分达人雅思阅读真题还原及解析 1》（王毅 编著，中国对外翻译出版公司，2011）；本地资料库另含第 1–7 册扫描版。
 
-纯静态站，无构建步骤：`index.html` + `passages/*.html` + `assets/style.css`，直接由 GitHub Pages 托管。
+纯静态站，无构建步骤：`index.html` + `passages/*.html` + `assets/style.css`，可直接由 GitHub Pages 托管。教练规则（`AGENTS.md`）和学习进度（`learning/`）也在本仓库，换机器靠它们同步。
 
 ## 结构
 
 ```
 index.html                     路线图（21 篇 + 训练闭环 + 错误分类 A–F）
+library.html                   资料库（第 1–7 册 PDF + 封面，仅本机）
+upload.html                    本地记录与上传（写笔记、传文件、看 inbox）
+voice-test.html                四种自然语音试听
+AGENTS.md / CLAUDE.md          教练规则与流程（任何机器上的 agent 先读）
+learning/                      学习状态、进度、错题、同义替换（跨机器同步）
+assets/style.css               样式
+assets/speech.js               网页朗读（优先自然语音 MP3，失败时退回浏览器语音）
+audio/natural/                 逐句自然语音（4 个声音，每句一个 MP3）
 passages/
   how-to-spot-a-liar.html      Test 2 P1 · 心理与行为 · 1–13
   william-gilbert.html         Test 1 P1 · 科学史 · 1–13
-assets/style.css               样式
+tools/serve.py                 本地服务：静态站 + 上传接口（Python 标准库，无依赖）
+tools/natural-audio.cjs        批量生成自然语音的脚本（node-edge-tts）
+tools/tts/package.json         node-edge-tts 依赖清单
+inbox/                         本地上传的笔记和文件（默认不进版本库）
+library/                       原书 PDF 与封面（仅本机，默认不进版本库）
 ```
 
-## 每篇页面的固定栏目
+## 立刻使用
 
-1. 索引表：题号范围、题型组合、答案来源页（原书页 + PDF 页）
-2. 原文：按段排列，段落字母/编号与书一致
-3. 题目：全部题干与选项
-4. 答案与定位：默认折叠，点开才看
-5. 精读进度 / 核心词：随练习推进补充
+直接双击 `index.html` 就能看，不需要起服务器。
 
-## 加一篇新文章
+要用上传功能（把自己的练习笔记、答案、整理好的材料存进仓库），在本目录运行：
 
-1. 在 `passages/` 复制现有页面，改标题、索引表、原文、题目、答案；
-2. 把新页面加进 `index.html` 的「已备料的篇目」卡片和路线图对应行的链接；
-3. 本地直接双击 `index.html` 就能看，不需要起服务器。
+```bash
+python tools/serve.py
+```
 
-## 进度记录
-
-长期记录放在另一个目录（不进这个仓库）：`learning/READING_PROGRESS.md`、`READING_ERRORS.md`、`PARAPHRASE.md`。
+然后打开 <http://127.0.0.1:8765/>，上传页是 <http://127.0.0.1:8765/upload.html>，资料库是 <http://127.0.0.1:8765/library.html>。也可以 `--port 端口` 换端口。
 
 ## 两台机器怎么同步
 
@@ -40,6 +46,57 @@ assets/style.css               样式
 - 收工后：更新 `learning/STATE.md`（写到「下一句该干什么」）和进度记录，`git add -A && git commit -m "..." && git push`。
 - 只在一边改同一文件；两边都改了就先 `git pull --rebase`，冲突在网页文件上时以最新一遍内容为准重生成。
 - 网页内容同步：新篇目加 `passages/xxx.html`，并在 `index.html` 的路线图改状态。
+- `inbox/` 和 `library/` 默认不进版本库：练习笔记留在本机，原书 PDF 太大且有版权；另一台设备需要时单独放一份。
+
+## 资料库（本地原书）
+
+- `library/reading-1.pdf` … `library/reading-7.pdf`：从 Downloads 里的批量下载 zip 解出的《9分达人》阅读 1–7 扫描版，仅保存在本机。
+- 浏览器打开资料库可看封面、年份、套数、页数，并直接在新标签页打开 PDF。
+- PDF 是扫描图片，没有文字层，无法搜索或复制；要转成现有篇目那样的「原文 / 题目 / 答案」网页，需要 OCR 后校对再录入。
+- PDF 与封面体积大、有版权，已在 `.gitignore` 中排除，不会随仓库提交；所以 GitHub Pages 上的资料库页会提示「仅本地使用」。
+
+## 每篇页面的固定栏目
+
+1. 索引表：题号范围、题型组合、答案来源页（原书页 + PDF 页）
+2. 原文：按段排列，段落字母/编号与书一致；原文按句组切分，句首角标数字 = 组号
+3. 题目：全部题干与选项
+4. 答案与定位：默认折叠，点开才看
+5. 精读进度 / 核心词：随练习推进补充
+6. 朗读：原文上方可「逐句朗读全文」，精读进度里每句有单独的 ▶；默认播放自然语音，可在上方切换 Sonia / Ryan / Ava / Andrew
+
+## 自然语音
+
+- 原文朗读默认播放 `audio/natural/<页面>/<voice>/gNN-sK.mp3`，每句一个文件；原文上方可切换 Sonia / Ryan / Ava / Andrew 四个神经语音。
+- 自然语音是微软 Edge 的在线语音生成后保存的本地 MP3；文件缺失时会自动退回浏览器本地语音。
+- 新增文章后要生成语音：`node tools/natural-audio.cjs`（需要 `node-edge-tts`；脚本会自动扫描 `passages/*.html`，并查找 `tools/tts/node_modules` 或 `NODE_PATH`）。如还没有依赖：`cd tools/tts && npm install`。
+- `how-to-spot-a-liar` 与 `william-gilbert` 目前各有 40 / 46 句，四个声音全量生成共 344 个 MP3。
+
+## 每组的学习闭环
+
+1. 给原句 + IPA + 朗读，不先给中文；学习者先跟读、试着自己理解。
+2. 学习者发来中文意思后，指出理解偏差和薄弱点，再给完整解析：翻译、拆句、句式、常用表达、六级/考研/雅思词汇（读音、用法、搭配、词族与词根）、简单表达的高级替换。
+3. 学习者用自己的话复述；确认后进入下一组。
+4. 全文结束后：挑约 10 个关键词/常用观点或表达，写一篇 100–200 词短文，再批改并给升级建议。
+
+## 上传与发布
+
+- 上传页支持写一条 Markdown 笔记，或上传 `.md / .txt / .html / .json / .csv / 图片` 等文件，单文件不超过 10 MB；全部存到本机 `inbox/`。
+- `inbox/` 默认被 `.gitignore` 排除，避免个人练习记录被误推到公开仓库。要发布某个文件：在 GitHub 网页的 “Add file → Upload files” 上传，或把它移到对应目录后正常提交。
+- 仓库是公开的，发布后的内容所有人可见；私人记录建议只留在本地，或另建私有仓库。
+- 上传页依赖本地服务；部署到 GitHub Pages 后该页只作说明，不能写入。
+
+## 加一篇新文章
+
+1. 在 `passages/` 复制现有页面，改标题、索引表、原文、题目、答案；
+2. 原文按句组切成 `<span class="sg"><sup class="gmark">组号</sup>...</span>`，并给 `.passage` 设置 `data-audio-dir`；
+3. 运行 `node tools/natural-audio.cjs --slug=新页面` 生成四个声音的逐句音频；
+4. 把新页面加进 `index.html` 的「已备料的篇目」卡片和路线图对应行的链接；
+5. 更新 `learning/STATE.md` 等进度文件，提交并推送。
+
+## 进度记录
+
+- 跨机器的结构化进度在 `learning/`：`STATE.md`、`READING_PROGRESS.md`、`READING_ERRORS.md`、`PARAPHRASE.md`。
+- 练习中产生的临时笔记/文件通过上传页存到本机 `inbox/`（默认不进版本库）。
 
 ## 版权
 

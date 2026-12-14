@@ -1,0 +1,8 @@
+{
+  "name": "readcoach-natural-audio",
+  "private": true,
+  "description": "Dependencies for tools/natural-audio.cjs",
+  "dependencies": {
+    "node-edge-tts": "1.2.12"
+  }
+}

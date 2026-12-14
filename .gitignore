@@ -1,0 +1,10 @@
+# 本地练习记录/上传文件，默认不进入公开仓库
+inbox/*
+!inbox/.gitkeep
+
+# 原书 PDF（体积大、有版权）与封面，仅本机使用
+library/*.pdf
+library/covers/
+
+# 生成自然语音时安装的 Node 依赖
+tools/tts/node_modules/
