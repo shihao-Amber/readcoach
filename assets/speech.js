@@ -7,6 +7,7 @@
   const voiceSelect = document.getElementById('voice-select');
   const readAllBtn = document.getElementById('read-all');
   const readStopBtn = document.getElementById('read-stop');
+  const sentenceButtons = Array.from(document.querySelectorAll('.speak-btn'));
   const passageEl = document.querySelector('.passage');
   const audioDir = passageEl ? (passageEl.dataset.audioDir || '') : '';
   const naturalMode = Boolean(audioDir);
