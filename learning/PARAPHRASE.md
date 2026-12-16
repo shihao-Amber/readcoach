@@ -33,3 +33,10 @@
 | exactly the same | precisely the same | 9FD1 T2P1 P1 组3 |
 | by other means | otherwise | 9FD1 T2P1 P1 组3 |
 | something they can't get by other means | something otherwise beyond their reach | 9FD1 T2P1 P1 组3 |
+| catch deceit | detect deception | 9FD1 T2P1 P2 组4 |
+| just as important ... as | just as vital ... as | 9FD1 T2P1 P2 组4 |
+| tell a lie and get away with it | lie convincingly and escape detection | 9FD1 T2P1 P2 组4 |
+| a person able to spot falsehood quickly | a person with a keen eye for falsehood | 9FD1 T2P1 P2 组4 |
+| be swindled | be taken in / defrauded | 9FD1 T2P1 P2 组4 |
+| be hoodwinked | be duped | 9FD1 T2P1 P2 组4 |
+| devious spouse | scheming / deceitful spouse | 9FD1 T2P1 P2 组4 |
