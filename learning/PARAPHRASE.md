@@ -19,3 +19,10 @@
 | lead ... away from | lure / draw ... away from | 9FD1 T2P1 P1 组1 |
 | nesting young | nestlings | 9FD1 T2P1 P1 组1 |
 | all living things | every living creature / all organisms | 9FD1 T2P1 P1 组1 |
+| by disguise | by masquerading | 9FD1 T2P1 P1 组2 |
+| adorn themselves with ... | deck themselves out in ... | 9FD1 T2P1 P1 组2 |
+| pretend to be something they are not | pass themselves off as something they are not | 9FD1 T2P1 P1 组2 |
+| escape their enemies | elude / evade their enemies | 9FD1 T2P1 P1 组2 |
+| amply rewards | richly / generously rewards | 9FD1 T2P1 P1 组2 |
+| by allowing ... to survive long enough to ... | by enabling ... to live long enough to ... | 9FD1 T2P1 P1 组2 |
+| mate and reproduce | breed | 9FD1 T2P1 P1 组2 |

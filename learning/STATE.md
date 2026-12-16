@@ -8,18 +8,19 @@
 - 朗读：网页原文按句组标号；默认自然语音（Sonia / Ryan / Ava / Andrew 可切换）
 - 当前阶段：精读（教练先带，边拆边讲），还没到做题
 - 位置：第 1 段（P1）· 句组 2（第 3–4 句）
-- 等待用户：用本组核心词把第 2 组重说一遍（第一版理解已收到，有偏差）
+- 等待用户：看第 2 组解析后改一版复述；确认后进组 3
 - 已给核心词/搭配：spider crab; disguise; adorn; strip; kelp; debris; pretend; escape; enemy; nature; amply; reward; deceiver; allow; survive; mate; reproduce
-- 已指出偏差：disguise=伪装≠误导；adorn=装饰/装扮≠抚养；strips of kelp and other debris=海带条+其他碎屑；mate=交配；reproduce=繁殖；reward=奖赏/回报≠award授予奖项；amply=充分地
+- 已给解析：标准意思、拆句、句式（by + N / by + V-ing 方式；现在分词短语；something [that] they are not 定语从句；allow sb to do；long enough to do；amply reward）、词根词族、高级替换（masquerade as; pass oneself off as; richly reward; breed; evade）
+- 第二版剩余偏差：amply 未译（充分地）；pretend to be something they are not 不是“假装不是自己”；动物用“它们”；by allowing... 语序可更自然
 - 组 1：已完成（用户直接确认“我会了”）
-- 上次更新：2026-12-16
+- 上次更新：2026-12-17
 
 ## 本题精读进度
 
-- P1：组 1 已完成；组 2 第一版已收（有偏差），核心词和重点搭配已给，等用户用这些词重说
+- P1：组 1 已完成；组 2 第二版已收（大体对）；标准意思、拆句和高级替换已给，等用户改一版；确认后进组 3
 - P2–P7：未开始
 - 题目 1–13：未开始
 
 ## 下次开工第一步
 
-等用户用核心词重说组 2 → 给标准意思、偏差和完整解析 → 用户改一版 → 下一组。
+等用户交组 2 改版 → 确认理解无误 → 进入组 3（P1 第 5 句）→ 给组 3 原句 + IPA + 语音。
