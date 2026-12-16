@@ -13,3 +13,9 @@
 | physical cues | body behavior | 9FD1 T2P1 Q6 |
 | inadmissible in court | can't be used as evidence in a court of law | 9FD1 T2P1 Q7 |
 | consciously control their facial expressions | mask their true feelings | 9FD1 T2P1 Q9 |
+| abhor | hate / detest | 9FD1 T2P1 P1 组1 |
+| come naturally to sb | be second nature to sb | 9FD1 T2P1 P1 组1 |
+| feign injury | pretend to be injured / fake an injury | 9FD1 T2P1 P1 组1 |
+| lead ... away from | lure / draw ... away from | 9FD1 T2P1 P1 组1 |
+| nesting young | nestlings | 9FD1 T2P1 P1 组1 |
+| all living things | every living creature / all organisms | 9FD1 T2P1 P1 组1 |
