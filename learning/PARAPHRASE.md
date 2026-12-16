@@ -26,3 +26,10 @@
 | amply rewards | richly / generously rewards | 9FD1 T2P1 P1 组2 |
 | by allowing ... to survive long enough to ... | by enabling ... to live long enough to ... | 9FD1 T2P1 P1 组2 |
 | mate and reproduce | breed | 9FD1 T2P1 P1 组2 |
+| it may come as no surprise to learn that | it should come as little surprise that | 9FD1 T2P1 P1 组3 |
+| are lied to | are deceived | 9FD1 T2P1 P1 组3 |
+| roughly | approximately | 9FD1 T2P1 P1 组3 |
+| untruth | falsehood | 9FD1 T2P1 P1 组3 |
+| exactly the same | precisely the same | 9FD1 T2P1 P1 组3 |
+| by other means | otherwise | 9FD1 T2P1 P1 组3 |
+| something they can't get by other means | something otherwise beyond their reach | 9FD1 T2P1 P1 组3 |
