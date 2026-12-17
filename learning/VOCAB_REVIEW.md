@@ -1,34 +1,23 @@
 # VOCAB_REVIEW — 单词复习星标
 
-> 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。错词要讲清“摸到的边 → 断点 → 正确链接 → 词根/衍生/记忆钩子”。
+> 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
+> 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 
 ## ⭐ 待复习（2026-12-17）
 
-| 单词/短语 | 你摸到的边 | 断点 → 正确链接 | 词根/衍生/记忆钩子 | 出处 |
-|---|---|---|---|---|
-| ⭐ disguise | 装束＝外表、衣着 | 只到“外表”，没到“用外表隐藏身份”；disguise＝伪装、乔装 | dis- + guise /ɡaɪz/（外表、装束）；a disguise；disguised；“换一副外表藏住自己” | P1 组2 |
-| ⭐ adorn | 养育/抚养 | 和 adore（喜爱）/care for（照顾）混了；adorn＝装饰、装扮 | 词根 orn-“装饰” → ornament /ˈɔːrnəmənt/、adornment；decorate / dress up | P1 组2 |
-| ⭐ amply | 充足的 | 摸到 ample（adj. 充足的），但漏了 -ly；amply 是 adv. 充分地、丰厚地 | ample → amply；amplify；amply rewarded＝丰厚地回报 | P1 组2 |
-| ⭐ save one's own skin | 保护某人免受伤害 | 方向对，但丢了“自己”；save one's own skin＝保全自己，免受伤害/惩罚，不是 save face（保面子） | save + own + skin；skin 在这里＝皮/命；“保住自己的皮” | P1 组3 |
-| ⭐ unscrupulous | 不合理的？ | 只抓到 un-；scrupulous 不是“合理”，而是“有道德顾虑的”；unscrupulous＝没有道德顾虑 → 不择手段 | scrupulous /ˈskruːpjələs/；scruple /ˈskruːpəl/ n. 道德顾虑；not honest, willing to do wrong | P2 组4 |
-| ⭐ hoodwinked | 不会 | 可能被 wink“眨眼”带偏；hoodwink＝欺骗、蒙蔽 | hood（头罩）+ wink（闭眼）→ 蒙住眼睛 → 蒙蔽；hoodwink /ˈhʊdwɪŋk/；trick / fool | P2 组4 |
-| ⭐ devious | 偏离的？ | 词根方向对了，但语境里指人“不直、不老实”：devious＝狡猾的、心怀不轨的 | de-（离开）+ via（路）：偏离正路；deviate、deviation；a devious route 曲折的路 | P2 组4 |
-| ⭐ dissemblers | 不仿真的？ | 把 dis- 当“不”、simulate 当“仿真”；dissemble＝掩饰真实感受/假装，dissembler＝伪装者 | dis- + simulare（simulate、similar）；dissemble /dɪˈsembl/；people who hide what they really feel；≈ disguise | P2 组5 |
-| ⭐ telltale signs | 坦白的信号 | 把 tell 记成“坦白”；telltale＝会泄露真相的、告密的；signs＝迹象 | tell + tale（讲出故事/泄露）；telltale /ˈteltel/；signs that give away the truth；a giveaway sign | P2 组5 |
-| ⭐ practically | 大概地 | 被 roughly 带偏；这里 practically＝几乎、差不多，不是“大约”；practically anyone＝almost anyone | practical / practice；“in practice”＝实际上、事实上；virtually / almost | P2 组5 |
+| 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
+|---|---|---|
+| ⭐ disguise /dɪsˈɡaɪz/ | n./v. 伪装、乔装；to hide who you are by changing your appearance | dis-（改变/离开）+ guise /ɡaɪz/（外表、装束）→ 换掉外表 → 伪装；a disguise；disguised。辨析：disguise ≠ mislead（误导）；“装束”只是 outfit。 |
+| ⭐ adorn /əˈdɔːrn/ | v. 装饰、装扮；to decorate or dress up；adorn oneself with... | 词根 orn-“装饰” → ornament /ˈɔːrnəmənt/ 装饰品；adornment。辨析：adorn（装饰）≠ adore（喜爱）；不是“养育”。 |
+| ⭐ amply /ˈæmpli/ | adv. 充分地、丰厚地；fully / generously | ample /ˈæmpl/ adj. 充足的；amplify；amply rewarded＝丰厚地回报。辨析：amply 是副词，ample 才是形容词。 |
+| ⭐ save one's own skin /seɪv wʌnz oʊn skɪn/ | 保全自己，使自己免受伤害/惩罚；to save/protect yourself | save + own + skin（皮/命）；“保住自己的皮”。辨析：save face＝保全面子，不是这个。 |
+| ⭐ unscrupulous /ʌnˈskruːpjələs/ | adj. 不择手段的、没有道德原则的；not honest, willing to do wrong | un-（没有）+ scrupulous（有道德顾虑的）；scruple n. 道德顾虑（本义小石子 → 心里的疙瘩）。辨析：不是“不合理”。 |
+| ⭐ hoodwinked /ˈhʊdwɪŋkt/ | 被蒙骗、被哄骗；tricked / fooled | hood（头罩）+ wink（闭眼）→ 蒙住眼睛 → 蒙蔽；hoodwink v.；辨析：不是“眨眼”。 |
+| ⭐ devious /ˈdiːviəs/ | adj. 狡猾的、不诚实的；tricky and not honest | de-（离开）+ via（路）→ 偏离正路；deviate /ˈdiːvieɪt/ v. 偏离；deviation n. 也可指路“曲折的”。 |
+| ⭐ dissemblers /dɪˈsemblərz/ | n. 伪装者、掩饰真实意图的人；people who hide their true feelings | dis- + simulare（simulate /ˈsɪmjəleɪt/、similar）；dissemble v. 掩饰、假装。辨析：dissemble ≠ disassemble（拆卸）；dis- 不是简单“不”。 |
+| ⭐ telltale signs /ˈteltel saɪnz/ | 明显的、会暴露真相的迹象，蛛丝马迹；obvious signs that reveal the truth | tell + tale（故事）；tell 这里＝泄露/表明（“the signs tell the truth”），不是只“告诉”；tale＝故事。可用 giveaway signs 理解。 |
+| ⭐ practically /ˈpræktɪkli/ | adv. 几乎、差不多；almost | practical / practice；in practice＝实际上、事实上；practically anyone＝almost anyone。辨析：roughly＝大约（数量上），这里 practically 更接近 almost。 |
 
 ## 已通过（2026-12-17）
 
-| 单词/短语 | 你的答案 | 出处 |
-|---|---|---|
-| abhor | 厌恶 | P1 组1 |
-| feign | 假装 | P1 组1 |
-| kelp | 海带 | P1 组2 |
-| debris | 碎片 | P1 组2 |
-| are lied to | 被骗 | P1 组3 |
-| get away with it | 免受惩罚 | P2 组4 |
-| swindled | 被诈骗 | P2 组4 |
-| spouse | 配偶 | P2 组4 |
-| clues | 线索 | P2 组5 |
-| tangled webs | 错综复杂的网络 | P2 组5 |
-| tone of voice | 嗓音的语调 | P2 组5 |
+abhor、feign、kelp、debris、are lied to、get away with it、swindled、spouse、clues、tangled webs、tone of voice
