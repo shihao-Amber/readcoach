@@ -5,20 +5,22 @@
 - 当前篇目：9分达人 1 · Test 2 · Passage 1《How to spot a liar?》
 - 材料：`learning/_source/9FD1_T2P1_How_to_spot_a_liar.md`
 - 网页：`passages/how-to-spot-a-liar.html`
-- 朗读：网页原文按句组标号；默认自然语音（Sonia / Ryan / Ava / Andrew 可切换）
-- 当前阶段：精读完成，进入题目 1–13
-- 位置：全篇 21 个句组已完成
-- 等待用户：提交题目 1–13 答案 + 每题定位句（原文原句）+ 用时 + 卡住题号 + 改过的题号
+- 当前阶段：精读与题目 1–13 已完成（8/13）；篇末写作未开始
+- 位置：全篇 21 个句组完成；题目 1–13 完成
+- 等待用户：下次直接写篇末短文（先概括原文要点，再给个人观点）
 - 流程：2026-12-17 第二版简化（不拆句、不重说、不改版、不给升级；核心词统一用词卡格式；直接给标准翻译和简单表达对照，然后带下一组）
-- 单词复习：`learning/VOCAB_REVIEW.md`（当前 10 个 ⭐；下次复习先考这些，阅读前后均可）
-- 组 1–21：已完成
+- 单词复习：`learning/VOCAB_REVIEW.md`（当前 10 个 ⭐；下次复习先考这些）
+- 题目：1–13 已完成，8/13；B 类同义替换/细节对应最多（Q1、Q7、Q10、Q11），E 类 Q3；3 道 B 类小测用户说跳过
+- 篇末写作（下次任务）：100–200 词英文；**先总结原文要点，再给出自己的观点**，按雅思写作要求。可写题目：`Do you agree that being able to detect a lie is as important as being able to tell a lie successfully?` 至少用以下 10 个表达中的 8 个：deception; come naturally to; survival skill; physical cues; emotional intelligence; facial expressions; telltale signs; mask one's true feelings; lie detector; economical with the truth
 - 上次更新：2026-12-18
 
 ## 本题精读进度
 
-- P1–P7：全部句组（组 1–21）已完成
-- 题目 1–13：等用户提交
+- P1–P7：组 1–21 全部完成
+- 题目 1–13：已完成，8/13
+- 篇末写作：下次进行
+- 路线图：index.html 仍标“进行中”，等篇末写作完成后改“已完成”
 
 ## 下次开工第一步
 
-等用户提交题目 1–13 的答案、每题定位句、用时、卡住题号和改过的题号 → 按固定格式判分并诊断。完成后还有篇末写作输出（约 10 个关键词/表达，写 100–200 词短文）。
+等用户交篇末短文（100–200 词，先概括原文，再给个人观点，用上 8/10 表达）→ 批改并给修改建议 → 本篇完成，更新路线图状态。
