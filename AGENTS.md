@@ -6,7 +6,7 @@
 ## 每次开工前
 
 1. `git pull --rebase`，确保是远端最新。
-2. 按顺序读：`learning/STATE.md` → `learning/READING_PROGRESS.md` → `learning/READING_ERRORS.md` → `learning/PARAPHRASE.md`。
+2. 按顺序读：`learning/STATE.md` → `learning/READING_PROGRESS.md` → `learning/READING_ERRORS.md` → `learning/PARAPHRASE.md` → `learning/VOCAB_REVIEW.md`。
 3. 从 STATE.md 里「等待」的那一步接着干，不要从头再来。
 
 ## 一次练习的流程
@@ -33,6 +33,13 @@
 3. 给纠偏和本组核心词/重点搭配（读音、用法、词族词根）；**用用户已会的简单表达做对照**来建立联系，不再给“高级替换”。
 4. 直接给标准翻译，供用户自己对照；**不做逐句拆句，也不要求用户重说或改版。**
 5. 给完这一组的标准翻译和词汇后，直接附上下一组的原句 + IPA + 语音。
+
+### 单词复习与星标（用户 2026-12-17 补充）
+
+- 开始阅读前先看 `learning/VOCAB_REVIEW.md`，优先考带 ⭐ 的词；只出词，不先给答案。
+- 星标：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。
+- 错词反馈不能只给答案：要说清用户摸到的“近义边”、断点、正确链接，并给词根、衍生词/词族、简单同义表达和一个记忆钩子。
+- 复习后更新 `learning/VOCAB_REVIEW.md`，带 ⭐ 的词排在前面。
 
 ## 网页与朗读
 
