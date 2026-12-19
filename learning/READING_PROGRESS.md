@@ -9,7 +9,7 @@
 - 正确率：8/13（61.5%）
 - 用时：未提供
 - 连续两次错同一类：目前 B 类最多（4 题：Q1、Q7、Q10、Q11）；E 类 Q3
-- 下次从哪开始：继续全篇词汇复习（下一组：high-tech、as such、merely、correspond to、polygraph、respiration、heart rate、skin conductivity、perspire、perspiration）；复习完后再写篇末短文
+- 下次从哪开始：继续全篇词汇复习（下一组：as such、polygraph、respiration、nervous、salts、conduct electricity、sudden leap、indicate、get caught、in turn）；复习完后再写篇末短文
 
 ## 已完成
 
