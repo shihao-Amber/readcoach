@@ -2,11 +2,16 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P4 全部主要词、P5 全部主要词；当前 0 个 ⭐。下一组：fake、conceal、genuinely、sadness、forehead、wrinkle、grief、inner corners of the eyebrows、pulled up、voluntarily。
+> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P5 全部主要词、P6 第16组；当前 4 个 ⭐：conceal、forehead、wrinkle、grief。下一组：conceal、forehead、wrinkle、grief、by contrast、angry scowl、replicate、at will、almost everybody、fewer than。
 
 ## ⭐ 待复习
 
-（目前无带 ⭐ 的词）
+| 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
+|---|---|---|
+| ⭐ conceal /kənˈsiːl/ | v. 隐藏、隐瞒；to hide something | concealment n.；`conceal one's feelings`＝隐藏感情。辨析：conceal 是“隐藏”，不是“揭露”（reveal / disclose）。 |
+| ⭐ forehead /ˈfɔːrhed/ | n. 额头；the part of the face above the eyebrows | fore-（前）+ head；`the forehead wrinkles with grief`＝额头因悲痛而起皱。辨析：不是“面前”（in front of）。 |
+| ⭐ wrinkle /ˈrɪŋkəl/ | v. 起皱纹；n. 皱纹；to make small lines in the skin | wrinkled adj. 有皱纹的；`the forehead wrinkles`＝额头起皱。辨析：wrinkle 是“皱纹”，不是“蒙骗”（deceive）。 |
+| ⭐ grief /ɡriːf/ | n. 悲伤、悲痛；deep sadness | grieve v. 悲痛；grief 常指较深、较持久的悲伤（如失去亲人）；sadness 更宽泛。 |
 
 ## 已通过（2026-12-17）
 
@@ -80,3 +85,7 @@ suggest、countenance、neurological、window to the soul、paralyzed、stroke�
 ## 已通过（2026-12-20，P5 第14–15组）
 
 insincere、written all over the face、spontaneous、notably、consciously、leak through、mask of deception、tend to、show up、break into a smile
+
+## 已通过（2026-12-20，P6 第16组）
+
+fake、genuinely、sadness、inner corners of the eyebrows、pulled up、voluntarily
