@@ -2,11 +2,17 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P5 全部主要词、P6 全部主要词；当前 0 个 ⭐。下一组：on the other hand、one of the easiest、counterfeit、zygomaticus major、extend、cheekbone、corners of the lips、produce、grin、catch。
+> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P6 全部主要词、P7 第19组；当前 5 个 ⭐：one of the easiest、counterfeit、zygomaticus major、grin、catch。下一组：one of the easiest、counterfeit、zygomaticus major、grin、catch、orbicularis oculi、distinctive、crow's-feet、associated with、unmask。
 
 ## ⭐ 待复习
 
-（目前无带 ⭐ 的词）
+| 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
+|---|---|---|
+| ⭐ one of the easiest /wʌn əv ði ˈiːziəst/ | 最容易……之一；among the easiest | 结构：one of + the + 最高级 + 复数名词；`one of the easiest facial expressions`＝最容易伪装的面部表情之一。不能说成“最简单的”（少了“之一”）。 |
+| ⭐ counterfeit /ˈkaʊntərfɪt/ | adj. 伪造的、假装的；v. 伪造、伪装 | counterfeit smile/grin＝假笑；counterfeiter n. 伪造者。辨析：不是“counterfight”；这里是“伪造、伪装”。 |
+| ⭐ zygomaticus major /ˌzaɪɡəˈmætɪkəs ˈmeɪdʒər/ | 颧大肌；the cheek muscle that pulls the corner of the mouth | zygomaticus＝颧肌；major＝大的（与 minor 相对）；不是“主要的这个肌肉”。 |
+| ⭐ grin /ɡrɪn/ | n./v. 咧嘴笑、露齿笑；a broad smile | `to produce a grin`＝露出咧嘴笑；grin from ear to ear＝笑得很开心。辨析：不是“指甲”（nail）。 |
+| ⭐ catch /kætʃ/ | n. 隐藏的问题、圈套；a hidden problem or trick | `there's a catch`＝但这里有个问题；v. 抓住、捕捉是另一义。本文是名词“圈套/难点”，不是“抓住”。 |
 
 ## 已通过（2026-12-17）
 
@@ -92,3 +98,7 @@ conceal、forehead、wrinkle、grief、almost everybody、fewer than
 ## 已通过（2026-12-20，P6 第17–18组）
 
 by contrast、angry scowl、replicate、at will、claims、go up、probably、false、eyebrow movement、lowering
+
+## 已通过（2026-12-20，P7 第19组）
+
+on the other hand、extend、cheekbone、corners of the lips、produce
