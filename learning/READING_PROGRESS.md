@@ -9,7 +9,7 @@
 - 正确率：8/13（61.5%）
 - 用时：未提供
 - 连续两次错同一类：目前 B 类最多（4 题：Q1、Q7、Q10、Q11）；E 类 Q3
-- 下次从哪开始：继续全篇词汇复习（下一组：just as important、tangled webs、facial expressions、telltale signs、lying、recognize、physical cues、naked eye and ear、reliably、secret art of deception）；复习完后再写篇末短文
+- 下次从哪开始：继续全篇词汇复习（下一组：physical cues、secret art of deception、program、get at the truth、analyze、available、proper training、detect、lie detector、researcher）；复习完后再写篇末短文
 
 ## 已完成
 
