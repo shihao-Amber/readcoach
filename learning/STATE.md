@@ -9,7 +9,7 @@
 - 位置：全篇 21 组、题目 1–13、全篇词汇复习均完成
 - 等待用户：篇末写作（先概括原文，再给个人观点；100–200 词；至少用 8/10 表达）
 - 流程：2026-12-17 第二版简化（不拆句、不重说、不改版、不给升级；核心词统一用词卡格式；直接给标准翻译和简单表达对照，然后带下一组）
-- 单词复习：`learning/VOCAB_REVIEW.md`（当前 1 个 ⭐：funny joke；全篇核心词汇复习已完成）
+- 单词复习：`learning/VOCAB_REVIEW.md`（当前 0 个 ⭐；全篇核心词汇复习已完成）
 - 题目：1–13 已完成，8/13；B 类同义替换/细节对应最多（Q1、Q7、Q10、Q11），E 类 Q3；3 道 B 类小测用户说跳过
 - 篇末写作（延期任务）：100–200 词英文；**先总结原文要点，再给出自己的观点**，按雅思写作要求。可写题目：`Do you agree that being able to detect a lie is as important as being able to tell a lie successfully?` 至少用以下 10 个表达中的 8 个：deception; come naturally to; survival skill; physical cues; emotional intelligence; facial expressions; telltale signs; mask one's true feelings; lie detector; economical with the truth
 - 上次更新：2026-12-20
@@ -18,10 +18,10 @@
 
 - P1–P7：组 1–21 全部完成
 - 题目 1–13：已完成，8/13
-- 全篇词汇复习：已完成（剩 1 个 ⭐：funny joke）
+- 全篇词汇复习：已完成（当前 0 个 ⭐）
 - 篇末写作：延期
 - 路线图：index.html 仍标“进行中”，等篇末写作完成后改“已完成”
 
 ## 下次开工第一步
 
-先复习 funny joke，再写篇末短文（100–200 词，先概括原文，再给个人观点，用上 8/10 表达）→ 批改，完成本篇并更新路线图。
+写篇末短文（100–200 词，先概括原文，再给个人观点，用上 8/10 表达）→ 批改，完成本篇并更新路线图。

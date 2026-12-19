@@ -2,13 +2,11 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇核心词汇复习完成（2026-12-20）；当前 1 个 ⭐：funny joke。下一步：篇末写作。
+> 全篇核心词汇复习完成（2026-12-20）；当前 0 个 ⭐。下一步：篇末写作。
 
 ## ⭐ 待复习
 
-| 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
-|---|---|---|
-| ⭐ funny joke /ˈfʌni dʒoʊk/ | 好笑的笑话、好笑的段子；a joke that makes people laugh | joke n. 笑话；v. 开玩笑；joker n. 爱开玩笑的人。辨析：不是“滑稽的鬼脸”（funny face / grimace）。 |
+（目前无带 ⭐ 的词）
 
 ## 已通过（2026-12-17）
 
@@ -113,4 +111,4 @@ crinkle、absence、strained、lowered eyebrows、one reason why、laugh、mobil
 
 ## 已通过（2026-12-20，收尾组）
 
-experiencing、the person being tested、one side of the face、breaks into a smile、actors、politicians、true feelings、television studio、conscious control
+experiencing、the person being tested、one side of the face、breaks into a smile、actors、politicians、true feelings、television studio、conscious control、funny joke
