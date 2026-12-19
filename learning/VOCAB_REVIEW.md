@@ -2,13 +2,13 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P6 全部主要词、P7 全部主要词；当前 1 个 ⭐：experiencing。下一组：experiencing、the person being tested、one side of the face、funny joke、breaks into a smile、actors、politicians、true feelings、television studio、conscious control。
+> 全篇核心词汇复习完成（2026-12-20）；当前 1 个 ⭐：funny joke。下一步：篇末写作。
 
 ## ⭐ 待复习
 
 | 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
 |---|---|---|
-| ⭐ experiencing /ɪkˈspɪriənsɪŋ/ | v. 经历、体验；to go through or feel something | experience n. 经验、经历；v. 经历；`before we're even conscious of experiencing an emotion`＝甚至在意识到自己正在体验某种情绪之前。不是“经验”（experience 作名词）。 |
+| ⭐ funny joke /ˈfʌni dʒoʊk/ | 好笑的笑话、好笑的段子；a joke that makes people laugh | joke n. 笑话；v. 开玩笑；joker n. 爱开玩笑的人。辨析：不是“滑稽的鬼脸”（funny face / grimace）。 |
 
 ## 已通过（2026-12-17）
 
@@ -110,3 +110,7 @@ orbicularis oculi、genuine、affects、not only ... but also、controlled、mov
 ## 已通过（2026-12-20，P7 第20–21组）
 
 crinkle、absence、strained、lowered eyebrows、one reason why、laugh、mobile、raised、conscious
+
+## 已通过（2026-12-20，收尾组）
+
+experiencing、the person being tested、one side of the face、breaks into a smile、actors、politicians、true feelings、television studio、conscious control
