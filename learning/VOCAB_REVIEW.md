@@ -2,16 +2,16 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P5 全部主要词、P6 第16组；当前 4 个 ⭐：conceal、forehead、wrinkle、grief。下一组：conceal、forehead、wrinkle、grief、by contrast、angry scowl、replicate、at will、almost everybody、fewer than。
+> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P5 全部主要词、P6 第16–17组；当前 4 个 ⭐：by contrast、angry scowl、replicate、at will。下一组：by contrast、angry scowl、replicate、at will、claims、go up、probably、false、eyebrow movement、lowering。
 
 ## ⭐ 待复习
 
 | 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
 |---|---|---|
-| ⭐ conceal /kənˈsiːl/ | v. 隐藏、隐瞒；to hide something | concealment n.；`conceal one's feelings`＝隐藏感情。辨析：conceal 是“隐藏”，不是“揭露”（reveal / disclose）。 |
-| ⭐ forehead /ˈfɔːrhed/ | n. 额头；the part of the face above the eyebrows | fore-（前）+ head；`the forehead wrinkles with grief`＝额头因悲痛而起皱。辨析：不是“面前”（in front of）。 |
-| ⭐ wrinkle /ˈrɪŋkəl/ | v. 起皱纹；n. 皱纹；to make small lines in the skin | wrinkled adj. 有皱纹的；`the forehead wrinkles`＝额头起皱。辨析：wrinkle 是“皱纹”，不是“蒙骗”（deceive）。 |
-| ⭐ grief /ɡriːf/ | n. 悲伤、悲痛；deep sadness | grieve v. 悲痛；grief 常指较深、较持久的悲伤（如失去亲人）；sadness 更宽泛。 |
+| ⭐ by contrast /baɪ ˈkɒntræst/ | 相比之下、对比之下；used to compare two different things | contrast n./v. 对比；by contrast＝compared with something else。辨析：不是“相反地”（on the contrary）；by contrast 是“对比之下”。 |
+| ⭐ angry scowl /ˈæŋɡri skaʊl/ | 愤怒的怒容、皱眉；an angry expression with lowered eyebrows | scowl n./v. 怒容、皱眉、板脸；`the lowering of the eyebrows associated with an angry scowl`＝与愤怒皱眉相关的眉毛下压。 |
+| ⭐ replicate /ˈreplɪkeɪt/ | v. 复制、重复、再现；to copy or reproduce something | replication n.；replica n. 复制品；`can be replicated at will`＝可以被随意复制/做出。 |
+| ⭐ at will /æt wɪl/ | 随意地、任意地；whenever or just as one wishes | will 这里是“意愿、意志”；at will＝随意地、随时。辨析：不是“如愿”（as one wishes successfully）。 |
 
 ## 已通过（2026-12-17）
 
@@ -89,3 +89,7 @@ insincere、written all over the face、spontaneous、notably、consciously、le
 ## 已通过（2026-12-20，P6 第16组）
 
 fake、genuinely、sadness、inner corners of the eyebrows、pulled up、voluntarily
+
+## 已通过（2026-12-20，P6 第17组）
+
+conceal、forehead、wrinkle、grief、almost everybody、fewer than
