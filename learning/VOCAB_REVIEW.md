@@ -2,13 +2,15 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P6 全部主要词、P7 第19–20组大部分；当前 1 个 ⭐：orbicularis oculi。下一组：orbicularis oculi、genuine、affects、not only ... but also、crinkle、controlled、movement、absence、strained、stiff。
+> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P6 全部主要词、P7 第19–20组；当前 3 个 ⭐：crinkle、absence、strained。下一组：crinkle、absence、strained、lowered eyebrows、one reason why、laugh、mobile、raised、conscious、experiencing。
 
 ## ⭐ 待复习
 
 | 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
 |---|---|---|
-| ⭐ orbicularis oculi /ˌɔːrbɪkjəˈleərɪs ˈɑːkjʊlaɪ/ | n. 眼轮匝肌；the ring-shaped muscle around the eye | orbicularis＝环状的（orbicular）；oculi＝眼的（oculus）。它参与眯眼和形成鱼尾纹。 |
+| ⭐ crinkle /ˈkrɪŋkəl/ | v. 起皱、皱起；n. 皱纹；to make small folds or lines | `the eyes crinkle`＝眼角起皱、眯起来；crinkled adj. 有皱纹的。和 wrinkle 都可指皱纹，但 crinkle 更强调“皱起来、起褶”。 |
+| ⭐ absence /ˈæbsəns/ | n. 缺乏、不存在；the state of being without something | absent adj. 缺席的；absence of...＝缺少……；`the absence of lowered eyebrows`＝没有压低眉毛。辨析：不是“缺席”（attendance absence）。 |
+| ⭐ strained /streɪnd/ | adj. 勉强的、紧张的、不自然的；not relaxed or natural | strain n./v. 拉紧、压力；a strained smile＝勉强的笑；`false smiles look so strained and stiff`＝假笑看起来如此勉强、僵硬。辨析：不是“加重的/强化的”（intensified/strengthened）。 |
 
 ## 已通过（2026-12-17）
 
@@ -102,3 +104,7 @@ on the other hand、extend、cheekbone、corners of the lips、produce
 ## 已通过（2026-12-20，P7 第19–20组）
 
 one of the easiest、counterfeit、zygomaticus major、grin、catch、distinctive、crow's-feet、associated with、unmask
+
+## 已通过（2026-12-20，P7 第20组）
+
+orbicularis oculi、genuine、affects、not only ... but also、controlled、movement、stiff
