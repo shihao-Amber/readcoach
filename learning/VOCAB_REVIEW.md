@@ -2,16 +2,11 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P5 全部主要词、P6 第16–17组；当前 4 个 ⭐：by contrast、angry scowl、replicate、at will。下一组：by contrast、angry scowl、replicate、at will、claims、go up、probably、false、eyebrow movement、lowering。
+> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P5 全部主要词、P6 全部主要词；当前 0 个 ⭐。下一组：on the other hand、one of the easiest、counterfeit、zygomaticus major、extend、cheekbone、corners of the lips、produce、grin、catch。
 
 ## ⭐ 待复习
 
-| 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
-|---|---|---|
-| ⭐ by contrast /baɪ ˈkɒntræst/ | 相比之下、对比之下；used to compare two different things | contrast n./v. 对比；by contrast＝compared with something else。辨析：不是“相反地”（on the contrary）；by contrast 是“对比之下”。 |
-| ⭐ angry scowl /ˈæŋɡri skaʊl/ | 愤怒的怒容、皱眉；an angry expression with lowered eyebrows | scowl n./v. 怒容、皱眉、板脸；`the lowering of the eyebrows associated with an angry scowl`＝与愤怒皱眉相关的眉毛下压。 |
-| ⭐ replicate /ˈreplɪkeɪt/ | v. 复制、重复、再现；to copy or reproduce something | replication n.；replica n. 复制品；`can be replicated at will`＝可以被随意复制/做出。 |
-| ⭐ at will /æt wɪl/ | 随意地、任意地；whenever or just as one wishes | will 这里是“意愿、意志”；at will＝随意地、随时。辨析：不是“如愿”（as one wishes successfully）。 |
+（目前无带 ⭐ 的词）
 
 ## 已通过（2026-12-17）
 
@@ -93,3 +88,7 @@ fake、genuinely、sadness、inner corners of the eyebrows、pulled up、volunta
 ## 已通过（2026-12-20，P6 第17组）
 
 conceal、forehead、wrinkle、grief、almost everybody、fewer than
+
+## 已通过（2026-12-20，P6 第17–18组）
+
+by contrast、angry scowl、replicate、at will、claims、go up、probably、false、eyebrow movement、lowering
