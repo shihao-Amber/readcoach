@@ -2,13 +2,15 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1 核心词组、混合组、P1 第2组补完组、P1 第3组词族群、P2 第4组大部分、P2 第5组大部分、P2 第6组大部分；当前 1 个 ⭐：lie detector。下一组：lie detector、in order to、work best、successful、accurately、assess、emotional states、emotional intelligence、essential、professor。
+> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1 核心词组、混合组、P1 第2组补完组、P1 第3组词族群、P2 全部主要组；当前 3 个 ⭐：accurately、assess、emotional states。下一组：accurately、assess、emotional states、stress、conflict、watch out for、actually、liar、truth、between ... and ...。
 
 ## ⭐ 待复习
 
 | 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
 |---|---|---|
-| ⭐ lie detector /ˈlaɪ dɪˌtektər/ | n. 测谎仪；a machine that tries to detect lying by measuring body signals | lie + detect（发现、检测）+ -or（器物）；detect v.；detection n.；detector n. 探测器。正式同义词 polygraph /ˈpɒlɪɡrɑːf/。辨析：lie detector 是仪器；a liar 是说谎者。 |
+| ⭐ accurately /ˈækjərətli/ | adv. 准确地、精确地；in an accurate way | accurate adj. 精确的、准确的；accuracy n. 准确度。辨析：accurately 是副词，不能只写“精确的”（形容词）。 |
+| ⭐ assess /əˈses/ | v. 评估、判断；to judge or evaluate | assessment n. 评估；辨析：assess /əˈses/ ≠ access /ˈækses/（进入、使用权）；也不是 configure（配置）。 |
+| ⭐ emotional states /ɪˈmoʊʃənəl steɪts/ | 情绪状态；the conditions of feeling at a particular time | emotional adj. 情绪的；state n. 状态（不是“等级” level）。 |
 
 ## 已通过（2026-12-17）
 
@@ -50,3 +52,7 @@ just as important、tangled webs、facial expressions、telltale signs、lying�
 ## 已通过（2026-12-20，P2 第6组）
 
 physical cues、secret art of deception、program、get at the truth、analyze、available、proper training、detect、researcher
+
+## 已通过（2026-12-20，P3 第7组）
+
+lie detector、in order to、work best、successful、emotional intelligence、essential、professor
