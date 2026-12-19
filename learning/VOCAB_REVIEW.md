@@ -2,11 +2,20 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇核心词汇复习完成（2026-12-20）；当前 0 个 ⭐。下一步：篇末写作。
+> 全篇核心词汇复习完成（2026-12-20）；当前 0 个 ⭐。另设“沉淀词”：反复认错/认不出的长期易错词，即使后来答对、摘星也继续保留；下一次复习先考 ⭐，再抽考沉淀词。当前沉淀词：absence、strained、insincere、catch。下一步：篇末写作。
 
 ## ⭐ 待复习
 
 （目前无带 ⭐ 的词）
+
+## 沉淀词（长期易错，不随 ⭐ 清除）
+
+| 单词 / 音标 | 正确意思 / 简单英文解释 | 为什么容易错 |
+|---|---|---|
+| absence /ˈæbsəns/ | n. 缺乏、不存在；the state of being without something | 反复译成“缺席/缺陷”；`the absence of lowered eyebrows` 是“没有压低眉毛”。 |
+| strained /streɪnd/ | adj. 勉强的、紧张的、不自然的；not relaxed or natural | 反复误记成“明显/加重”；a strained smile＝勉强的笑。 |
+| insincere /ˌɪnsɪnˈsɪr/ | adj. 不真诚的、不诚实的；not honest or genuine in feeling | 反复误记成“纯洁/天真/不真实”；in-（不）+ sincere（真诚的）。 |
+| catch /kætʃ/ | n. 隐藏的问题、圈套；a hidden problem or trick | 只记住“抓住”；`there's a catch`＝但这里有个问题。 |
 
 ## 已通过（2026-12-17）
 
