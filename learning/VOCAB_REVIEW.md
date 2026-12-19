@@ -2,15 +2,11 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P4 全部主要词、P5 第12–13组部分；当前 3 个 ⭐：insincere、written all over the face、spontaneous。下一组：insincere、written all over the face、spontaneous、notably、consciously、leak through、mask of deception、tend to、show up、break into a smile。
+> 全篇词汇复习进行中：2026-12-20 已完成星标组、P1–P4 全部主要词、P5 全部主要词；当前 0 个 ⭐。下一组：fake、conceal、genuinely、sadness、forehead、wrinkle、grief、inner corners of the eyebrows、pulled up、voluntarily。
 
 ## ⭐ 待复习
 
-| 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
-|---|---|---|
-| ⭐ insincere /ˌɪnsɪnˈsɪr/ | adj. 不真诚的、不诚实的；not honest or genuine in feeling | in-（不）+ sincere（真诚的）；insincerity n.。辨析：不是“不纯洁的”（impure）。 |
-| ⭐ written all over the face | 清楚地写在脸上、脸上明显表现出来；obvious from someone's expression | `Those clues are written all over the face`＝那些线索都写在脸上；不是“记录下脸上的一切”。 |
-| ⭐ spontaneous /spɑːnˈteɪniəs/ | adj. 自发的、自然的、即兴的；happening naturally, not planned | spontaneously adv. 自发地；spontaneity n. 自发性。`breaks into a full and spontaneous smile`＝绽开完全自然、发自内心的笑容。 |
+（目前无带 ⭐ 的词）
 
 ## 已通过（2026-12-17）
 
@@ -80,3 +76,7 @@ interpret、clusters、nonverbal、musculature、genuine、pathway
 ## 已通过（2026-12-20，P5 第12–13组）
 
 suggest、countenance、neurological、window to the soul、paralyzed、stroke、deliberately
+
+## 已通过（2026-12-20，P5 第14–15组）
+
+insincere、written all over the face、spontaneous、notably、consciously、leak through、mask of deception、tend to、show up、break into a smile
