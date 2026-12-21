@@ -4,12 +4,12 @@
 
 ## 当前
 
-- 当前篇目：待确认下一篇（建议：Test 1 · Passage 1《William Gilbert and Magnetism》）
-- 阶段：上一篇阅读与题目已完成；篇末写作统一延后
+- 当前篇目：Test 1 · Passage 1《William Gilbert and Magnetism》
+- 阶段：精读，A 段第 1 组（第 1–2 句已发出）
 - 正确率：—
 - 用时：—
 - 连续两次错同一类：—
-- 下次从哪开始：等用户确认 William Gilbert 的索引表；确认后从第 1 组开始
+- 下次从哪开始：等用户交第 1 组的中文理解
 
 ## 已完成
 
