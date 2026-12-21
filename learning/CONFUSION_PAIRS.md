@@ -1,0 +1,27 @@
+# CONFUSION_PAIRS — 易混词对比
+
+> 用户 2026-12-21 要求：当他译错一个词时，先根据错误译文反推可能混淆的词（形近、音近、同根、前缀），明确说出猜测，再把两者并列比较，帮助真正记牢；不是旧的“接近意思/缺了什么”复盘表。
+
+## 1. conduct ↔ produce
+
+用户把 `conducted` 译成“生产”，很可能混了 `produce`。
+
+| 词 | IPA | 词根/构成 | 意思 | 搭配 |
+|---|---|---|---|---|
+| conduct | /kənˈdʌkt/ | con-（一起）+ ducere（引导） | 进行、实施、引导 | conduct experiments＝做实验；conduct research＝进行研究 |
+| produce | /prəˈduːs/ | pro-（向前）+ ducere（引导） | 生产、产生 | produce goods＝生产商品；produce a result＝产生结果 |
+
+两词同源：`-duce/-duct-` 都来自“lead（引导）”；前缀不同，意思就分开。`conducted experiments` 不是“生产实验”，而是“进行了实验”。
+
+## 2. genius ↔ genuine ↔ ingenious ↔ ingenuous
+
+用户把 `ingenious` 译成“不真实”，很可能把 `genuine`（真实）和 `genius`（天才）混在一起，又把 `in-` 误当成否定前缀。
+
+| 词 | IPA | 意思 | 辨析 |
+|---|---|---|---|
+| genius | /ˈdʒiːniəs/ | n. 天才 | 不是“真实”；“真实”是 genuine。 |
+| genuine | /ˈdʒenjuɪn/ | adj. 真实的、真正的 | 强调“真的、不是假的”。 |
+| ingenious | /ɪnˈdʒiːnjəs/ | adj. 巧妙的、有独创性的 | 词源是拉丁语 ingenium（天赋、才智），**不是 in- + genuine**；ingenious experiments＝巧妙的实验。 |
+| ingenuous | /ɪnˈdʒenjuəs/ | adj. 天真的、坦率的 | 较少见；disingenuous＝不真诚的。 |
+
+**结论**：`genius` 是“天才”；`genuine` 是“真实的”；`ingenious` 是“巧妙的”，不是“不真实”。
