@@ -10,6 +10,7 @@
 - 等待用户：先听/跟读第 6 组，再用中文说出这两句在讲什么（标出卡住的词/结构）
 - 上一篇：How to spot a liar? 阅读、题目、词汇复习已完成（8/13）；篇末写作统一延后，已登记到 `learning/WRITING_PENDING.md`
 - 单词复习：`learning/VOCAB_REVIEW.md`（当前 0 个 ⭐；沉淀词 56 个；按“错一次/答非所问/问号”保留）
+- 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London；等用户安排专门时间）
 - 路线图：William Gilbert 进行中（#21）；路线图第 2 篇 2003 年酷夏尚未备料
 - 上次更新：2026-12-21
 

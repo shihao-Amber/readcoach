@@ -6,7 +6,7 @@
 ## 每次开工前
 
 1. `git pull --rebase`，确保是远端最新。
-2. 按顺序读：`learning/STATE.md` → `learning/READING_PROGRESS.md` → `learning/READING_ERRORS.md` → `learning/PARAPHRASE.md` → `learning/VOCAB_REVIEW.md` → `learning/WRITING_PENDING.md`。
+2. 按顺序读：`learning/STATE.md` → `learning/READING_PROGRESS.md` → `learning/READING_ERRORS.md` → `learning/PARAPHRASE.md` → `learning/VOCAB_REVIEW.md` → `learning/PRONUNCIATION_REVIEW.md` → `learning/WRITING_PENDING.md`。
 3. 从 STATE.md 里「等待」的那一步接着干，不要从头再来。
 
 ## 一次练习的流程
@@ -43,6 +43,7 @@
 - ⭐ 与沉淀词分开：⭐ 是当前待复习队列，答对就摘；只要答错一次、答得风马牛不相及或打了问号（含曾带 ⭐ 的词），就进入“沉淀词”长期清单，即使后来答对、摘 ⭐ 也保留，之后间隔抽考。
 - 错词和平时的核心词都用同一词卡格式：单词 + 音标 + 正确意思，再给简单英文解释、词根、衍生词/词族、记忆钩子；必要处做简短辨析（拆词、近义区分）。不列“你原本接近的意思/缺了什么”复盘表。
 - 复习后更新 `learning/VOCAB_REVIEW.md`，带 ⭐ 的词排在前面。
+- 发音专项：用户指出某个词音标/发音掌握不好、或看音标后才发现自己读错，随时记入 `learning/PRONUNCIATION_REVIEW.md`；与 ⭐/沉淀词分开，等用户安排专门时间集中复习，不挤占正常阅读。
 
 ## 网页与朗读
 
