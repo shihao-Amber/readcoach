@@ -10,6 +10,11 @@
 | and | 强读 /ænd/；弱读 /ənd/（很快时 /ən/） | 连读中通常弱读；`and eventually` 常读 /ənd ɪˈventʃuəli/。 | William Gilbert，第 5 组 |
 | eventually | /ɪˈventʃuəli/ | 第二音节 ven 重读；`t + u` 常读成 /tʃu/；不要读成 e-VENT-ually 或 event-ually。 | William Gilbert，第 5 组 |
 | London | /ˈlʌndən/ | 第一音节 /lʌn/，元音是 /ʌ/（像 cup）；第二音节弱读 /dən/。 | William Gilbert，第 5 组 |
+| was | 强读 UK /wɒz/、US /wʌz/；弱读 /wəz/ | 句中通常弱读；`He was a...` 常读 /hi wəz ə/。注意 strong form 才有 /ɒ/ 或 /ʌ/。 | William Gilbert，第 6 组 |
+| election | /ɪˈlekʃən/ | 重音在第二音节 lek；不要读成 e-LEK-tion 以外的位置。 | William Gilbert，第 6 组 |
+| president | /ˈprezɪdənt/ | 重音在第一音节 prez；后面的 i 弱读；不是 presi-DENT。 | William Gilbert，第 6 组 |
+| royal | /ˈrɔɪəl/ | 两音节：roy /rɔɪ/ + al /əl/；不是 loyal /ˈlɔɪəl/（忠诚的）。 | William Gilbert，第 6 组 |
+| society | /səˈsaɪəti/ | 重音在第二音节 saɪ；/sə-ˈsaɪ-ə-ti/；别读成 SO-society。 | William Gilbert，第 6 组 |
 
 ## 已复习
 
