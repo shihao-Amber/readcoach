@@ -6,7 +6,7 @@
 ## 每次开工前
 
 1. `git pull --rebase`，确保是远端最新。
-2. 按顺序读：`learning/STATE.md` → `learning/READING_PROGRESS.md` → `learning/READING_ERRORS.md` → `learning/PARAPHRASE.md` → `learning/VOCAB_REVIEW.md`。
+2. 按顺序读：`learning/STATE.md` → `learning/READING_PROGRESS.md` → `learning/READING_ERRORS.md` → `learning/PARAPHRASE.md` → `learning/VOCAB_REVIEW.md` → `learning/WRITING_PENDING.md`。
 3. 从 STATE.md 里「等待」的那一步接着干，不要从头再来。
 
 ## 一次练习的流程
@@ -25,7 +25,7 @@
   6. 下一步：具体动作，不许写「多练」「多读」
 - 修正：针对错得最多的那一类，当场出 3 道同类型小题（同篇原文改造或新造句子），做完再判。
 - 再输出：每段一句中文概括 + 用文中一个论证方式/表达去说另一件事，替换掉用户旧的低级表达。
-- 篇末写作输出：全文和题目结束后，从文中挑约 10 个关键词/常用观点或表达，让用户写一篇 100–200 词短文；按用户要求，**先概括原文要点，再给出自己的观点**，按雅思写作要求来；教练批改并给修改建议。
+- 篇末写作（统一延后）：用户 2026-12-21 决定不按篇写篇末写作；每篇读完后把该篇写作任务登记到 `learning/WRITING_PENDING.md`（约 10 个关键词/常用观点或表达），然后直接进入下一篇。等用户以后统一安排时再集中写、批改；形式仍为 100–200 词、先概括原文要点再给个人观点、按雅思写作要求。
 
 ### 每组精读的固定动作（2026-12-17 第二版简化）
 
@@ -62,6 +62,7 @@ A 定位失败 · B 同义替换没认出 · C 长句结构误读 · D 逻辑关
 - `learning/READING_ERRORS.md`：按 A–F 累加，每条写明「我的定位句 → 正确位置」。
 - `learning/PARAPHRASE.md`：一行一组同义替换，标注出自哪一篇。
 - `learning/STATE.md`：现在进行到哪一段、哪个句组、等用户交什么。
+- `learning/WRITING_PENDING.md`：每篇读完后登记写作任务（先不写）；用户以后统一安排时集中处理。
 - 网页同步：在 `index.html` 改路线图状态（待开始 / 精读中 / 已完成），新增篇目就加 `passages/xxx.html` 并在卡片区挂链接；按 README 给新篇目加句组角标并生成自然语音。
 
 ## 规矩
