@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>William Gilbert and Magnetism · Test 1 Passage 1 · ReadCoach</title>
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=20261221">
 </head>
 <body>
 
@@ -42,6 +42,12 @@
     <button type="button" id="read-all">▶ 逐句朗读全文</button>
     <button type="button" id="read-stop">■ 停止</button>
     <select id="voice-select" aria-label="朗读声音"></select>
+    <select id="font-size-select" aria-label="字体大小">
+      <option value="0.88">字号：小</option>
+      <option value="1" selected>字号：中</option>
+      <option value="1.15">字号：大</option>
+      <option value="1.3">字号：特大</option>
+    </select>
     <span class="speech-status" id="speech-status"></span>
   </div>
   <p class="legend">句首角标数字 = 句组编号；点数字连读整组，点句子单独读那一句。我们说到「第 N 组」时，就是这里原文中的第 N 组。</p>
@@ -174,6 +180,6 @@
   <div class="wrap">ReadCoach · GitHub Pages</div>
 </footer>
 
-<script src="../assets/speech.js" defer></script>
+<script src="../assets/speech.js?v=20261221" defer></script>
 </body>
 </html>

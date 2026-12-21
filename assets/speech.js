@@ -7,6 +7,7 @@
   const voiceSelect = document.getElementById('voice-select');
   const readAllBtn = document.getElementById('read-all');
   const readStopBtn = document.getElementById('read-stop');
+  const fontSizeSelect = document.getElementById('font-size-select');
   const sentenceButtons = Array.from(document.querySelectorAll('.speak-btn'));
   const passageEl = document.querySelector('.passage');
   const audioDir = passageEl ? (passageEl.dataset.audioDir || '') : '';
@@ -32,6 +33,25 @@
 
   function setStatus(text) {
     if (statusEl) statusEl.textContent = text || '';
+  }
+
+  function applyReadingScale(value) {
+    const scale = Number(value);
+    if (!Number.isFinite(scale) || scale <= 0) return;
+    document.documentElement.style.setProperty('--reading-scale', String(scale));
+  }
+
+  function initReadingScale() {
+    if (!fontSizeSelect) return;
+    const saved = localStorage.getItem('readcoach-reading-scale');
+    if (saved && Array.from(fontSizeSelect.options).some((option) => option.value === saved)) {
+      fontSizeSelect.value = saved;
+    }
+    applyReadingScale(fontSizeSelect.value || '1');
+    fontSizeSelect.addEventListener('change', () => {
+      applyReadingScale(fontSizeSelect.value);
+      localStorage.setItem('readcoach-reading-scale', fontSizeSelect.value);
+    });
   }
 
   function englishVoices() {
@@ -501,6 +521,7 @@
     });
   });
 
+  initReadingScale();
   decoratePassage();
   preloadAll();
 
