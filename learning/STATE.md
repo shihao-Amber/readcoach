@@ -6,8 +6,8 @@
 - 材料：`learning/_source/9FD1_T1P1_William_Gilbert.md`
 - 网页：`passages/william-gilbert.html`
 - 当前阶段：精读（教练先带）
-- 位置：C 段 · 第 7 组（第 3–4 句）
-- 等待用户：先听/跟读第 7 组，再用中文说出这两句在讲什么（标出卡住的词/结构）
+- 位置：C 段 · 第 8 组（第 5 句）
+- 等待用户：先听/跟读第 8 组，再用中文说出这句在讲什么（标出卡住的词/结构）
 - 上一篇：How to spot a liar? 阅读、题目、词汇复习已完成（8/13）；篇末写作统一延后，已登记到 `learning/WRITING_PENDING.md`
 - 单词复习：`learning/VOCAB_REVIEW.md`（当前 0 个 ⭐；沉淀词 56 个；按“错一次/答非所问/问号”保留）
 - 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London、was、election、president、royal、society；等用户安排专门时间）
@@ -18,11 +18,11 @@
 
 - A 段：第 1–3 组已完成
 - B 段：第 4–5 组已完成
-- C 段：第 6 组已完成；第 7 组已发出（等待中文理解）
+- C 段：第 6–7 组已完成；第 8 组已发出（等待中文理解）
 - D–G 段：未开始
 - 题目 1–13：未开始
 - 篇末写作：统一延后；本篇读完后登记 WRITING_PENDING
 
 ## 下次开工第一步
 
-等用户交第 7 组中文理解 → 纠偏 + 核心词卡 + 标准翻译 → 第 8 组原句 + IPA；语音由用户在网页点（不按篇写篇末写作）。
+等用户交第 8 组中文理解 → 纠偏 + 核心词卡 + 标准翻译 → 第 9 组原句 + IPA；语音由用户在网页点（不按篇写篇末写作）。
