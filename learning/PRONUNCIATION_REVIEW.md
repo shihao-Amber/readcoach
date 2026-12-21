@@ -15,6 +15,11 @@
 | president | /ˈprezɪdənt/ | 重音在第一音节 prez；后面的 i 弱读；不是 presi-DENT。 | William Gilbert，第 6 组 |
 | royal | /ˈrɔɪəl/ | 两音节：roy /rɔɪ/ + al /əl/；不是 loyal /ˈlɔɪəl/（忠诚的）。 | William Gilbert，第 6 组 |
 | society | /səˈsaɪəti/ | 重音在第二音节 saɪ；/sə-ˈsaɪ-ə-ti/；别读成 SO-society。 | William Gilbert，第 6 组 |
+| pole | UK /pəʊl/；US /poʊl/ | 单音节，和 poll 同音；不是 /pɔɪl/。 | William Gilbert，第 11 组 |
+| Columbus | /kəˈlʌmbəs/ | 重音在第二音节 lum；不是 Colombia /kəˈlʌmbiə/（哥伦比亚）。 | William Gilbert，第 11 组 |
+| Odyssey | UK /ˈɒdɪsi/；US /ˈɑːdəsi/ | 重音在第一音节；指的是史诗《奥德赛》，不是 Odysseus /əˈdɪsiəs/（奥德修斯）。 | William Gilbert，第 11 组 |
+| approach | UK /əˈprəʊtʃ/；US /əˈproʊtʃ/ | 重音在第二音节；意思是“靠近”，不是 arrive（到达）。 | William Gilbert，第 11 组 |
+| because | US /bɪˈkɔːz/；UK /bɪˈkɒz/（弱读 /bɪkəz/） | 重音在第二音节；连读时常常弱读。 | William Gilbert，第 11 组 |
 
 ## 已复习
 
