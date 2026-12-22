@@ -332,3 +332,12 @@
 | night | /naɪt/ | n. 夜晚 | a dark night＝黑夜里 |
 | knighted | /ˈnaɪtɪd/ | v. 封为骑士、授予爵士（过去式/过去分词） | He was knighted by the Queen.＝他被女王封为爵士。 |
 | end / ended | /end/ /ˈendɪd/ | 终结、结束 | The meeting ended.＝会议结束了。 |
+
+## 36. magnetic potential ↔ magnetic properties
+
+用户把 `magnetic potential` 译成“磁性质”。这里按实际出现的混淆只收这两个词组。
+
+| 短语 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| magnetic potential | /mæɡˈnetɪk pəˈtenʃəl/ | 磁势 | also known as magnetic potential＝也称为磁势 |
+| magnetic properties | /mæɡˈnetɪk ˈprɑːpərtiz/ | 磁性质、磁性 | possessed magnetic properties＝具有磁性 |
