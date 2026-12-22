@@ -111,3 +111,30 @@
 |---|---|---|---|
 | possess | /pəˈzes/ | v. 拥有、具有；to have or own | possessed magnetic properties＝具有磁性 |
 | produce | /prəˈduːs/ | v. 生产、产生；to make or create | produce a result＝产生结果；过去式 produced /prəˈduːst/ |
+
+## 12. royal ↔ loyal
+
+用户把 `royal` 译成“忠诚的”，很可能混了 `royal`（王室的）和 `loyal`（忠诚的）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| royal | /ˈrɔɪəl/ | adj. 王室的、皇家的；belonging to a king or queen | Royal Science Society＝皇家科学学会 |
+| loyal | /ˈlɔɪəl/ | adj. 忠诚的；faithful to someone or something | a loyal friend＝忠诚的朋友 |
+
+## 13. medicine ↔ pharmacy
+
+用户把 `medicine` 译成“药学”，可能混了 `medicine`（医学）和 `pharmacy`（药学、药房）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| medicine | /ˈmedɪsən/ | n. 医学；the science of treating illness | studied medicine＝学医 |
+| pharmacy | /ˈfɑːrməsi/ | n. 药学；药房；the science of preparing drugs | a pharmacy student＝药学学生 |
+
+## 14. college ↔ university
+
+用户把 `St. John's College` 译成“圣约翰大学”；`college` 在这里是“学院”，不是“大学”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| college | /ˈkɑːlɪdʒ/ | n. 学院；a part of a university or a separate institution | St. John's College, Cambridge＝剑桥大学圣约翰学院 |
+| university | /ˌjuːnɪˈvɜːrsəti/ | n. 大学；a large institution of higher education | Cambridge University＝剑桥大学 |
