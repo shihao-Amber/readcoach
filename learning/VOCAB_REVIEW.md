@@ -3,18 +3,14 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-23：复习 William Gilbert 全篇词汇，第 17 组已评。当前 49 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature、perfectly、all by itself、heavenly、electricity、ancients、knighted、iron、magnetic properties、nothing more than、King James）；沉淀词 114 个（第 17 组新增 iron、magnetic properties、nothing more than、King James；mineral、involved、chemistry 已答对并摘星，但仍保留在沉淀中）。篇末写作统一延后。
+> 2026-12-23：复习 William Gilbert 全篇词汇，第 18 组已评。当前 41 个 ⭐（accredited、substances、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature、perfectly、all by itself、heavenly、electricity、ancients、knighted）；沉淀词 114 个（第 18 组无新增；accredited、substances 仍错，iron、magnetic properties、nothing more than、King James、prior to、possessed、medicine、culminate 已答对并摘星，但仍保留在沉淀中）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
 | 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
 |---|---|---|
 | ⭐ accredited /əˈkredɪtɪd/ | adj. 公认的、获官方认可的；officially recognized | `the accredited father of...`＝公认的……之父；accredit v.；accreditation n. |
-| ⭐ prior to /ˈpraɪər tə/ | 在……之前；before | `Prior to him, ...`＝在他之前；prior adj. 先前的；不是 primary（首要的）。 |
-| ⭐ possessed /pəˈzest/ | v. 具有、拥有（possess 的过去式/过去分词）；had or owned | `possessed magnetic properties`＝具有磁性；possess v.；possession n. |
 | ⭐ substances /ˈsʌbstənsɪz/ | n. 物质；materials with particular properties | `substances of small specific gravity`＝比重小的物质；substance 单数。 |
-| ⭐ medicine /ˈmedɪsən/ | n. 医学；the science of treating illness | `studied medicine`＝学医；药学是 pharmacy。 |
-| ⭐ culminate /ˈkʌlmɪneɪt/ | v. 达到顶点、最终促成；to reach a final or highest point | `culminate in`＝最终导致、以……告终；`All this culminated in his election.`＝这一切最终促成了他的当选。 |
 | ⭐ president /ˈprezɪdənt/ | n. 总统；会长、主席 | `president of the Royal Science Society`＝皇家科学学会会长；不是“总统”。 |
 | ⭐ royal /ˈrɔɪəl/ | adj. 王室的、皇家的；belonging to a king or queen | `Royal Science Society`＝皇家科学学会；忠诚的是 loyal。 |
 | ⭐ seafaring /ˈsiːferɪŋ/ | adj. 航海的、以航海为业的；travelling by sea | `a major seafaring nation`＝一个主要航海国家；不是“海上霸主”（sea power）。 |
@@ -54,10 +50,6 @@
 | ⭐ electricity /ɪˌlekˈtrɪsəti/ | n. 电；电学；the energy carried by electric current | `the science of electricity`＝电学；`electric power`＝电力。 |
 | ⭐ ancients /ˈeɪnʃənts/ | n. 古人；the people of ancient times | `what the ancients knew`＝古人所知道的；ancient adj. 古代的。 |
 | ⭐ knighted /ˈnaɪtɪd/ | v. 封为骑士、授予爵士（knight 的过去式/过去分词） | `later knighted by the Queen`＝后来被女王封为爵士；不是“终结”。 |
-| ⭐ iron /ˈaɪərn/ | n. 铁；a strong metal | `attract iron`＝吸铁；steel 才是“钢”。 |
-| ⭐ magnetic properties /mæɡˈnetɪk ˈprɑːpərtiz/ | 磁性、磁特性；the qualities of being magnetic | `possessed magnetic properties`＝具有磁性；property 是“性质”，不是“财产”。 |
-| ⭐ nothing more than /ˈnʌθɪŋ mɔːr ðæn/ | 不过是、仅仅是；only / merely | `nothing more than that...`＝不过是……；no more than＝不超过。 |
-| ⭐ King James /kɪŋ dʒeɪmz/ | 詹姆斯国王、詹姆士一世；King James I of England | `personal physician to King James`＝詹姆士一世的私人医生；不是“简王”。 |
 
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
@@ -297,3 +289,7 @@ until、appointed、personal physician、focus、portion、particularly、great 
 ## 已通过（2026-12-23，William Gilbert 第 17 组）
 
 mineral、involved、chemistry、ancient Greeks、electric、Queen
+
+## 已通过（2026-12-23，William Gilbert 第 18 组）
+
+iron、magnetic properties、nothing more than、King James、prior to、possessed、medicine、culminate
