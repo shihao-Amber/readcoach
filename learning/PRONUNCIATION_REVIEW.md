@@ -20,6 +20,9 @@
 | Odyssey | UK /ˈɒdɪsi/；US /ˈɑːdəsi/ | 重音在第一音节；指的是史诗《奥德赛》，不是 Odysseus /əˈdɪsiəs/（奥德修斯）。 | William Gilbert，第 11 组 |
 | approach | UK /əˈprəʊtʃ/；US /əˈproʊtʃ/ | 重音在第二音节；意思是“靠近”，不是 arrive（到达）。 | William Gilbert，第 11 组 |
 | because | US /bɪˈkɔːz/；UK /bɪˈkɒz/（弱读 /bɪkəz/） | 重音在第二音节；连读时常常弱读。 | William Gilbert，第 11 组 |
+| proposal | UK /prəˈpəʊzəl/；US /prəˈpoʊzəl/ | 重音在第二音节 po；名词 proposal，动词是 propose /prəˈpəʊz/。 | William Gilbert，第 23 组 |
+| method | /ˈmeθəd/ | 重音在第一音节，th 是 /θ/；不是 /ˈmeðəd/。 | William Gilbert，第 24 组 |
+| used | 动词过去式 /juːzd/；“used to” /ˈjuːst tə/ | `he used experiments` 里是动词过去式，读 /juːzd/；“过去常常”的 used to 读 /juːst tə/。 | William Gilbert，第 24 组 |
 
 ## 已复习
 

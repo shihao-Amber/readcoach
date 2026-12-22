@@ -72,3 +72,12 @@
 |---|---|---|---|
 | pole | /poʊl/ | n. 极、极点；杆 | the north pole＝北极 |
 | polarity | /pəˈlærəti/ | n. 极性 | depending on polarity＝取决于极性 |
+
+## 8. method ↔ theory
+
+用户把 `research method` 译成“研究理论”，很可能混了 `method`（方法）和 `theory`（理论）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| method | /ˈmeθəd/ | n. 方法；way of doing something | His research method was revolutionary.＝他的研究方法具有革命性。 |
+| theory | /ˈθɪri/ | n. 理论；an idea or set of ideas explaining something | Einstein's theory of relativity＝爱因斯坦的相对论 |
