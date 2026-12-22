@@ -26,3 +26,21 @@
 | ingenuous | /ɪnˈdʒenjuəs/ | adj. 天真的、坦率的 | an ingenuous child＝天真的孩子 | 较少见；disingenuous＝不真诚的。 |
 
 **结论**：`genius` 是“天才”；`genuine` 是“真实的”；`ingenious` 是“巧妙的”，不是“不真实”。
+
+## 3. coin ↔ coincide
+
+用户把 `coined` 译成“巧合地碰上”，很可能混了 `coincide`。
+
+| 词 | IPA | 意思 | 简短例句/搭配 | 词根/构成 |
+|---|---|---|---|---|
+| coin | /kɔɪn/ | v. 创造（新词）、铸造；n. 硬币 | He coined the word “electric”.＝他创造了“electric”这个词。 | 源自古法语 coin（铸模、楔子） |
+| coincide | /ˌkoʊɪnˈsaɪd/ | v. 同时发生、巧合、相符 | The two events coincided.＝两件事同时发生了。 | co-（共同）+ in-（进入）+ cidere（落下） |
+
+## 4. garlic ↔ onion
+
+用户把 `garlic` 译成“洋葱”，这是两种不同的食材。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| garlic | /ˈɡɑːrlɪk/ | n. 大蒜 | rubbing garlic on lodestone＝在天然磁石上摩擦大蒜 |
+| onion | /ˈʌnjən/ | n. 洋葱 | cut an onion＝切洋葱 |
