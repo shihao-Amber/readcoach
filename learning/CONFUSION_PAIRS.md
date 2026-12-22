@@ -275,3 +275,12 @@
 |---|---|---|---|
 | ancient | /ˈeɪnʃənt/ | adj. 古代的、古老的 | ancient Greek philosophers＝古希腊哲学家 |
 | ancients | /ˈeɪnʃənts/ | n. 古人（复数） | what the ancients knew＝古人所知道的 |
+
+## 30. chemistry ↔ chemist
+
+用户把 `chemistry` 译成“化学家”，这里混淆了学科和人。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| chemistry | /ˈkemɪstri/ | n. 化学；the science of substances | studied chemistry＝学化学 |
+| chemist | /ˈkemɪst/ | n. 化学家；a scientist who studies chemistry | a chemist in the lab＝实验室里的化学家 |
