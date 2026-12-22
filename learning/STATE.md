@@ -6,8 +6,8 @@
 - 材料：`learning/_source/9FD1_T1P1_William_Gilbert.md`
 - 网页：`passages/william-gilbert.html`
 - 当前阶段：全篇 26 组精读完成；William Gilbert 全篇词汇复习中；题目 1–13 待做
-- 位置：全篇精读完成；词汇复习第 1 组已评完，第 2 组已发出
-- 等待用户：逐个解释 William Gilbert 第 2 组的 10 个词
+- 位置：全篇精读完成；词汇复习第 2 组已提交，等待对照原句重答
+- 等待用户：对照 B/C 段原句重新确认第 2 组中的 medicine、St. John's College、culminate、president、royal 等词
 - 上一篇：How to spot a liar? 阅读、题目、词汇复习已完成（8/13）；篇末写作统一延后，已登记到 `learning/WRITING_PENDING.md`
 - 单词复习：`learning/VOCAB_REVIEW.md`（当前 4 个 ⭐：accredited、prior to、possessed、substances；沉淀词 61 个；第 1 组通过：physician、court、lodestone、jet、specific gravity）
 - 下一组：predate、county、medicine、St. John's College、continent、culminate、election、president、royal、society
@@ -31,4 +31,4 @@
 
 ## 下次开工第一步
 
-等用户交第 2 组词汇解释 → 判词卡（错的进 ⭐/沉淀）→ 继续下一组词汇复习；全部词过完后再做题目 1–13，篇末写作继续统一延后。
+等用户对照原句重答第 2 组不确定词 → 一起判 ⭐/沉淀 → 继续下一组词汇复习；全部词过完后再做题目 1–13，篇末写作继续统一延后。
