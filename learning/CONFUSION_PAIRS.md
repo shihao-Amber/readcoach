@@ -239,3 +239,21 @@
 |---|---|---|---|
 | foundation | /faʊnˈdeɪʃən/ | n. 基础、根基；the base on which something is built | lay the foundation for modern science＝为现代科学奠定基础 |
 | discovery | /dɪˈskʌvəri/ | n. 发现；something newly found | Gilbert's discovery＝吉尔伯特的发现 |
+
+## 26. work ↔ works
+
+用户把 `works` 译成“工作”，这里指“著作、作品”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| work | /wɜːrk/ | n. 工作；v. 工作、运作 | start work＝开始工作 |
+| works | /wɜːrks/ | n. 著作、作品；books or other produced works | His works include On the Magnet...＝他的著作包括《论磁》…… |
+
+## 27. conduct ↔ execute
+
+用户把 `conduct` 译成“执行”；`conduct experiments` 更自然的说法是“进行实验”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| conduct | /kənˈdʌkt/ | v. 进行、实施、引导 | conduct an experiment＝进行实验 |
+| execute | /ˈeksɪkjuːt/ | v. 执行、实施（命令、计划） | execute a plan＝执行计划 |

@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-22：复习 William Gilbert 全篇词汇，第 10 组已评。当前 35 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit）；沉淀词 95 个（第 10 组新增 foundation、magneto motive force、magnetic potential、unit）。篇末写作统一延后。
+> 2026-12-22：复习 William Gilbert 全篇词汇，第 11 组已评。当前 39 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature）；沉淀词 100 个（第 11 组新增 ingenious、works、bodies、nature；conduct 因问号仅进沉淀）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -44,6 +44,10 @@
 | ⭐ magneto motive force /mæɡˈniːtoʊ ˈmoʊtɪv fɔːrs/ | 磁动势；the force that drives magnetic flux | `a unit of magneto motive force`＝磁动势的单位；不是“磁动力”。 |
 | ⭐ magnetic potential /mæɡˈnetɪk pəˈtenʃəl/ | 磁势；a magnetic quantity also called magnetic potential | `also known as magnetic potential`＝也称为磁势；不是“磁财富”。 |
 | ⭐ unit /ˈjuːnɪt/ | n. 单位；a standard measure | `a unit of magneto motive force`＝磁动势的单位；一般也可指“单元”。 |
+| ⭐ ingenious /ɪnˈdʒiːnjəs/ | adj. 巧妙的、有独创性的；very clever and original | `ingenious experiments`＝巧妙的实验；不是 in- + genuine。 |
+| ⭐ works /wɜːrks/ | n. 著作、作品；books or other produced works | `His works include...`＝他的著作包括……；不是“工作”。 |
+| ⭐ bodies /ˈbɑːdiz/ | n. 物体；physical objects | `magnetic bodies`＝磁体；body 身体/物体/主体。 |
+| ⭐ nature /ˈneɪtʃər/ | n. 本质、性质；the basic character of something | `the nature of magnetism`＝磁的本质；不是“自然”。 |
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
@@ -85,6 +89,9 @@ in that、rather than、deductive
 
 **William Gilbert 第 10 组新增（2026-12-22）：**
 foundation、magneto motive force、magnetic potential、unit
+
+**William Gilbert 第 11 组新增（2026-12-22）：**
+ingenious、works、bodies、nature；conduct（因问号仅进沉淀）
 
 **语境提醒（暂不挂星）：**
 St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal Science Society` 中＝学会（不是一般“社会”）。
@@ -235,3 +242,7 @@ method、pure、logic、reasoning、attitude、scientific investigation、author
 ## 已通过（2026-12-22，William Gilbert 第 10 组）
 
 observation、experimentation、contribution、knowledge、in his honor、together with
+
+## 已通过（2026-12-22，William Gilbert 第 11 组）
+
+magnet、magnetic、discovery、physics、investigate
