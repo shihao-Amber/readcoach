@@ -6,11 +6,11 @@
 - 材料：`learning/_source/9FD1_T1P1_William_Gilbert.md`
 - 网页：`passages/william-gilbert.html`
 - 当前阶段：全篇 26 组精读完成；William Gilbert 全篇词汇复习中；题目 1–13 待做
-- 位置：全篇精读完成；词汇复习第 24 组已直接判定，第 25 组已发出
-- 等待用户：解释 William Gilbert 第 25 组唯一剩下的 ⭐：knighted
+- 位置：全篇精读完成；词汇复习第 25 组已直接判定，全部 ⭐ 清空
+- 等待用户：确认是否开始题目 1–13；开始后按约定把完整原文和题目一起贴到对话里
 - 上一篇：How to spot a liar? 阅读、题目、词汇复习已完成（8/13）；篇末写作统一延后，已登记到 `learning/WRITING_PENDING.md`
-- 单词复习：`learning/VOCAB_REVIEW.md`（当前 1 个 ⭐：knighted；沉淀词 114 个；第 24 组通过：magnetic potential、nature、perfectly、all by itself、heavenly、electricity、ancients）
-- 下一组：knighted（唯一剩下的 ⭐）
+- 单词复习：`learning/VOCAB_REVIEW.md`（当前 0 个 ⭐；沉淀词 114 个；第 25 组通过：knighted；William Gilbert 全篇词汇复习完成）
+- 下一步：题目 1–13（未开始）
 - 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London、was、election、president、royal、society、pole、Columbus、Odyssey、approach、because、proposal、method、used、pure、scientific、knowledge、magneto、experimentation、authoritative、philosophy、physician、execute；等用户安排专门时间）
 - 易混词对：`learning/CONFUSION_PAIRS.md`（conduct↔produce；genius↔genuine↔ingenious↔ingenuous；coin↔coincide；garlic↔onion；metal↔material↔gold；charge↔energy；pole↔polarity；method↔theory；deductive↔deceptive↔misleading；prior↔primary；possess↔produce；royal↔loyal；medicine↔pharmacy；college↔university；speculate↔predict；seafaring↔sea power；demonstrate↔reveal；object↔objective；positive/negative↔anode/cathode；astronomical↔cosmological；point north↔point out；analogy↔catalogue；in that↔therefore；foundation↔discovery；work↔works；conduct↔execute；electricity↔electric power；ancient↔ancients；chemistry↔chemist；iron↔steel；nothing more than↔no more than；property（性质）↔property（财产）；mineral/minor/minority；knight/night/knighted/lord/ended；magnetic potential↔magnetic properties）
 - 路线图：William Gilbert 进行中（#21）；路线图第 2 篇 2003 年酷夏尚未备料
@@ -25,10 +25,10 @@
 - E 段：第 13–18 组已完成
 - F 段：第 19–23 组已完成
 - G 段：第 24–26 组已完成；全篇精读完成
-- 本篇词汇复习：第 24 组已评完；第 25 组已发出（knighted）
+- 本篇词汇复习：全部完成，⭐ 清空；题目 1–13 未开始
 - 题目 1–13：未开始
 - 篇末写作：统一延后；本篇读完后登记 `WRITING_PENDING.md`
 
 ## 下次开工第一步
 
-等用户交 knighted 的解释 → ⭐ 清空后转题目 1–13，篇末写作继续统一延后。
+等用户确认开始题目 1–13 → 在对话里贴完整原文 + 题目；用户提交答案和定位后按六栏诊断。篇末写作继续统一延后。
