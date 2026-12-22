@@ -194,3 +194,21 @@
 | negative | /ˈneɡətɪv/ | adj. 负的、消极的、阴性的 | negative charge＝负电荷 |
 | anode | /ˈænoʊd/ | n. 阳极 | the anode of a battery＝电池的阳极 |
 | cathode | /ˈkæθoʊd/ | n. 阴极 | the cathode of a battery＝电池的阴极 |
+
+## 21. astronomical ↔ cosmological
+
+用户把 `astronomical` 译成“宇宙学的”，很可能混了 `astronomical`（天文学的）和 `cosmological`（宇宙学的）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| astronomical | /ˌæstrəˈnɑːmɪkəl/ | adj. 天文学的；巨大的（非正式） | astronomical beliefs＝天文学观点；astronomy n. 天文学 |
+| cosmological | /ˌkɑːzməˈlɑːdʒɪkəl/ | adj. 宇宙学的；relating to cosmology | cosmological theory＝宇宙学理论；cosmology n. 宇宙学 |
+
+## 22. point north ↔ point out
+
+用户把 `point north` 里的 `point` 译成“指出”；这里应理解为“指向”，`point out` 才是“指出”。
+
+| 表达 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| point north | /pɔɪnt nɔːrθ/ | 指向北方 | Compasses always point north.＝指南针总是指向北方。 |
+| point out | /pɔɪnt aʊt/ | 指出、指明 | He pointed out the mistake.＝他指出了错误。 |
