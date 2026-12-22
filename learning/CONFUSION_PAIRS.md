@@ -44,3 +44,13 @@
 |---|---|---|---|
 | garlic | /ˈɡɑːrlɪk/ | n. 大蒜 | rubbing garlic on lodestone＝在天然磁石上摩擦大蒜 |
 | onion | /ˈʌnjən/ | n. 洋葱 | cut an onion＝切洋葱 |
+
+## 5. metal ↔ material ↔ gold
+
+用户把 `metals` 译成“金”，把 `materials` 译成“金属”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| metal | /ˈmetəl/ | n. 金属；a strong solid material such as iron or copper | Metals can be magnetized.＝金属可以被磁化。 |
+| material | /məˈtɪriəl/ | n. 材料、物质；a substance used to make something | rubbing materials such as fur＝用毛皮等材料摩擦 |
+| gold | /ɡoʊld/ | n. 金、黄金；a yellow precious metal | a gold ring＝金戒指 |
