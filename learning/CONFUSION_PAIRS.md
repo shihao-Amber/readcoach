@@ -230,3 +230,12 @@
 |---|---|---|---|
 | in that | /ɪn ðæt/ | 在于、因为；because / in the fact that | revolutionary in that he used experiments＝其革命性在于他使用实验 |
 | therefore | /ˈðerfɔːr/ | 因此、所以；for that reason | He was tired; therefore he left.＝他累了，因此离开了。 |
+
+## 25. foundation ↔ discovery
+
+用户把 `foundation` 译成“发现”，很可能混了 `foundation`（基础）和 `discovery`（发现）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| foundation | /faʊnˈdeɪʃən/ | n. 基础、根基；the base on which something is built | lay the foundation for modern science＝为现代科学奠定基础 |
+| discovery | /dɪˈskʌvəri/ | n. 发现；something newly found | Gilbert's discovery＝吉尔伯特的发现 |
