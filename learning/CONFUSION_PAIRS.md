@@ -120,6 +120,8 @@
 |---|---|---|---|
 | royal | /ˈrɔɪəl/ | adj. 王室的、皇家的；belonging to a king or queen | Royal Science Society＝皇家科学学会 |
 | loyal | /ˈlɔɪəl/ | adj. 忠诚的；faithful to someone or something | a loyal friend＝忠诚的朋友 |
+| royalty | /ˈrɔɪəlti/ | n. 王室成员；王权；版税 | the royal family / royalty＝王室成员 |
+| loyalty | /ˈlɔɪəlti/ | n. 忠诚；faithfulness | loyalty to friends＝对朋友的忠诚 |
 
 ## 13. medicine ↔ pharmacy
 
@@ -311,3 +313,27 @@
 |---|---|---|---|
 | property | /ˈprɑːpərti/ | n. 性质、属性；财产 | magnetic properties＝磁性质、磁性 |
 | property | /ˈprɑːpərti/ | n. 财产、房产 | private property＝私有财产 |
+
+## 34. mineral / minor / minority / minimal / minimum
+
+`miniral` 不是标准英语单词，可能是 `mineral` 的拼写误差。这里把同组相近词一起记。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| mineral | /ˈmɪnərəl/ | n. 矿物；adj. 矿物的 | mineral water＝矿泉水 |
+| minor | /ˈmaɪnər/ | adj. 次要的、较小的；n. 未成年人 | a minor issue＝次要问题 |
+| minority | /maɪˈnɔːrəti/ | n. 少数、少数派 | a small minority＝极少数 |
+| minimal | /ˈmɪnɪməl/ | adj. 最小的、极少的 | minimal effort＝极少的努力 |
+| minimum | /ˈmɪnɪməm/ | n. 最小值、最低限度；adj. 最低的 | the minimum price＝最低价格 |
+
+## 35. knight / night / knit / knighted
+
+`knight` 本身没有“终结”的意思；“终结”是 end / ended / finish。它和 night 同音，knit 才是“编织”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| knight | /naɪt/ | n. 骑士；v. 封为骑士 | a medieval knight＝中世纪骑士 |
+| night | /naɪt/ | n. 夜晚 | a dark night＝黑夜里 |
+| knit | /nɪt/ | v. 编织 | knit a sweater＝织毛衣 |
+| knighted | /ˈnaɪtɪd/ | v. 封为骑士、授予爵士（过去式/过去分词） | He was knighted by the Queen.＝他被女王封为爵士。 |
+| end / ended | /end/ /ˈendɪd/ | 终结、结束 | The meeting ended.＝会议结束了。 |
