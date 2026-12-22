@@ -3,22 +3,18 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-23：复习 William Gilbert 全篇词汇，第 18 组已评。当前 41 个 ⭐（accredited、substances、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature、perfectly、all by itself、heavenly、electricity、ancients、knighted）；沉淀词 114 个（第 18 组无新增；accredited、substances 仍错，iron、magnetic properties、nothing more than、King James、prior to、possessed、medicine、culminate 已答对并摘星，但仍保留在沉淀中）。篇末写作统一延后。
+> 2026-12-23：复习 William Gilbert 全篇词汇，第 19 组已评。当前 36 个 ⭐（president、royal、seafaring、coin、superstition、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature、perfectly、all by itself、heavenly、electricity、ancients、knighted）；沉淀词 114 个（第 19 组无新增；accredited、substances、speculate、entangled、helmsman 已答对并摘星，但仍保留在沉淀中）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
 | 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
 |---|---|---|
-| ⭐ accredited /əˈkredɪtɪd/ | adj. 公认的、获官方认可的；officially recognized | `the accredited father of...`＝公认的……之父；accredit v.；accreditation n. |
-| ⭐ substances /ˈsʌbstənsɪz/ | n. 物质；materials with particular properties | `substances of small specific gravity`＝比重小的物质；substance 单数。 |
+
 | ⭐ president /ˈprezɪdənt/ | n. 总统；会长、主席 | `president of the Royal Science Society`＝皇家科学学会会长；不是“总统”。 |
 | ⭐ royal /ˈrɔɪəl/ | adj. 王室的、皇家的；belonging to a king or queen | `Royal Science Society`＝皇家科学学会；忠诚的是 loyal。 |
 | ⭐ seafaring /ˈsiːferɪŋ/ | adj. 航海的、以航海为业的；travelling by sea | `a major seafaring nation`＝一个主要航海国家；不是“海上霸主”（sea power）。 |
-| ⭐ speculate /ˈspekjəleɪt/ | v. 推测、猜测；to guess without complete evidence | `as Columbus once speculated`＝正如哥伦布曾经推测的那样；不是 predict（预测）。 |
 | ⭐ coin /kɔɪn/ | v. 创造（新词）、铸造；n. 硬币 | `coined the word “electric”`＝创造了“electric”这个词；不是 coincide（与……一致）。 |
 | ⭐ superstition /ˌsuːpərˈstɪʃən/ | n. 迷信；a belief not based on science | `rubbing garlic on lodestone... superstitions`＝在磁石上摩擦大蒜这类迷信；形容词 superstitious。 |
-| ⭐ entangled /ɪnˈtæŋɡəld/ | adj. 纠缠的、卷入的；twisted together or involved | `entangled with superstitions`＝与迷信纠缠在一起；entangle v.。 |
-| ⭐ helmsman /ˈhelmzmən/（复数 helmsmen /ˈhelmzmen/） | n. 舵手；a person who steers a ship | `helmsmen were forbidden to eat it`＝舵手们被禁止吃它；helm＝舵，不是“荷马人”。 |
 | ⭐ repel /rɪˈpel/ | v. 排斥、击退；to push something away | `Like poles repel each other.`＝同极相斥；repulsion n. 排斥。 |
 | ⭐ polarity /pəˈlærəti/ | n. 极性；the state of having two opposite poles | `depending on polarity`＝取决于极性；polar adj. 极的。 |
 | ⭐ demonstrate /ˈdemənstreɪt/ | v. 证明、表明、展示；to show clearly | `only demonstrated that...`＝仅仅表明了……；demonstration n.；不是单词 reveal（揭示）。 |
@@ -293,3 +289,7 @@ mineral、involved、chemistry、ancient Greeks、electric、Queen
 ## 已通过（2026-12-23，William Gilbert 第 18 组）
 
 iron、magnetic properties、nothing more than、King James、prior to、possessed、medicine、culminate
+
+## 已通过（2026-12-23，William Gilbert 第 19 组）
+
+accredited、substances、speculate、entangled、helmsman
