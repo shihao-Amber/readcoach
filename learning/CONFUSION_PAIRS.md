@@ -322,15 +322,16 @@
 | minor | /ˈmaɪnər/ | adj. 次要的、较小的；n. 未成年人 | a minor issue＝次要问题 |
 | minority | /maɪˈnɔːrəti/ | n. 少数、少数派 | a small minority＝极少数 |
 
-## 35. knight / night / knighted / ended
+## 35. knight / night / knighted / lord / ended
 
-`knight` 本身没有“终结”的意思；“终结”是 end / ended / finish。它和 night 同音。
+`knight` 本身没有“终结”的意思；“终结”是 end / ended / finish。它和 night 同音；`knighted` 也不是“授予勋爵”，勋爵是 lord。
 
 | 词 | IPA | 意思 | 简短例句/搭配 |
 |---|---|---|---|
 | knight | /naɪt/ | n. 骑士；v. 封为骑士 | a medieval knight＝中世纪骑士 |
 | night | /naɪt/ | n. 夜晚 | a dark night＝黑夜里 |
 | knighted | /ˈnaɪtɪd/ | v. 封为骑士、授予爵士（过去式/过去分词） | He was knighted by the Queen.＝他被女王封为爵士。 |
+| lord | /lɔːrd/ | n. 勋爵、领主 | a feudal lord＝封建领主 |
 | end / ended | /end/ /ˈendɪd/ | 终结、结束 | The meeting ended.＝会议结束了。 |
 
 ## 36. magnetic potential ↔ magnetic properties

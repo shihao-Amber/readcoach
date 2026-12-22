@@ -5,11 +5,11 @@
 ## 当前
 
 - 当前篇目：Test 1 · Passage 1《William Gilbert and Magnetism》
-- 阶段：全篇 26 组精读完成；William Gilbert 全篇词汇复习中（第 23 组已直接判定，第 24 组已发出）；题目 1–13 未开始
+- 阶段：全篇 26 组精读完成；William Gilbert 全篇词汇复习中（第 24 组已直接判定，仅剩 1 个 ⭐：knighted）；题目 1–13 未开始
 - 正确率：—
 - 用时：—
 - 连续两次错同一类：—
-- 下次从哪开始：等用户交 William Gilbert 第 24 组词汇解释；词汇复习完再做题目
+- 下次从哪开始：等用户交 knighted 解释；⭐ 清空后做题目 1–13
 
 ## 已完成
 
