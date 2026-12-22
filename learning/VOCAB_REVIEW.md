@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-23：复习 William Gilbert 全篇词汇，第 21 组已评。当前 24 个 ⭐（positive、negative、quintessential、point、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature、perfectly、all by itself、heavenly、electricity、ancients、knighted）；沉淀词 114 个（第 21 组无新增；repel、demonstrate、questioned、astronomical、axis 已答对并摘星，但仍保留在沉淀中）。篇末写作统一延后。
+> 2026-12-23：复习 William Gilbert 全篇词汇，第 22 组已评。当前 17 个 ⭐（crystal、in that、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature、perfectly、all by itself、heavenly、electricity、ancients、knighted）；沉淀词 114 个（第 22 组无新增；positive、negative、quintessential、point、analogy、wobble、rather than 已答对并摘星，但仍保留在沉淀中）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -15,18 +15,17 @@
 
 
 
-| ⭐ positive /ˈpɑːzətɪv/ | adj. 正的、积极的、阳性的 | `positive charge`＝正电荷；`positive attitude`＝积极态度；阳极是 anode。 |
-| ⭐ negative /ˈneɡətɪv/ | adj. 负的、消极的、阴性的 | `negative charge`＝负电荷；`negative attitude`＝消极态度；阴极是 cathode。 |
 
-| ⭐ quintessential /ˌkwɪntəˈsenʃəl/ | adj. 典型的、本质的、精髓的 | `his quintessential beliefs`＝他最核心的信念；quintessence n.。 |
 
-| ⭐ point /pɔɪnt/ | v. 指向；n. 点、观点 | `compasses always point north`＝指南针总是指向北方；`point out`＝指出。 |
 
-| ⭐ analogy /əˈnælədʒi/ | n. 类比；a comparison between two things | `on this analogy`＝基于这一类比；不是 catalogue（目录）。 |
-| ⭐ wobble /ˈwɑːbəl/ | v. 摇晃、摆动；to move unsteadily from side to side | `would wobble all by itself`＝会自行摆动；不是“扰动”。 |
+
+
+
+
+
 | ⭐ crystal /ˈkrɪstəl/ | n. 水晶；a clear hard mineral | `a crystal core`＝水晶核心；crystalline adj. 晶体的。 |
 | ⭐ in that /ɪn ðæt/ | 在于、因为；because / in the fact that | `revolutionary in that he used experiments`＝其革命性在于他使用实验；不是 therefore（因此）。 |
-| ⭐ rather than /ˈræðər ðæn/ | 而不是；instead of | `experiments rather than pure logic`＝实验而不是纯逻辑；不是“相比于……更”。 |
+
 | ⭐ deductive /dɪˈdʌktɪv/ | adj. 演绎的；based on deduction | `deductive reasoning`＝演绎推理；deduce v. 推断。 |
 | ⭐ foundation /faʊnˈdeɪʃən/ | n. 基础、根基；the base on which something is built | `lay the foundation for modern science`＝为现代科学奠定基础；不是 discovery（发现）。 |
 | ⭐ magneto motive force /mæɡˈniːtoʊ ˈmoʊtɪv fɔːrs/ | 磁动势；the force that drives magnetic flux | `a unit of magneto motive force`＝磁动势的单位；不是“磁动力”。 |
@@ -297,3 +296,7 @@ president、royal、seafaring、coin、superstition、polarity、object
 ## 已通过（2026-12-23，William Gilbert 第 21 组）
 
 repel、demonstrate、questioned、astronomical、axis
+
+## 已通过（2026-12-23，William Gilbert 第 22 组）
+
+positive、negative、quintessential、point、analogy、wobble、rather than
