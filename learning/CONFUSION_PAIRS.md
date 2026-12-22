@@ -174,3 +174,23 @@
 |---|---|---|---|
 | coincide | /ˌkoʊɪnˈsaɪd/ | v. 与……一致、同时发生；to happen at the same time or agree | The two events coincided.＝两件事同时发生了。 |
 | coincidence | /koʊˈɪnsɪdəns/ | n. 巧合；a remarkable occurrence of similar events | by coincidence＝巧合地 |
+
+## 19. object ↔ objective
+
+用户把 `object` 译成“客观对象”，可能混了 `object`（物体）和 `objective`（客观的）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| object | /ˈɑːbdʒekt/（名词）；/əbˈdʒekt/（动词：反对） | n. 物体、对象；v. 反对 | objects with electrical charges＝带电荷的物体 |
+| objective | /əbˈdʒektɪv/ | adj. 客观的；n. 目标 | objective evidence＝客观证据 |
+
+## 20. positive/negative ↔ anode/cathode
+
+用户把 `positive/negative` 与 `anode/cathode` 混了。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| positive | /ˈpɑːzətɪv/ | adj. 正的、积极的、阳性的 | positive charge＝正电荷 |
+| negative | /ˈneɡətɪv/ | adj. 负的、消极的、阴性的 | negative charge＝负电荷 |
+| anode | /ˈænoʊd/ | n. 阳极 | the anode of a battery＝电池的阳极 |
+| cathode | /ˈkæθoʊd/ | n. 阴极 | the cathode of a battery＝电池的阴极 |

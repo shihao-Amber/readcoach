@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-22：复习 William Gilbert 全篇词汇，第 5 组已评。当前 17 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate）；沉淀词 76 个（第 5 组新增 repel、polarity、demonstrate；按用户要求另加 coin 相关 coincide、coincidence）。篇末写作统一延后。
+> 2026-12-22：复习 William Gilbert 全篇词汇，第 6 组已评。当前 22 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential）；沉淀词 81 个（第 6 组新增 object、positive、negative、questioned、quintessential）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -26,6 +26,11 @@
 | ⭐ repel /rɪˈpel/ | v. 排斥、击退；to push something away | `Like poles repel each other.`＝同极相斥；repulsion n. 排斥。 |
 | ⭐ polarity /pəˈlærəti/ | n. 极性；the state of having two opposite poles | `depending on polarity`＝取决于极性；polar adj. 极的。 |
 | ⭐ demonstrate /ˈdemənstreɪt/ | v. 证明、表明、展示；to show clearly | `only demonstrated that...`＝仅仅表明了……；demonstration n.；不是单词 reveal（揭示）。 |
+| ⭐ object /ˈɑːbdʒekt/ | n. 物体、对象；v. /əbˈdʒekt/ 反对 | `objects with electrical charges`＝带电的物体；objective adj. 客观的。 |
+| ⭐ positive /ˈpɑːzətɪv/ | adj. 正的、积极的、阳性的 | `positive charge`＝正电荷；`positive attitude`＝积极态度；阳极是 anode。 |
+| ⭐ negative /ˈneɡətɪv/ | adj. 负的、消极的、阴性的 | `negative charge`＝负电荷；`negative attitude`＝消极态度；阴极是 cathode。 |
+| ⭐ questioned /ˈkwestʃənd/ | v. 质疑、提问（question 的过去式/过去分词） | `questioned traditional beliefs`＝质疑传统观念；question n./v.。 |
+| ⭐ quintessential /ˌkwɪntəˈsenʃəl/ | adj. 典型的、本质的、精髓的 | `his quintessential beliefs`＝他最核心的信念；quintessence n.。 |
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
@@ -52,6 +57,9 @@ repel、polarity、demonstrate
 
 **coin 相关记混词（应用户要求，2026-12-22）：**
 coincide（与……一致、同时发生）、coincidence（巧合）
+
+**William Gilbert 第 6 组新增（2026-12-22）：**
+object、positive、negative、questioned、quintessential
 
 **语境提醒（暂不挂星）：**
 St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal Science Society` 中＝学会（不是一般“社会”）。
@@ -182,3 +190,7 @@ belief、neutralize、action、metals、materials、gold
 ## 已通过（2026-12-22，William Gilbert 第 5 组）
 
 magnetic poles、attract、ordinary、relationship、static、charge、energy
+
+## 已通过（2026-12-22，William Gilbert 第 6 组）
+
+depend on、in addition、stuff、Copernican、whether
