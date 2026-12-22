@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-22：复习 William Gilbert 全篇词汇，第 8 组已评。当前 28 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal）；沉淀词 88 个（第 8 组新增 axis、analogy、wobble、crystal；philosophy 因打问号进沉淀）。篇末写作统一延后。
+> 2026-12-22：复习 William Gilbert 全篇词汇，第 9 组已评。当前 31 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive）；沉淀词 91 个（第 9 组新增 in that、rather than、deductive）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -37,6 +37,9 @@
 | ⭐ analogy /əˈnælədʒi/ | n. 类比；a comparison between two things | `on this analogy`＝基于这一类比；不是 catalogue（目录）。 |
 | ⭐ wobble /ˈwɑːbəl/ | v. 摇晃、摆动；to move unsteadily from side to side | `would wobble all by itself`＝会自行摆动；不是“扰动”。 |
 | ⭐ crystal /ˈkrɪstəl/ | n. 水晶；a clear hard mineral | `a crystal core`＝水晶核心；crystalline adj. 晶体的。 |
+| ⭐ in that /ɪn ðæt/ | 在于、因为；because / in the fact that | `revolutionary in that he used experiments`＝其革命性在于他使用实验；不是 therefore（因此）。 |
+| ⭐ rather than /ˈræðər ðæn/ | 而不是；instead of | `experiments rather than pure logic`＝实验而不是纯逻辑；不是“相比于……更”。 |
+| ⭐ deductive /dɪˈdʌktɪv/ | adj. 演绎的；based on deduction | `deductive reasoning`＝演绎推理；deduce v. 推断。 |
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
@@ -72,6 +75,9 @@ astronomical、point
 
 **William Gilbert 第 8 组新增（2026-12-22）：**
 axis、analogy、wobble、crystal、philosophy（philosophy 意思对但打了问号，只进沉淀）
+
+**William Gilbert 第 9 组新增（2026-12-22）：**
+in that、rather than、deductive
 
 **语境提醒（暂不挂星）：**
 St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal Science Society` 中＝学会（不是一般“社会”）。
@@ -214,3 +220,7 @@ orbit、universe、equidistant、earth-like、planet、giant、itself、spin
 ## 已通过（2026-12-22，William Gilbert 第 8 组）
 
 aligned、entire、liken、spherical、proposal
+
+## 已通过（2026-12-22，William Gilbert 第 9 组）
+
+method、pure、logic、reasoning、attitude、scientific investigation、authoritative

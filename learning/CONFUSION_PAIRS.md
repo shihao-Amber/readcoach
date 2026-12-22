@@ -221,3 +221,12 @@
 |---|---|---|---|
 | analogy | /əˈnælədʒi/ | n. 类比；a comparison between two things | on this analogy＝基于这一类比 |
 | catalogue | /ˈkætəlɔːɡ/ | n. 目录；a complete list of items | a catalogue of books＝图书目录 |
+
+## 24. in that ↔ therefore
+
+用户把 `in that` 译成“因此”，把“在于/因为”和“因此/所以”混了。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| in that | /ɪn ðæt/ | 在于、因为；because / in the fact that | revolutionary in that he used experiments＝其革命性在于他使用实验 |
+| therefore | /ˈðerfɔːr/ | 因此、所以；for that reason | He was tired; therefore he left.＝他累了，因此离开了。 |
