@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-22：复习 William Gilbert 全篇词汇，第 4 组已评。当前 14 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman）；沉淀词 71 个（第 4 组新增 coin、superstition、entangled、helmsman）。篇末写作统一延后。
+> 2026-12-22：复习 William Gilbert 全篇词汇，第 5 组已评。当前 17 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate）；沉淀词 76 个（第 5 组新增 repel、polarity、demonstrate；按用户要求另加 coin 相关 coincide、coincidence）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -23,6 +23,9 @@
 | ⭐ superstition /ˌsuːpərˈstɪʃən/ | n. 迷信；a belief not based on science | `rubbing garlic on lodestone... superstitions`＝在磁石上摩擦大蒜这类迷信；形容词 superstitious。 |
 | ⭐ entangled /ɪnˈtæŋɡəld/ | adj. 纠缠的、卷入的；twisted together or involved | `entangled with superstitions`＝与迷信纠缠在一起；entangle v.。 |
 | ⭐ helmsman /ˈhelmzmən/（复数 helmsmen /ˈhelmzmen/） | n. 舵手；a person who steers a ship | `helmsmen were forbidden to eat it`＝舵手们被禁止吃它；helm＝舵，不是“荷马人”。 |
+| ⭐ repel /rɪˈpel/ | v. 排斥、击退；to push something away | `Like poles repel each other.`＝同极相斥；repulsion n. 排斥。 |
+| ⭐ polarity /pəˈlærəti/ | n. 极性；the state of having two opposite poles | `depending on polarity`＝取决于极性；polar adj. 极的。 |
+| ⭐ demonstrate /ˈdemənstreɪt/ | v. 证明、表明、展示；to show clearly | `only demonstrated that...`＝仅仅表明了……；demonstration n.；不是单词 reveal（揭示）。 |
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
@@ -43,6 +46,12 @@ seafaring、speculate
 
 **William Gilbert 第 4 组新增（2026-12-22）：**
 coin、superstition、entangled、helmsman
+
+**William Gilbert 第 5 组新增（2026-12-22）：**
+repel、polarity、demonstrate
+
+**coin 相关记混词（应用户要求，2026-12-22）：**
+coincide（与……一致、同时发生）、coincidence（巧合）
 
 **语境提醒（暂不挂星）：**
 St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal Science Society` 中＝学会（不是一般“社会”）。
@@ -169,3 +178,7 @@ outlive、appointment、mysticism、alchemy、transmutation、Spanish Armada、s
 ## 已通过（2026-12-22，William Gilbert 第 4 组）
 
 belief、neutralize、action、metals、materials、gold
+
+## 已通过（2026-12-22，William Gilbert 第 5 组）
+
+magnetic poles、attract、ordinary、relationship、static、charge、energy

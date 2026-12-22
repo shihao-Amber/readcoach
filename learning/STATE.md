@@ -6,13 +6,13 @@
 - 材料：`learning/_source/9FD1_T1P1_William_Gilbert.md`
 - 网页：`passages/william-gilbert.html`
 - 当前阶段：全篇 26 组精读完成；William Gilbert 全篇词汇复习中；题目 1–13 待做
-- 位置：全篇精读完成；词汇复习第 4 组已直接判定，第 5 组已发出
-- 等待用户：逐个解释 William Gilbert 第 5 组的 10 个词
+- 位置：全篇精读完成；词汇复习第 5 组已直接判定，第 6 组已发出
+- 等待用户：逐个解释 William Gilbert 第 6 组的 10 个词
 - 上一篇：How to spot a liar? 阅读、题目、词汇复习已完成（8/13）；篇末写作统一延后，已登记到 `learning/WRITING_PENDING.md`
-- 单词复习：`learning/VOCAB_REVIEW.md`（当前 14 个 ⭐：accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman；沉淀词 71 个；第 4 组通过：belief、neutralize、action、metals、materials、gold）
-- 下一组：magnetic poles、attract、repel、polarity、ordinary、relationship、static、demonstrate、charge、energy
+- 单词复习：`learning/VOCAB_REVIEW.md`（当前 17 个 ⭐：accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate；沉淀词 76 个；第 5 组通过：magnetic poles、attract、ordinary、relationship、static、charge、energy；另按用户要求沉淀 coin 相关 coincide、coincidence）
+- 下一组：depend on、in addition、object、stuff、positive、negative、questioned、Copernican、quintessential、whether
 - 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London、was、election、president、royal、society、pole、Columbus、Odyssey、approach、because、proposal、method、used、pure、scientific、knowledge、magneto、experimentation、authoritative、philosophy、physician；等用户安排专门时间）
-- 易混词对：`learning/CONFUSION_PAIRS.md`（conduct↔produce；genius↔genuine↔ingenious↔ingenuous；coin↔coincide；garlic↔onion；metal↔material↔gold；charge↔energy；pole↔polarity；method↔theory；deductive↔deceptive↔misleading；prior↔primary；possess↔produce；royal↔loyal；medicine↔pharmacy；college↔university；speculate↔predict；seafaring↔sea power）
+- 易混词对：`learning/CONFUSION_PAIRS.md`（conduct↔produce；genius↔genuine↔ingenious↔ingenuous；coin↔coincide；garlic↔onion；metal↔material↔gold；charge↔energy；pole↔polarity；method↔theory；deductive↔deceptive↔misleading；prior↔primary；possess↔produce；royal↔loyal；medicine↔pharmacy；college↔university；speculate↔predict；seafaring↔sea power；demonstrate↔reveal）
 - 路线图：William Gilbert 进行中（#21）；路线图第 2 篇 2003 年酷夏尚未备料
 - 上次更新：2026-12-22
 
@@ -25,10 +25,10 @@
 - E 段：第 13–18 组已完成
 - F 段：第 19–23 组已完成
 - G 段：第 24–26 组已完成；全篇精读完成
-- 本篇词汇复习：第 4 组已评完；第 5 组已发出（magnetic poles、attract、repel、polarity、ordinary、relationship、static、demonstrate、charge、energy）
+- 本篇词汇复习：第 5 组已评完；第 6 组已发出（depend on、in addition、object、stuff、positive、negative、questioned、Copernican、quintessential、whether）
 - 题目 1–13：未开始
 - 篇末写作：统一延后；本篇读完后登记 `WRITING_PENDING.md`
 
 ## 下次开工第一步
 
-等用户交第 5 组词汇解释 → 判词卡（错的进 ⭐/沉淀）→ 继续下一组词汇复习；全部词过完后再做题目 1–13，篇末写作继续统一延后。
+等用户交第 6 组词汇解释 → 判词卡（错的进 ⭐/沉淀）→ 继续下一组词汇复习；全部词过完后再做题目 1–13，篇末写作继续统一延后。

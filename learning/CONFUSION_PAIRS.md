@@ -156,3 +156,21 @@
 |---|---|---|---|
 | seafaring | /ˈsiːferɪŋ/ | adj. 航海的、以航海为业的；travelling by sea | a major seafaring nation＝一个主要航海国家 |
 | sea power | /ˈsiː paʊər/ | n. 海上强国、海上力量；a country or force strong at sea | a major sea power＝一个主要海上强国 |
+
+## 17. demonstrate ↔ reveal
+
+用户把 `demonstrate` 译成“揭示”，很可能混了 `demonstrate`（证明、表明）和 `reveal`（揭示、显露）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| demonstrate | /ˈdemənstreɪt/ | v. 证明、表明、展示；to show clearly | The study demonstrated the effect.＝这项研究证明了该效应。 |
+| reveal | /rɪˈviːl/ | v. 揭示、透露、显露；to make something known | The report revealed the truth.＝报告揭示了真相。 |
+
+## 18. coincident-related note
+
+`coin` 相关易混词已在第 3 组对比；这里补充派生动词/名词：
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| coincide | /ˌkoʊɪnˈsaɪd/ | v. 与……一致、同时发生；to happen at the same time or agree | The two events coincided.＝两件事同时发生了。 |
+| coincidence | /koʊˈɪnsɪdəns/ | n. 巧合；a remarkable occurrence of similar events | by coincidence＝巧合地 |
