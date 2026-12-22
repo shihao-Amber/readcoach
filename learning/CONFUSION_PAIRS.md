@@ -257,3 +257,21 @@
 |---|---|---|---|
 | conduct | /kənˈdʌkt/ | v. 进行、实施、引导 | conduct an experiment＝进行实验 |
 | execute | /ˈeksɪkjuːt/ | v. 执行、实施（命令、计划） | execute a plan＝执行计划 |
+
+## 28. electricity ↔ electric power
+
+用户把 `electricity` 译成“电力”；`electricity` 是“电、电学”，`electric power` 才是“电力”。
+
+| 词/短语 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| electricity | /ɪˌlekˈtrɪsəti/ | n. 电、电学；the energy carried by electric current | the science of electricity＝电学 |
+| electric power | /ɪˈlektrɪk ˈpaʊər/ | 电力、电能 | generate electric power＝发电 |
+
+## 29. ancient ↔ ancients
+
+用户把 `ancients` 译成“古代的”；这里需要名词“古人”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| ancient | /ˈeɪnʃənt/ | adj. 古代的、古老的 | ancient Greek philosophers＝古希腊哲学家 |
+| ancients | /ˈeɪnʃənts/ | n. 古人（复数） | what the ancients knew＝古人所知道的 |
