@@ -63,3 +63,12 @@
 |---|---|---|---|
 | charge | /tʃɑːrdʒ/ | n. 电荷；费用；v. 充电、收费 | objects with electrical charges＝带电荷的物体 |
 | energy | /ˈenərdʒi/ | n. 能量 | electrical energy＝电能 |
+
+## 7. pole ↔ polarity
+
+用户把 `polarity` 译成“磁极/极点”，很可能混了 `pole`。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| pole | /poʊl/ | n. 极、极点；杆 | the north pole＝北极 |
+| polarity | /pəˈlærəti/ | n. 极性 | depending on polarity＝取决于极性 |
