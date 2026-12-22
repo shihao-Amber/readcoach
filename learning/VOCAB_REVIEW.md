@@ -246,3 +246,8 @@ observation、experimentation、contribution、knowledge、in his honor、togeth
 ## 已通过（2026-12-22，William Gilbert 第 11 组）
 
 magnet、magnetic、discovery、physics、investigate
+
+## 已通过（2026-12-22，William Gilbert 第 12 组）
+
+experiment、include、magnetize、fur、plastic、or the like、magnetic mountain、yank out、fittings、approach
+（approach 本题组答“方法”通过；D 段 `ships would never approach` 里的另一个义项是“靠近”，两个都要记）

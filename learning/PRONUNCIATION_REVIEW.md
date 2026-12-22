@@ -31,6 +31,7 @@
 | authoritative | UK /ɔːˈθɒrətətɪv/；US /ɔːˈθɔːrətətɪv/ | 重音在 thor；au-THOR-i-ta-tive；authority n. 权威。 | William Gilbert，第 26 组 |
 | philosophy | UK /fɪˈlɒsəfi/；US /fəˈlɑːsəfi/ | 重音在 los；phi-LOS-o-phy；不是 /ˈfɪləsəfi/。 | William Gilbert，第 26 组 |
 | physician | /fɪˈzɪʃən/ | 重音在第二音节 zish；phy-SI-cian；ph 读 /f/，-cian 读 /ʃən/。 | William Gilbert 词汇复习第 3 组（方括号标记） |
+| execute | /ˈeksɪkjuːt/ | 重音在第一音节 ex；EX-e-cute；不是 /ˌeksəˈkjuːt/。 | William Gilbert 词汇复习第 12 组（方括号标记） |
 
 ## 已复习
 
