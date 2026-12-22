@@ -25,6 +25,11 @@
 | used | 动词过去式 /juːzd/；“used to” /ˈjuːst tə/ | `he used experiments` 里是动词过去式，读 /juːzd/；“过去常常”的 used to 读 /juːst tə/。 | William Gilbert，第 24 组 |
 | pure | UK /pjʊə/；US /pjʊr/ | 一个音节（或英音两音节滑动）；不要读成 /pʊr/。 | William Gilbert，第 24 组 |
 | scientific | /ˌsaɪənˈtɪfɪk/ | 重音在第三音节 tí；sci-en-TI-fic；名词 science。 | William Gilbert，第 25 组 |
+| knowledge | UK /ˈnɒlɪdʒ/；US /ˈnɑːlɪdʒ/ | 开头 k 不发音；读作 /ˈnɒlɪdʒ/，不是 /kəˈnɒlɪdʒ/。 | William Gilbert，第 25 组 |
+| magneto | UK /mæɡˈniːtəʊ/；US /mæɡˈniːtoʊ/ | 重音在 ni；mag-NEE-to，不是 MAG-ne-to。 | William Gilbert，第 25 组 |
+| experimentation | /ɪkˌsperɪmenˈteɪʃən/ | 重音在 ta；ex-per-i-men-TAY-tion；之前句子里的 IPA 这一处要更正。 | William Gilbert，第 26 组 |
+| authoritative | UK /ɔːˈθɒrətətɪv/；US /ɔːˈθɔːrətətɪv/ | 重音在 thor；au-THOR-i-ta-tive；authority n. 权威。 | William Gilbert，第 26 组 |
+| philosophy | UK /fɪˈlɒsəfi/；US /fəˈlɑːsəfi/ | 重音在 los；phi-LOS-o-phy；不是 /ˈfɪləsəfi/。 | William Gilbert，第 26 组 |
 
 ## 已复习
 

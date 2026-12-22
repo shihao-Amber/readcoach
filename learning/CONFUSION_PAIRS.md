@@ -81,3 +81,13 @@
 |---|---|---|---|
 | method | /ˈmeθəd/ | n. 方法；way of doing something | His research method was revolutionary.＝他的研究方法具有革命性。 |
 | theory | /ˈθɪri/ | n. 理论；an idea or set of ideas explaining something | Einstein's theory of relativity＝爱因斯坦的相对论 |
+
+## 9. deductive ↔ deceptive ↔ misleading
+
+用户把 `deductive` 译成“误导性的”，很可能混了 `deceptive` 或 `misleading`。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| deductive | /dɪˈdʌktɪv/ | adj. 演绎的；based on logical deduction | deductive reasoning＝演绎推理 |
+| deceptive | /dɪˈseptɪv/ | adj. 欺骗性的；likely to make people believe something false | a deceptive smile＝欺骗性的微笑 |
+| misleading | /ˌmɪsˈliːdɪŋ/ | adj. 误导性的；giving the wrong idea | misleading information＝误导性信息 |
