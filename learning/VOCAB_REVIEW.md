@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-23：复习 William Gilbert 全篇词汇，第 16 组已评。当前 48 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature、perfectly、all by itself、heavenly、electricity、ancients、knighted、chemistry、involved、mineral）；沉淀词 110 个（第 16 组新增 chemistry、involved、mineral）。篇末写作统一延后。
+> 2026-12-23：复习 William Gilbert 全篇词汇，第 17 组已评。当前 49 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature、perfectly、all by itself、heavenly、electricity、ancients、knighted、iron、magnetic properties、nothing more than、King James）；沉淀词 114 个（第 17 组新增 iron、magnetic properties、nothing more than、King James；mineral、involved、chemistry 已答对并摘星，但仍保留在沉淀中）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -54,9 +54,11 @@
 | ⭐ electricity /ɪˌlekˈtrɪsəti/ | n. 电；电学；the energy carried by electric current | `the science of electricity`＝电学；`electric power`＝电力。 |
 | ⭐ ancients /ˈeɪnʃənts/ | n. 古人；the people of ancient times | `what the ancients knew`＝古人所知道的；ancient adj. 古代的。 |
 | ⭐ knighted /ˈnaɪtɪd/ | v. 封为骑士、授予爵士（knight 的过去式/过去分词） | `later knighted by the Queen`＝后来被女王封为爵士；不是“终结”。 |
-| ⭐ chemistry /ˈkemɪstri/ | n. 化学；the science of substances | chemistry 是化学；chemist 是化学家。 |
-| ⭐ involved /ɪnˈvɑːlvd/ | adj. 涉及的、有关的、卷入的；connected with or taking part in | `the mysticism of alchemy involved`＝所涉及的炼金术神秘主义；不是“参与其中”。 |
-| ⭐ mineral /ˈmɪnərəl/ | n. 矿物、矿石；a natural substance found in the earth | `strange minerals`＝奇怪的矿物；不是“少数的”。 |
+| ⭐ iron /ˈaɪərn/ | n. 铁；a strong metal | `attract iron`＝吸铁；steel 才是“钢”。 |
+| ⭐ magnetic properties /mæɡˈnetɪk ˈprɑːpərtiz/ | 磁性、磁特性；the qualities of being magnetic | `possessed magnetic properties`＝具有磁性；property 是“性质”，不是“财产”。 |
+| ⭐ nothing more than /ˈnʌθɪŋ mɔːr ðæn/ | 不过是、仅仅是；only / merely | `nothing more than that...`＝不过是……；no more than＝不超过。 |
+| ⭐ King James /kɪŋ dʒeɪmz/ | 詹姆斯国王、詹姆士一世；King James I of England | `personal physician to King James`＝詹姆士一世的私人医生；不是“简王”。 |
+
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
@@ -113,6 +115,9 @@ knighted；faithfully（因问号仅进沉淀）
 
 **William Gilbert 第 16 组新增（2026-12-23）：**
 chemistry、involved、mineral
+
+**William Gilbert 第 17 组新增（2026-12-23）：**
+iron、magnetic properties、nothing more than、King James
 
 **语境提醒（暂不挂星）：**
 St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal Science Society` 中＝学会（不是一般“社会”）。
@@ -288,3 +293,7 @@ well-known、deserve、grammar school、later、traveled、eventually、settled 
 ## 已通过（2026-12-23，William Gilbert 第 16 组）
 
 until、appointed、personal physician、focus、portion、particularly、great minds
+
+## 已通过（2026-12-23，William Gilbert 第 17 组）
+
+mineral、involved、chemistry、ancient Greeks、electric、Queen

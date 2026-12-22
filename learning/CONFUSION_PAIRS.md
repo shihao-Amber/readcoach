@@ -284,3 +284,30 @@
 |---|---|---|---|
 | chemistry | /ˈkemɪstri/ | n. 化学；the science of substances | studied chemistry＝学化学 |
 | chemist | /ˈkemɪst/ | n. 化学家；a scientist who studies chemistry | a chemist in the lab＝实验室里的化学家 |
+
+## 31. iron ↔ steel
+
+用户把 `iron` 译成“钢铁”；`iron` 是“铁”，`steel` 是“钢”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| iron | /ˈaɪərn/ | n. 铁；a strong metal | attract iron＝吸铁 |
+| steel | /stiːl/ | n. 钢；a strong metal made from iron | steel and iron＝钢和铁 |
+
+## 32. nothing more than ↔ no more than
+
+用户把 `nothing more than` 译成“不超过”；`nothing more than` 是“不过是、仅仅是”，`no more than` 才是“不超过”。
+
+| 表达 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| nothing more than | /ˈnʌθɪŋ mɔːr ðæn/ | 不过是、仅仅是；only / merely | nothing more than that＝不过是那个 |
+| no more than | /noʊ mɔːr ðæn/ | 不超过、至多；at most | no more than ten people＝不超过十人 |
+
+## 33. property（性质） ↔ property（财产）
+
+`property` 有两个常见义项；“磁财产”应改成“磁性质、磁性”。
+
+| 词/搭配 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| property | /ˈprɑːpərti/ | n. 性质、属性；财产 | magnetic properties＝磁性质、磁性 |
+| property | /ˈprɑːpərti/ | n. 财产、房产 | private property＝私有财产 |
