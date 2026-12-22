@@ -212,3 +212,12 @@
 |---|---|---|---|
 | point north | /pɔɪnt nɔːrθ/ | 指向北方 | Compasses always point north.＝指南针总是指向北方。 |
 | point out | /pɔɪnt aʊt/ | 指出、指明 | He pointed out the mistake.＝他指出了错误。 |
+
+## 23. analogy ↔ catalogue
+
+用户把 `analogy` 译成“目录”，很可能混了 `analogy`（类比）和 `catalogue`（目录）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| analogy | /əˈnælədʒi/ | n. 类比；a comparison between two things | on this analogy＝基于这一类比 |
+| catalogue | /ˈkætəlɔːɡ/ | n. 目录；a complete list of items | a catalogue of books＝图书目录 |

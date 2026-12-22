@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-22：复习 William Gilbert 全篇词汇，第 7 组已评。当前 24 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point）；沉淀词 83 个（第 7 组新增 astronomical、point）。篇末写作统一延后。
+> 2026-12-22：复习 William Gilbert 全篇词汇，第 8 组已评。当前 28 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal）；沉淀词 88 个（第 8 组新增 axis、analogy、wobble、crystal；philosophy 因打问号进沉淀）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -33,6 +33,10 @@
 | ⭐ quintessential /ˌkwɪntəˈsenʃəl/ | adj. 典型的、本质的、精髓的 | `his quintessential beliefs`＝他最核心的信念；quintessence n.。 |
 | ⭐ astronomical /ˌæstrəˈnɑːmɪkəl/ | adj. 天文学的；巨大的（非正式） | `astronomical beliefs`＝天文学观点；astronomy n. 天文学；不是 cosmological（宇宙学的）。 |
 | ⭐ point /pɔɪnt/ | v. 指向；n. 点、观点 | `compasses always point north`＝指南针总是指向北方；`point out`＝指出。 |
+| ⭐ axis /ˈæksɪs/ | n. 轴；a line around which something turns | `spin on an axis`＝绕轴旋转；polar axis＝极轴；复数 axes /ˈæksiːz/。 |
+| ⭐ analogy /əˈnælədʒi/ | n. 类比；a comparison between two things | `on this analogy`＝基于这一类比；不是 catalogue（目录）。 |
+| ⭐ wobble /ˈwɑːbəl/ | v. 摇晃、摆动；to move unsteadily from side to side | `would wobble all by itself`＝会自行摆动；不是“扰动”。 |
+| ⭐ crystal /ˈkrɪstəl/ | n. 水晶；a clear hard mineral | `a crystal core`＝水晶核心；crystalline adj. 晶体的。 |
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
@@ -65,6 +69,9 @@ object、positive、negative、questioned、quintessential
 
 **William Gilbert 第 7 组新增（2026-12-22）：**
 astronomical、point
+
+**William Gilbert 第 8 组新增（2026-12-22）：**
+axis、analogy、wobble、crystal、philosophy（philosophy 意思对但打了问号，只进沉淀）
 
 **语境提醒（暂不挂星）：**
 St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal Science Society` 中＝学会（不是一般“社会”）。
@@ -203,3 +210,7 @@ depend on、in addition、stuff、Copernican、whether
 ## 已通过（2026-12-22，William Gilbert 第 7 组）
 
 orbit、universe、equidistant、earth-like、planet、giant、itself、spin
+
+## 已通过（2026-12-22，William Gilbert 第 8 组）
+
+aligned、entire、liken、spherical、proposal
