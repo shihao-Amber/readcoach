@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-23：复习 William Gilbert 全篇词汇，第 14 组已评。当前 44 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature、perfectly、all by itself、heavenly、electricity、ancients）；沉淀词 105 个（第 14 组新增 electricity、ancients）。篇末写作统一延后。
+> 2026-12-23：复习 William Gilbert 全篇词汇，第 15 组已评。当前 45 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate、coin、superstition、entangled、helmsman、repel、polarity、demonstrate、object、positive、negative、questioned、quintessential、astronomical、point、axis、analogy、wobble、crystal、in that、rather than、deductive、foundation、magneto motive force、magnetic potential、unit、ingenious、works、bodies、nature、perfectly、all by itself、heavenly、electricity、ancients、knighted）；沉淀词 107 个（第 15 组新增 knighted；faithfully 因问号只进沉淀）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -53,6 +53,7 @@
 | ⭐ heavenly /ˈhevənli/ | adj. 天体的、天空的；relating to the sky or heaven | `a heavenly orbit`＝天体轨道；不是宗教意义的“天堂的”。 |
 | ⭐ electricity /ɪˌlekˈtrɪsəti/ | n. 电；电学；the energy carried by electric current | `the science of electricity`＝电学；`electric power`＝电力。 |
 | ⭐ ancients /ˈeɪnʃənts/ | n. 古人；the people of ancient times | `what the ancients knew`＝古人所知道的；ancient adj. 古代的。 |
+| ⭐ knighted /ˈnaɪtɪd/ | v. 封为骑士、授予爵士（knight 的过去式/过去分词） | `later knighted by the Queen`＝后来被女王封为爵士；不是“终结”。 |
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
@@ -103,6 +104,9 @@ perfectly、all by itself、heavenly
 
 **William Gilbert 第 14 组新增（2026-12-23）：**
 electricity、ancients
+
+**William Gilbert 第 15 组新增（2026-12-23）：**
+knighted；faithfully（因问号仅进沉淀）
 
 **语境提醒（暂不挂星）：**
 St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal Science Society` 中＝学会（不是一般“社会”）。
@@ -270,3 +274,7 @@ thus、magnetic attraction、cause、force、lodestone、du Fay、express
 ## 已通过（2026-12-23，William Gilbert 第 14 组）
 
 century、see、pioneer、impact、findings、eminent、magnetism、amber
+
+## 已通过（2026-12-23，William Gilbert 第 15 组）
+
+well-known、deserve、grammar school、later、traveled、eventually、settled down、serve
