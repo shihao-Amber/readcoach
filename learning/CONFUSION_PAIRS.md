@@ -138,3 +138,21 @@
 |---|---|---|---|
 | college | /ˈkɑːlɪdʒ/ | n. 学院；a part of a university or a separate institution | St. John's College, Cambridge＝剑桥大学圣约翰学院 |
 | university | /ˌjuːnɪˈvɜːrsəti/ | n. 大学；a large institution of higher education | Cambridge University＝剑桥大学 |
+
+## 15. speculate ↔ predict
+
+用户把 `speculate` 译成“预测”，这里更适合“推测、猜测”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| speculate | /ˈspekjəleɪt/ | v. 推测、猜测；to guess without complete evidence | as Columbus once speculated＝正如哥伦布曾经推测的那样 |
+| predict | /prɪˈdɪkt/ | v. 预测、预言；to say what will happen | predict the result＝预测结果 |
+
+## 16. seafaring ↔ sea power
+
+用户把 `seafaring` 译成“海上霸主”；`seafaring` 只是“航海的”，不是“海上强国”。
+
+| 词/短语 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| seafaring | /ˈsiːferɪŋ/ | adj. 航海的、以航海为业的；travelling by sea | a major seafaring nation＝一个主要航海国家 |
+| sea power | /ˈsiː paʊər/ | n. 海上强国、海上力量；a country or force strong at sea | a major sea power＝一个主要海上强国 |

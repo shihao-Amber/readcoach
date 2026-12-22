@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-22：复习 William Gilbert 全篇词汇，第 2 组已评。当前 8 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal）；沉淀词 65 个（第 2 组新增 medicine、culminate、president、royal）。篇末写作统一延后。
+> 2026-12-22：复习 William Gilbert 全篇词汇，第 3 组已评。当前 10 个 ⭐（accredited、prior to、possessed、substances、medicine、culminate、president、royal、seafaring、speculate）；沉淀词 67 个（第 3 组新增 seafaring、speculate）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -17,6 +17,8 @@
 | ⭐ culminate /ˈkʌlmɪneɪt/ | v. 达到顶点、最终促成；to reach a final or highest point | `culminate in`＝最终导致、以……告终；`All this culminated in his election.`＝这一切最终促成了他的当选。 |
 | ⭐ president /ˈprezɪdənt/ | n. 总统；会长、主席 | `president of the Royal Science Society`＝皇家科学学会会长；不是“总统”。 |
 | ⭐ royal /ˈrɔɪəl/ | adj. 王室的、皇家的；belonging to a king or queen | `Royal Science Society`＝皇家科学学会；忠诚的是 loyal。 |
+| ⭐ seafaring /ˈsiːferɪŋ/ | adj. 航海的、以航海为业的；travelling by sea | `a major seafaring nation`＝一个主要航海国家；不是“海上霸主”（sea power）。 |
+| ⭐ speculate /ˈspekjəleɪt/ | v. 推测、猜测；to guess without complete evidence | `as Columbus once speculated`＝正如哥伦布曾经推测的那样；不是 predict（预测）。 |
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
@@ -31,6 +33,9 @@ accredited、of learning、prior to、possessed、substances
 
 **William Gilbert 第 2 组新增（2026-12-22）：**
 medicine、culminate、president、royal
+
+**William Gilbert 第 3 组新增（2026-12-22）：**
+seafaring、speculate
 
 **语境提醒（暂不挂星）：**
 St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal Science Society` 中＝学会（不是一般“社会”）。
@@ -149,3 +154,7 @@ physician、court、lodestone、jet、specific gravity
 ## 已通过（2026-12-22，William Gilbert 第 2 组）
 
 predate、county、continent、election
+
+## 已通过（2026-12-22，William Gilbert 第 3 组）
+
+outlive、appointment、mysticism、alchemy、transmutation、Spanish Armada、settlement、magnetic compass
