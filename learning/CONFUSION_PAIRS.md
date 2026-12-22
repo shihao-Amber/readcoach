@@ -91,3 +91,23 @@
 | deductive | /dɪˈdʌktɪv/ | adj. 演绎的；based on logical deduction | deductive reasoning＝演绎推理 |
 | deceptive | /dɪˈseptɪv/ | adj. 欺骗性的；likely to make people believe something false | a deceptive smile＝欺骗性的微笑 |
 | misleading | /ˌmɪsˈliːdɪŋ/ | adj. 误导性的；giving the wrong idea | misleading information＝误导性信息 |
+
+## 10. prior ↔ primary
+
+用户把 `prior to` 译成“首要的”，很可能混了 `prior`（先前的）和 `primary`（首要的）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| prior | /ˈpraɪər/ | adj. 先前的、优先的；earlier | Prior to him, ...＝在他之前……；prior experience＝先前的经验 |
+| primary | /ˈpraɪmeri/ | adj. 首要的、主要的、初级的；most important or basic | primary school＝小学；primary concern＝首要关切 |
+
+`prior to` 是固定搭配，意思是“在……之前”，不是“首要的”。
+
+## 11. possess ↔ produce
+
+用户把 `possessed` 译成“产生”，很可能混了 `possess`（拥有、具有）和 `produce`（生产、产生）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| possess | /pəˈzes/ | v. 拥有、具有；to have or own | possessed magnetic properties＝具有磁性 |
+| produce | /prəˈduːs/ | v. 生产、产生；to make or create | produce a result＝产生结果；过去式 produced /prəˈduːst/ |

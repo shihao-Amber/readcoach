@@ -2,12 +2,17 @@
 
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
-> 全篇核心词汇复习完成（2026-12-20）；当前 0 个 ⭐。沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。当前沉淀词 56 个（见下）。
-> 2026-12-22：开始复习 William Gilbert 全篇词汇（第 1 组：accredited、physician、court、of learning、prior to、lodestone、possessed、substances、jet、specific gravity）；上一篇的 56 个沉淀词保留。篇末写作继续统一延后。
+> How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
+> 2026-12-22：复习 William Gilbert 全篇词汇，第 1 组已评。当前 4 个 ⭐（accredited、prior to、possessed、substances）；沉淀词 61 个（新增 accredited、of learning、prior to、possessed、substances）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
-（目前无带 ⭐ 的词）
+| 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
+|---|---|---|
+| ⭐ accredited /əˈkredɪtɪd/ | adj. 公认的、获官方认可的；officially recognized | `the accredited father of...`＝公认的……之父；accredit v.；accreditation n. |
+| ⭐ prior to /ˈpraɪər tə/ | 在……之前；before | `Prior to him, ...`＝在他之前；prior adj. 先前的；不是 primary（首要的）。 |
+| ⭐ possessed /pəˈzest/ | v. 具有、拥有（possess 的过去式/过去分词）；had or owned | `possessed magnetic properties`＝具有磁性；possess v.；possession n. |
+| ⭐ substances /ˈsʌbstənsɪz/ | n. 物质；materials with particular properties | `substances of small specific gravity`＝比重小的物质；substance 单数。 |
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
@@ -16,6 +21,9 @@ disguise、adorn、amply、save one's own skin、unscrupulous、hoodwinked、dev
 
 **本轮复习中答错、答非所问或打问号的 46 个：**
 predator、prey、strip、roughly、deceit、spot falsehood、just as important、tangled webs、physical cues、secret art of deception、lie detector、accurately、assess、emotional states、as such、polygraph、respiration、in turn、interpret、clusters、suggest、countenance、neurological、insincere、written all over the face、spontaneous、conceal、forehead、wrinkle、grief、by contrast、angry scowl、replicate、at will、one of the easiest、counterfeit、zygomaticus major、grin、catch、orbicularis oculi、crinkle、absence、strained、experiencing、funny joke、musculature
+
+**William Gilbert 第 1 组新增（2026-12-22）：**
+accredited、of learning、prior to、possessed、substances
 
 > 以下“已通过”只表示 ⭐ 已摘，不代表长期掌握；部分词仍在上面的沉淀词中。
 
@@ -123,3 +131,7 @@ crinkle、absence、strained、lowered eyebrows、one reason why、laugh、mobil
 ## 已通过（2026-12-20，收尾组）
 
 experiencing、the person being tested、one side of the face、breaks into a smile、actors、politicians、true feelings、television studio、conscious control、funny joke
+
+## 已通过（2026-12-22，William Gilbert 第 1 组）
+
+physician、court、lodestone、jet、specific gravity
