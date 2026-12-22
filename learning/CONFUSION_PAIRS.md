@@ -54,3 +54,12 @@
 | metal | /ˈmetəl/ | n. 金属；a strong solid material such as iron or copper | Metals can be magnetized.＝金属可以被磁化。 |
 | material | /məˈtɪriəl/ | n. 材料、物质；a substance used to make something | rubbing materials such as fur＝用毛皮等材料摩擦 |
 | gold | /ɡoʊld/ | n. 金、黄金；a yellow precious metal | a gold ring＝金戒指 |
+
+## 6. charge ↔ energy
+
+用户把 `electrical charges` 译成“带电能”，可能混了 `charge`（电荷）和 `energy`（能量）。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| charge | /tʃɑːrdʒ/ | n. 电荷；费用；v. 充电、收费 | objects with electrical charges＝带电荷的物体 |
+| energy | /ˈenərdʒi/ | n. 能量 | electrical energy＝电能 |
