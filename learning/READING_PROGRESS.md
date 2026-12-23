@@ -4,12 +4,12 @@
 
 ## 当前
 
-- 当前篇目：Test 1 · Passage 1《William Gilbert and Magnetism》
-- 阶段：全篇 26 组精读完成；词汇复习完成，⭐ 清空；题目 1–13 正在做；下一篇 Test 1 · P2 已确认待备料
+- 当前篇目：Test 1 · Passage 2《The 2003 Heatwave》
+- 阶段：精读第 1 组；题目 14–26 下次做
 - 正确率：—
 - 用时：—
 - 连续两次错同一类：—
-- 下次从哪开始：用户交 William Gilbert 1–13 答案；我备料 Test 1 · P2《The 2003 Heatwave》
+- 下次从哪开始：等第 1 组中文理解，再发第 2 组
 
 ## 已完成
 
