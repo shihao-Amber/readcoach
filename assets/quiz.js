@@ -30,6 +30,10 @@
   var round = null;
   var lastCount = "20";
 
+  function scrollTop() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   function shuffle(list) {
     var a = list.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -105,6 +109,7 @@
     feedbackEl.textContent = "";
     feedbackEl.className = "quiz-feedback";
     nextBtn.hidden = true;
+    nextBtn.disabled = false;
     nextBtn.textContent = "下一题";
 
     var opts = buildOptions(item);
@@ -151,6 +156,7 @@
     correctEl.textContent = String(round.correct);
     progressEl.style.width = ((round.index + 1) / round.total * 100) + "%";
     nextBtn.hidden = false;
+    nextBtn.disabled = false;
     nextBtn.textContent = (round.index + 1 === round.total) ? "看成绩" : "下一题";
   }
 
@@ -166,6 +172,7 @@
 
   function showResult() {
     setOnly(result);
+    scrollTop();
     scoreBig.textContent = round.correct + " / " + round.total;
     scoreNote.textContent = "已答 " + round.answered + " 题；错误 " + round.wrong.length + " 个。";
     missedEl.textContent = "";
@@ -203,6 +210,7 @@
       wrong: []
     };
     setOnly(play);
+    scrollTop();
     renderCurrent();
   }
 
@@ -226,9 +234,14 @@
 
   quitBtn.addEventListener("click", function () {
     setOnly(setup);
+    scrollTop();
   });
 
-  nextBtn.addEventListener("click", nextQuestion);
+  nextBtn.addEventListener("click", function () {
+    if (nextBtn.disabled) return;
+    nextBtn.disabled = true;
+    nextQuestion();
+  });
 
   againBtn.addEventListener("click", startAgain);
 
@@ -240,6 +253,7 @@
 
   changeCountBtn.addEventListener("click", function () {
     setOnly(setup);
+    scrollTop();
   });
 
   document.addEventListener("keydown", function (e) {
