@@ -342,3 +342,13 @@
 |---|---|---|---|
 | magnetic potential | /mæɡˈnetɪk pəˈtenʃəl/ | 磁势 | also known as magnetic potential＝也称为磁势 |
 | magnetic properties | /mæɡˈnetɪk ˈprɑːpərtiz/ | 磁性质、磁性 | possessed magnetic properties＝具有磁性 |
+
+## 37. continental ↔ continuous
+
+用户把 `continental Europe` 里的 `continental` 译成“持续的”，可能和 `continuous` 混了。`continental Europe` 是“欧洲大陆”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| continental | /ˌkɑːntɪˈnentəl/ | adj. 大陆的、欧洲大陆的 | continental Europe＝欧洲大陆 |
+| continuous | /kənˈtɪnjuəs/ | adj. 持续的、连续的 | continuous rain＝持续不断的雨 |
+| continual | /kənˈtɪnjuəl/ | adj. 反复的、频繁的 | continual interruptions＝反复被打断 |
