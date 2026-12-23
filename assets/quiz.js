@@ -23,7 +23,6 @@
   var answeredEl = $("quiz-answered");
   var correctEl = $("quiz-correct");
   var progressEl = $("quiz-progress");
-  var sourceEl = $("quiz-source");
   var quizStarCountEl = $("quiz-star-count");
   var wordEl = $("quiz-word");
   var optionsEl = $("quiz-options");
@@ -173,7 +172,6 @@
     correctEl.textContent = String(round.correct);
     positionEl.textContent = "第 " + (round.index + 1) + " / " + round.total + " 题";
     progressEl.style.width = ((round.index + (round.answered > round.index ? 1 : 0)) / round.total * 100) + "%";
-    sourceEl.textContent = item.src ? "出自：" + item.src : "";
     wordEl.textContent = item.w;
 
     var starCount = parseInt(progress.stars[item.w], 10) || 0;

@@ -397,3 +397,15 @@ code { font-family: Consolas, "SFMono-Regular", monospace; font-size: 15px; back
 .quiz-cut { color: var(--ok); border-color: #b7d4b7; }
 .quiz-star { color: var(--warn); border-color: #dfc9a8; }
 .quiz-mark-status { margin: 10px 0 0; font-size: 14px; color: var(--ink-soft); min-height: 1.4em; }
+.quiz-foot { margin-top: 34px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 12px; line-height: 1.6; }
+.quiz-foot p { margin: 0 0 8px; }
+.quiz-foot .quiz-local-row { margin: 8px 0; }
+.quiz-foot .quiz-local-note { margin: 8px 0 0; }
+.quiz-card { padding: 16px 18px; }
+.quiz-card .quiz-word { font-size: 27px; margin: 4px 0 12px; }
+.quiz-options { gap: 6px; }
+.quiz-option { padding: 9px 12px; }
+.quiz-meta { margin-bottom: 6px; }
+.quiz-progress { margin-bottom: 12px; }
+.quiz-mark { margin-top: 12px; }
+.quiz-actions { margin-top: 10px; }

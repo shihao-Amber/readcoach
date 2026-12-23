@@ -22,9 +22,6 @@
 
 <div class="wrap">
 
-  <h1>沉淀词 · 选择题</h1>
-  <p class="sub">题库共 <strong id="bank-count">114</strong> 个长期沉淀词；本机可测 <strong id="active-count">114</strong> 个。已斩 <strong id="mastered-count">0</strong>，已记星 <strong id="star-count">0</strong> 笔。每轮随机抽题，四选一；答完显示知识卡，不用打字。</p>
-
   <section class="quiz-panel quiz-setup" id="quiz-setup">
     <div class="quiz-setup-row">
       <label for="quiz-count">本轮题量</label>
@@ -36,13 +33,6 @@
       </select>
       <button type="button" id="quiz-start">开始本轮</button>
     </div>
-    <p class="note" style="margin-bottom:0">英译中选择题。选项顺序会随机打乱；同一轮不重复；答完先看知识卡，再选“斩”或“星”。</p>
-    <div class="quiz-local-row">
-      <button type="button" class="btn-link" id="quiz-export">下载本机记录</button>
-      <button type="button" class="btn-link" id="quiz-reset-local">清除本机斩/星</button>
-      <span class="quiz-local-status" id="quiz-local-status"></span>
-    </div>
-    <p class="quiz-local-note">斩/星记录保存在本机浏览器；要同步回仓库词表，就点“下载本机记录”发给我。</p>
   </section>
 
   <section id="quiz-play" hidden>
@@ -55,12 +45,22 @@
     <div class="quiz-progress"><span id="quiz-progress"></span></div>
 
     <div class="quiz-card">
-      <p class="quiz-kicker">选出这个词在本篇中的意思</p>
-      <p class="quiz-source" id="quiz-source"></p>
-      <p class="quiz-star-count" id="quiz-star-count" hidden></p>
       <h2 class="quiz-word" id="quiz-word"></h2>
       <div class="quiz-options" id="quiz-options"></div>
       <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+
+      <div class="quiz-mark" id="quiz-mark" hidden>
+        <p class="quiz-star-count" id="quiz-star-count" hidden></p>
+        <div class="quiz-mark-buttons">
+          <button type="button" class="btn-link quiz-cut" id="quiz-cut">斩 · 彻底掌握（移出本机沉淀库）</button>
+          <button type="button" class="btn-link quiz-star" id="quiz-star">星 · 不确定（再记一笔）</button>
+        </div>
+        <p class="quiz-mark-status" id="quiz-mark-status"></p>
+      </div>
+
+      <div class="quiz-actions">
+        <button type="button" id="quiz-next" hidden>下一题</button>
+      </div>
 
       <div class="quiz-knowledge" id="quiz-knowledge" hidden>
         <h3>知识卡</h3>
@@ -72,19 +72,6 @@
           <dt>记忆钩子</dt><dd id="quiz-k-hook"></dd>
           <dt>辨析提醒</dt><dd id="quiz-k-note"></dd>
         </dl>
-      </div>
-
-      <div class="quiz-mark" id="quiz-mark" hidden>
-        <p class="quiz-mark-title">这个词怎么处理？</p>
-        <div class="quiz-mark-buttons">
-          <button type="button" class="btn-link quiz-cut" id="quiz-cut">斩 · 彻底掌握（移出本机沉淀库）</button>
-          <button type="button" class="btn-link quiz-star" id="quiz-star">星 · 不确定（再记一笔）</button>
-        </div>
-        <p class="quiz-mark-status" id="quiz-mark-status"></p>
-      </div>
-
-      <div class="quiz-actions">
-        <button type="button" id="quiz-next" hidden>下一题</button>
       </div>
     </div>
   </section>
@@ -104,6 +91,16 @@
       <button type="button" class="btn-link" id="quiz-redo-wrong">只重做本轮错题</button>
       <button type="button" class="btn-link" id="quiz-change-count">更改题量</button>
     </div>
+  </section>
+
+  <section class="quiz-foot">
+    <p>题库共 <strong id="bank-count">114</strong> 个长期沉淀词；本机可测 <strong id="active-count">114</strong> 个。已斩 <strong id="mastered-count">0</strong>，已记星 <strong id="star-count">0</strong> 笔。</p>
+    <div class="quiz-local-row">
+      <button type="button" class="btn-link" id="quiz-export">下载本机记录</button>
+      <button type="button" class="btn-link" id="quiz-reset-local">清除本机斩/星</button>
+      <span class="quiz-local-status" id="quiz-local-status"></span>
+    </div>
+    <p class="quiz-local-note">英译中选择题；选项随机，同一轮不重复；答题后显示知识卡。“斩/星”保存在本机浏览器，要同步回仓库词表就下载记录发我。</p>
   </section>
 
 </div>
