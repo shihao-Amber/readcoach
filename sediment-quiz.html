@@ -23,7 +23,7 @@
 <div class="wrap">
 
   <h1>沉淀词 · 选择题</h1>
-  <p class="sub">题库共 <strong id="bank-count">114</strong> 个长期沉淀词。每轮随机抽题，四选一；点选项立即判断，不用打字。</p>
+  <p class="sub">题库共 <strong id="bank-count">114</strong> 个长期沉淀词；本机可测 <strong id="active-count">114</strong> 个。已斩 <strong id="mastered-count">0</strong>，已记星 <strong id="star-count">0</strong> 笔。每轮随机抽题，四选一；答完显示知识卡，不用打字。</p>
 
   <section class="quiz-panel quiz-setup" id="quiz-setup">
     <div class="quiz-setup-row">
@@ -36,7 +36,13 @@
       </select>
       <button type="button" id="quiz-start">开始本轮</button>
     </div>
-    <p class="note" style="margin-bottom:0">英译中选择题。选项顺序会随机打乱；同一轮不重复；答完可以只重做错题。</p>
+    <p class="note" style="margin-bottom:0">英译中选择题。选项顺序会随机打乱；同一轮不重复；答完先看知识卡，再选“斩”或“星”。</p>
+    <div class="quiz-local-row">
+      <button type="button" class="btn-link" id="quiz-export">下载本机记录</button>
+      <button type="button" class="btn-link" id="quiz-reset-local">清除本机斩/星</button>
+      <span class="quiz-local-status" id="quiz-local-status"></span>
+    </div>
+    <p class="quiz-local-note">斩/星记录保存在本机浏览器；要同步回仓库词表，就点“下载本机记录”发给我。</p>
   </section>
 
   <section id="quiz-play" hidden>
@@ -51,9 +57,32 @@
     <div class="quiz-card">
       <p class="quiz-kicker">选出这个词在本篇中的意思</p>
       <p class="quiz-source" id="quiz-source"></p>
+      <p class="quiz-star-count" id="quiz-star-count" hidden></p>
       <h2 class="quiz-word" id="quiz-word"></h2>
       <div class="quiz-options" id="quiz-options"></div>
       <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+
+      <div class="quiz-knowledge" id="quiz-knowledge" hidden>
+        <h3>知识卡</h3>
+        <dl class="quiz-knowledge-list">
+          <dt>音标</dt><dd id="quiz-k-ipa"></dd>
+          <dt>简单英文</dt><dd id="quiz-k-en"></dd>
+          <dt>例句/搭配</dt><dd id="quiz-k-ex"></dd>
+          <dt>词根/词族</dt><dd id="quiz-k-root"></dd>
+          <dt>记忆钩子</dt><dd id="quiz-k-hook"></dd>
+          <dt>辨析提醒</dt><dd id="quiz-k-note"></dd>
+        </dl>
+      </div>
+
+      <div class="quiz-mark" id="quiz-mark" hidden>
+        <p class="quiz-mark-title">这个词怎么处理？</p>
+        <div class="quiz-mark-buttons">
+          <button type="button" class="btn-link quiz-cut" id="quiz-cut">斩 · 彻底掌握（移出本机沉淀库）</button>
+          <button type="button" class="btn-link quiz-star" id="quiz-star">星 · 不确定（再记一笔）</button>
+        </div>
+        <p class="quiz-mark-status" id="quiz-mark-status"></p>
+      </div>
+
       <div class="quiz-actions">
         <button type="button" id="quiz-next" hidden>下一题</button>
       </div>
@@ -66,6 +95,10 @@
     <p class="quiz-score-note" id="quiz-score-note"></p>
     <h3>本轮错题</h3>
     <ul class="quiz-missed" id="quiz-missed"></ul>
+    <div id="quiz-marks-wrap" hidden>
+      <h3>本轮标记</h3>
+      <ul class="quiz-missed" id="quiz-marks"></ul>
+    </div>
     <div class="quiz-result-actions">
       <button type="button" id="quiz-again">再来一轮</button>
       <button type="button" class="btn-link" id="quiz-redo-wrong">只重做本轮错题</button>
@@ -80,6 +113,7 @@
 </footer>
 
 <script src="assets/sediment-data.js"></script>
+<script src="assets/sediment-details.js"></script>
 <script src="assets/quiz.js"></script>
 </body>
 </html>

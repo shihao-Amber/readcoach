@@ -2,6 +2,8 @@
   "use strict";
 
   var WORDS = window.SEDIMENT_WORDS || [];
+  var DETAILS = window.SEDIMENT_DETAILS || {};
+  var STORE_KEY = "readcoach-sediment-quiz-v1";
   var $ = function (id) { return document.getElementById(id); };
 
   var setup = $("quiz-setup");
@@ -10,25 +12,80 @@
   var countSelect = $("quiz-count");
   var startBtn = $("quiz-start");
   var quitBtn = $("quiz-quit");
+  var bankCountEl = $("bank-count");
+  var activeCountEl = $("active-count");
+  var masteredCountEl = $("mastered-count");
+  var starSummaryEl = $("star-count");
+  var localStatusEl = $("quiz-local-status");
+  var exportBtn = $("quiz-export");
+  var resetLocalBtn = $("quiz-reset-local");
   var positionEl = $("quiz-position");
   var answeredEl = $("quiz-answered");
   var correctEl = $("quiz-correct");
   var progressEl = $("quiz-progress");
   var sourceEl = $("quiz-source");
+  var quizStarCountEl = $("quiz-star-count");
   var wordEl = $("quiz-word");
   var optionsEl = $("quiz-options");
   var feedbackEl = $("quiz-feedback");
+  var knowledgeEl = $("quiz-knowledge");
+  var markEl = $("quiz-mark");
+  var markStatusEl = $("quiz-mark-status");
+  var cutBtn = $("quiz-cut");
+  var starBtn = $("quiz-star");
   var nextBtn = $("quiz-next");
   var scoreBig = $("quiz-score-big");
   var scoreNote = $("quiz-score-note");
   var missedEl = $("quiz-missed");
+  var marksWrap = $("quiz-marks-wrap");
+  var marksEl = $("quiz-marks");
   var againBtn = $("quiz-again");
   var redoWrongBtn = $("quiz-redo-wrong");
   var changeCountBtn = $("quiz-change-count");
-  var bankCountEl = $("bank-count");
+
+  var kEls = {
+    ipa: $("quiz-k-ipa"),
+    en: $("quiz-k-en"),
+    ex: $("quiz-k-ex"),
+    root: $("quiz-k-root"),
+    hook: $("quiz-k-hook"),
+    note: $("quiz-k-note")
+  };
 
   var round = null;
   var lastCount = "20";
+  var progress = loadProgress();
+
+  function loadProgress() {
+    try {
+      var raw = window.localStorage.getItem(STORE_KEY);
+      var p = raw ? JSON.parse(raw) : {};
+      return {
+        removed: p && p.removed && typeof p.removed === "object" ? p.removed : {},
+        stars: p && p.stars && typeof p.stars === "object" ? p.stars : {}
+      };
+    } catch (e) {
+      return { removed: {}, stars: {} };
+    }
+  }
+
+  function saveProgress() {
+    try {
+      window.localStorage.setItem(STORE_KEY, JSON.stringify(progress));
+    } catch (e) {
+      /* 浏览器禁用 localStorage 时仍允许本轮练习，只是不持久化 */
+    }
+  }
+
+  function activeWords() {
+    return WORDS.filter(function (w) { return !progress.removed[w.w]; });
+  }
+
+  function totalStarMarks() {
+    return Object.keys(progress.stars).reduce(function (sum, key) {
+      return sum + (parseInt(progress.stars[key], 10) || 0);
+    }, 0);
+  }
 
   function scrollTop() {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -51,7 +108,15 @@
     result.hidden = section !== result;
   }
 
-  function optionButton(letter, text, option, opts) {
+  function updatePoolInfo() {
+    if (bankCountEl) bankCountEl.textContent = String(WORDS.length);
+    if (activeCountEl) activeCountEl.textContent = String(activeWords().length);
+    if (masteredCountEl) masteredCountEl.textContent = String(Object.keys(progress.removed).length);
+    if (starSummaryEl) starSummaryEl.textContent = String(totalStarMarks());
+    if (startBtn) startBtn.disabled = activeWords().length === 0;
+  }
+
+  function optionButton(letter, text, option) {
     var btn = document.createElement("button");
     btn.type = "button";
     btn.className = "quiz-option";
@@ -62,9 +127,7 @@
     textEl.textContent = text;
     btn.appendChild(letterEl);
     btn.appendChild(textEl);
-    btn.addEventListener("click", function () {
-      handleAnswer(option, btn, opts);
-    });
+    btn.addEventListener("click", function () { handleAnswer(option, btn); });
     return btn;
   }
 
@@ -88,10 +151,17 @@
       }
     }
     var options = [{ text: item.m, correct: true }];
-    selected.forEach(function (o) {
-      options.push({ text: o.m, correct: false });
-    });
+    selected.forEach(function (o) { options.push({ text: o.m, correct: false }); });
     return shuffle(options);
+  }
+
+  function renderKnowledge(item) {
+    var d = DETAILS[item.w] || {};
+    var fields = ["ipa", "en", "ex", "root", "hook", "note"];
+    fields.forEach(function (field) {
+      if (kEls[field]) kEls[field].textContent = d[field] || "—";
+    });
+    knowledgeEl.hidden = false;
   }
 
   function renderCurrent() {
@@ -105,9 +175,24 @@
     progressEl.style.width = ((round.index + (round.answered > round.index ? 1 : 0)) / round.total * 100) + "%";
     sourceEl.textContent = item.src ? "出自：" + item.src : "";
     wordEl.textContent = item.w;
+
+    var starCount = parseInt(progress.stars[item.w], 10) || 0;
+    if (starCount > 0) {
+      quizStarCountEl.textContent = "本机已记星 ×" + starCount;
+      quizStarCountEl.hidden = false;
+    } else {
+      quizStarCountEl.hidden = true;
+    }
+
     optionsEl.textContent = "";
     feedbackEl.textContent = "";
     feedbackEl.className = "quiz-feedback";
+    knowledgeEl.hidden = true;
+    markEl.hidden = true;
+    markStatusEl.textContent = "";
+    round.currentMarked = false;
+    cutBtn.disabled = false;
+    starBtn.disabled = false;
     nextBtn.hidden = true;
     nextBtn.disabled = false;
     nextBtn.textContent = "下一题";
@@ -115,11 +200,11 @@
     var opts = buildOptions(item);
     var letters = ["A", "B", "C", "D"];
     opts.forEach(function (option, i) {
-      optionsEl.appendChild(optionButton(letters[i], option.text, option, opts));
+      optionsEl.appendChild(optionButton(letters[i], option.text, option));
     });
   }
 
-  function handleAnswer(option, btn, opts) {
+  function handleAnswer(option, btn) {
     if (!round) return;
     var item = round.items[round.index];
     if (round.answered > round.index) return;
@@ -155,9 +240,40 @@
     answeredEl.textContent = String(round.answered);
     correctEl.textContent = String(round.correct);
     progressEl.style.width = ((round.index + 1) / round.total * 100) + "%";
+
+    renderKnowledge(item);
+    markEl.hidden = false;
     nextBtn.hidden = false;
     nextBtn.disabled = false;
     nextBtn.textContent = (round.index + 1 === round.total) ? "看成绩" : "下一题";
+  }
+
+  function markWord(status) {
+    if (!round || round.currentMarked) return;
+    if (round.answered <= round.index) return;
+    var item = round.items[round.index];
+    if (!item) return;
+
+    round.currentMarked = true;
+    cutBtn.disabled = true;
+    starBtn.disabled = true;
+
+    if (status === "cut") {
+      progress.removed[item.w] = new Date().toISOString();
+      delete progress.stars[item.w];
+      saveProgress();
+      round.marks.push({ word: item.w, status: "cut" });
+      markStatusEl.textContent = "已斩：移出本机题目库，下一轮不再出现。";
+    } else {
+      progress.stars[item.w] = (parseInt(progress.stars[item.w], 10) || 0) + 1;
+      saveProgress();
+      round.marks.push({ word: item.w, status: "star", count: progress.stars[item.w] });
+      markStatusEl.textContent = "已记星 ×" + progress.stars[item.w] + "：仍保留在题目库里，之后还会出现。";
+      quizStarCountEl.textContent = "本机已记星 ×" + progress.stars[item.w];
+      quizStarCountEl.hidden = false;
+    }
+    updatePoolInfo();
+    if (localStatusEl) localStatusEl.textContent = "本机记录已保存";
   }
 
   function nextQuestion() {
@@ -196,7 +312,31 @@
         missedEl.appendChild(li);
       });
     }
-    redoWrongBtn.hidden = round.wrong.length === 0;
+
+    marksEl.textContent = "";
+    if (round.marks.length) {
+      marksWrap.hidden = false;
+      round.marks.forEach(function (mark) {
+        var li = document.createElement("li");
+        var w = document.createElement("span");
+        w.className = "m-word";
+        w.textContent = mark.word;
+        var s = document.createElement("span");
+        s.className = "m-meaning";
+        s.textContent = mark.status === "cut" ? "— 已斩（移出本机沉淀库）" : "— 记星 ×" + mark.count;
+        li.appendChild(w);
+        li.appendChild(s);
+        marksEl.appendChild(li);
+      });
+    } else {
+      marksWrap.hidden = true;
+    }
+
+    var redoItems = round.wrong.filter(function (item) {
+      return !progress.removed[item.w];
+    });
+    redoWrongBtn.hidden = redoItems.length === 0;
+    redoWrongBtn.dataset.count = String(redoItems.length);
   }
 
   function startRound(items) {
@@ -207,7 +347,9 @@
       index: 0,
       answered: 0,
       correct: 0,
-      wrong: []
+      wrong: [],
+      marks: [],
+      currentMarked: false
     };
     setOnly(play);
     scrollTop();
@@ -215,17 +357,39 @@
   }
 
   function startFromBank(count) {
-    var n = count === "all" ? WORDS.length : parseInt(count, 10);
+    var pool = activeWords();
+    if (!pool.length) {
+      setOnly(setup);
+      updatePoolInfo();
+      if (localStatusEl) localStatusEl.textContent = "本机已无题目；可以清除本机记录恢复全部。";
+      return;
+    }
+    var n = count === "all" ? pool.length : parseInt(count, 10);
     if (isNaN(n) || n <= 0) n = 20;
-    if (n > WORDS.length) n = WORDS.length;
-    startRound(shuffle(WORDS).slice(0, n));
+    if (n > pool.length) n = pool.length;
+    startRound(shuffle(pool).slice(0, n));
   }
 
-  function startAgain() {
-    startFromBank(lastCount);
+  function exportProgress() {
+    var payload = {
+      exportedAt: new Date().toISOString(),
+      removed: progress.removed,
+      stars: progress.stars
+    };
+    var blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "readcoach-sediment-progress.json";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    if (localStatusEl) localStatusEl.textContent = "已下载本机记录";
   }
 
   if (bankCountEl) bankCountEl.textContent = String(WORDS.length);
+  updatePoolInfo();
 
   startBtn.addEventListener("click", function () {
     lastCount = countSelect.value;
@@ -243,10 +407,17 @@
     nextQuestion();
   });
 
-  againBtn.addEventListener("click", startAgain);
+  cutBtn.addEventListener("click", function () { markWord("cut"); });
+  starBtn.addEventListener("click", function () { markWord("star"); });
+
+  againBtn.addEventListener("click", function () {
+    startFromBank(lastCount);
+  });
 
   redoWrongBtn.addEventListener("click", function () {
-    var wrong = round ? round.wrong.slice() : [];
+    var wrong = round ? round.wrong.filter(function (item) {
+      return !progress.removed[item.w];
+    }) : [];
     if (!wrong.length) return;
     startRound(wrong);
   });
@@ -256,11 +427,25 @@
     scrollTop();
   });
 
+  exportBtn.addEventListener("click", exportProgress);
+
+  resetLocalBtn.addEventListener("click", function () {
+    if (!window.confirm("清除本机全部“斩/星”记录？只影响本机浏览器，不修改 GitHub 上的词表。")) return;
+    progress = { removed: {}, stars: {} };
+    saveProgress();
+    updatePoolInfo();
+    if (localStatusEl) localStatusEl.textContent = "本机斩/星记录已清除";
+    setOnly(setup);
+  });
+
   document.addEventListener("keydown", function (e) {
     if (play.hidden || !round) return;
     if (e.key === "Enter" && !nextBtn.hidden) {
       e.preventDefault();
-      nextQuestion();
+      if (!nextBtn.disabled) {
+        nextBtn.disabled = true;
+        nextQuestion();
+      }
     }
   });
 
