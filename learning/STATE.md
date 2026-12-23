@@ -5,13 +5,13 @@
 - 当前篇目：9分达人 1 · Test 1 · Passage 1《William Gilbert and Magnetism》
 - 材料：`learning/_source/9FD1_T1P1_William_Gilbert.md`
 - 网页：`passages/william-gilbert.html`
-- 当前阶段：全篇 26 组精读完成；词汇复习完成；题目 1–13 待做；沉淀词选择题网页已上线
-- 位置：全篇精读完成；词汇复习全部完成，全部 ⭐ 清空；沉淀词测验：`sediment-quiz.html`
-- 等待用户：先试用网页沉淀词选择题；之后再确认开始题目 1–13
+- 当前阶段：William Gilbert 精读与词汇复习完成；题目 1–13 未做；用户已要求开始下一篇
+- 位置：下一篇候选 Test 1 · Passage 2《The 2003 Heatwave》；索引已给，等待确认
+- 等待用户：确认下一篇索引；确认后先备料（原文/网页/音频/题目），再发第 1 组
 - 上一篇：How to spot a liar? 阅读、题目、词汇复习已完成（8/13）；篇末写作统一延后，已登记到 `learning/WRITING_PENDING.md`
 - 单词复习：`learning/VOCAB_REVIEW.md`（当前 0 个 ⭐；沉淀词 114 个；第 25 组通过：knighted；William Gilbert 全篇词汇复习完成）
 - 复习网页：`sediment-quiz.html`（114 个沉淀词，随机选择题；默认每轮 20 题；答后知识卡；可重做错题；斩/星记在本机浏览器并可下载）
-- 下一步：可先在网页做沉淀词选择题；之后再开始题目 1–13
+- 下一步：备料 Test 1 · P2《The 2003 Heatwave》；William Gilbert 题目 1–13 暂留未做（用户若要跳过再标记）
 - 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London、was、election、president、royal、society、pole、Columbus、Odyssey、approach、because、proposal、method、used、pure、scientific、knowledge、magneto、experimentation、authoritative、philosophy、physician、execute；等用户安排专门时间）
 - 易混词对：`learning/CONFUSION_PAIRS.md`（conduct↔produce；genius↔genuine↔ingenious↔ingenuous；coin↔coincide；garlic↔onion；metal↔material↔gold；charge↔energy；pole↔polarity；method↔theory；deductive↔deceptive↔misleading；prior↔primary；possess↔produce；royal↔loyal；medicine↔pharmacy；college↔university；speculate↔predict；seafaring↔sea power；demonstrate↔reveal；object↔objective；positive/negative↔anode/cathode；astronomical↔cosmological；point north↔point out；analogy↔catalogue；in that↔therefore；foundation↔discovery；work↔works；conduct↔execute；electricity↔electric power；ancient↔ancients；chemistry↔chemist；iron↔steel；nothing more than↔no more than；property（性质）↔property（财产）；mineral/minor/minority；knight/night/knighted/lord/ended；magnetic potential↔magnetic properties）
 - 路线图：William Gilbert 进行中（#21）；路线图第 2 篇 2003 年酷夏尚未备料
