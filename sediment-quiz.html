@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沉淀词 · 选择题 · ReadCoach</title>
+<link rel="stylesheet" href="assets/style.css?v=20261223">
+</head>
+<body>
+
+<header class="site">
+  <div class="inner">
+    <span class="brand"><a href="index.html">ReadCoach</a></span>
+    <nav>
+      <a href="index.html">路线图</a>
+      <a href="sediment-quiz.html">沉淀词测验</a>
+      <a href="library.html">资料库</a>
+      <a href="upload.html">上传</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <h1>沉淀词 · 选择题</h1>
+  <p class="sub">题库共 <strong id="bank-count">114</strong> 个长期沉淀词。每轮随机抽题，四选一；点选项立即判断，不用打字。</p>
+
+  <section class="quiz-panel quiz-setup" id="quiz-setup">
+    <div class="quiz-setup-row">
+      <label for="quiz-count">本轮题量</label>
+      <select id="quiz-count">
+        <option value="10">10 题</option>
+        <option value="20" selected>20 题</option>
+        <option value="40">40 题</option>
+        <option value="all">全部</option>
+      </select>
+      <button type="button" id="quiz-start">开始本轮</button>
+    </div>
+    <p class="note" style="margin-bottom:0">英译中选择题。选项顺序会随机打乱；同一轮不重复；答完可以只重做错题。</p>
+  </section>
+
+  <section id="quiz-play" hidden>
+    <div class="quiz-meta">
+      <span id="quiz-position">第 1 / 20 题</span>
+      <span>已答 <strong id="quiz-answered">0</strong></span>
+      <span>正确 <strong id="quiz-correct">0</strong></span>
+      <button type="button" class="quiz-reset" id="quiz-quit">退出本轮</button>
+    </div>
+    <div class="quiz-progress"><span id="quiz-progress"></span></div>
+
+    <div class="quiz-card">
+      <p class="quiz-kicker">选出这个词在本篇中的意思</p>
+      <p class="quiz-source" id="quiz-source"></p>
+      <h2 class="quiz-word" id="quiz-word"></h2>
+      <div class="quiz-options" id="quiz-options"></div>
+      <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+      <div class="quiz-actions">
+        <button type="button" id="quiz-next" hidden>下一题</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="quiz-panel quiz-result" id="quiz-result" hidden>
+    <h2>本轮完成</h2>
+    <p class="quiz-score-big" id="quiz-score-big">0 / 0</p>
+    <p class="quiz-score-note" id="quiz-score-note"></p>
+    <h3>本轮错题</h3>
+    <ul class="quiz-missed" id="quiz-missed"></ul>
+    <div class="quiz-result-actions">
+      <button type="button" id="quiz-again">再来一轮</button>
+      <button type="button" class="btn-link" id="quiz-redo-wrong">只重做本轮错题</button>
+      <button type="button" class="btn-link" id="quiz-change-count">更改题量</button>
+    </div>
+  </section>
+
+</div>
+
+<footer class="site">
+  <div class="wrap">ReadCoach · 静态站，由 GitHub Pages 托管</div>
+</footer>
+
+<script src="assets/sediment-data.js"></script>
+<script src="assets/quiz.js"></script>
+</body>
+</html>
