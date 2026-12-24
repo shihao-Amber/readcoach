@@ -434,3 +434,12 @@
 |---|---|---|---|
 | past | /pæst/ | adj. 过去的 | in past summers＝在过去的夏天 |
 | last | /læst/ | adj. 上一个的、最近的 | last summer＝去年夏天 |
+
+## 47. the United Nations ↔ the United States
+
+用户把 `the United Nations` 译成“美国”。`the United Nations` 是“联合国”；“美国”是 `the United States`。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| the United Nations | /ðə juːˈnaɪtɪd ˈneɪʃənz/ | 联合国 | The United Nations predicted…＝联合国预测…… |
+| the United States | /ðə juːˈnaɪtɪd steɪts/ | 美国 | the United States economy＝美国经济 |
