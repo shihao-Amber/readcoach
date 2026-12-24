@@ -379,4 +379,4 @@
 |---|---|---|---|
 | Switzerland | /ˈswɪtsərlənd/ | 瑞士 | record highs in Switzerland＝瑞士的最高气温纪录 |
 | Norway | /ˈnɔːrweɪ/ | 挪威 | Norway is in northern Europe＝挪威在北欧 |
-| Norwich | UK /ˈnɔːrɪdʒ/；US /ˈnɔːrwɪtʃ/ | 诺里奇（英国城市） | the University of East Anglia is in Norwich＝东英吉利大学在诺里奇 |
+| Norwich | UK /ˈnɒrɪdʒ/；US /ˈnɔːrwɪtʃ/ | 诺里奇（英国城市） | the University of East Anglia is in Norwich＝东英吉利大学在诺里奇 |

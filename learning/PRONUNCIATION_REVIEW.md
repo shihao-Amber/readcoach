@@ -36,7 +36,7 @@
 | southern | /ˈsʌðərn/ | south 是 /saʊθ/，但 southern 的 th 读 /ð/，重音在第一音节；不要读成 /ˈsaʊðərn/。 | The 2003 Heatwave，第 4 组（开头词表） |
 | from | 强读 /frɒm/；弱读 /frəm/ | 句中通常弱读；不要读成 /fɔːrm/。 | The 2003 Heatwave，第 4 组（开头词表） |
 | Italy | /ˈɪtəli/ | 重音在第一音节；不要读成 /aɪˈtæli/；Italian /ɪˈtæljən/。 | The 2003 Heatwave，第 4 组（开头词表） |
-| Norwich | UK /ˈnɔːrɪdʒ/；US /ˈnɔːrwɪtʃ/ | 文中是英国城市，读 /ˈnɔːrɪdʒ/；不是 Norway /ˈnɔːrweɪ/。 | The 2003 Heatwave，第 4 组（开头词表） |
+| Norwich | UK /ˈnɒrɪdʒ/；US /ˈnɔːrwɪtʃ/ | 文中是英国城市，读 /ˈnɒrɪdʒ/；不是 Norway /ˈnɔːrweɪ/。 | The 2003 Heatwave，第 4 组（开头词表） |
 | records | 名词 /ˈrekərdz/；动词 /rɪˈkɔːrdz/ | temperature records 是名词复数，读 /ˈrekərdz/。 | The 2003 Heatwave，第 4 组（开头词表） |
 
 ## 已复习
