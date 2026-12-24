@@ -48,6 +48,7 @@
 | climate | /ˈklaɪmət/ | 重音第一音节；结尾 -ate 弱读 /ət/，不是 /eɪt/。 | The 2003 Heatwave，第 6 组（方括号词表） |
 | variability | /ˌveriəˈbɪləti/ | 重音在 bil；va-ri-a-BIL-i-ty；词根 vary。 | The 2003 Heatwave，第 6 组（方括号词表） |
 | meteorologist | UK /ˌmiːtiəˈrɒlədʒɪst/；US /ˌmiːtiəˈrɑːlədʒɪst/ | 重音在 rol；me-te-OR-ol-o-gist；气象学家；environmentalist 是环保人士。 | The 2003 Heatwave，第 7 组（方括号标记） |
+| area | UK /ˈeəriə/；US /ˈeriə/ | 重音在第一音节；结尾是 /iə/ 或 /i/；意思是“区域、面积”，不是 sea /siː/（海洋）。 | The 2003 Heatwave，第 8 组（方括号标记） |
 
 ## 已复习
 
