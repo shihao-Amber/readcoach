@@ -398,3 +398,12 @@
 |---|---|---|---|
 | data | /ˈdeɪtə/ | n. 数据、资料 | previous data＝以往的数据 |
 | date | /deɪt/ | n. 日期 | the date of birth＝出生日期 |
+
+## 43. variability ↔ variety
+
+用户把 `climate variability` 译成“环境的多样性”。`variability` 是“变率、可变性”；`variety` 是“多样性、种类”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| variability | /ˌveriəˈbɪləti/ | n. 变率、可变性 | natural climate variability＝自然气候变率 |
+| variety | /vəˈraɪəti/ | n. 多样性、种类 | a variety of…＝各种各样的…… |

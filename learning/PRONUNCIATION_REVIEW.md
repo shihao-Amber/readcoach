@@ -38,6 +38,15 @@
 | Italy | /ˈɪtəli/ | 重音在第一音节；不要读成 /aɪˈtæli/；Italian /ɪˈtæljən/。 | The 2003 Heatwave，第 4 组（开头词表） |
 | Norwich | UK /ˈnɒrɪdʒ/；US /ˈnɔːrwɪtʃ/ | 文中是英国城市，读 /ˈnɒrɪdʒ/；不是 Norway /ˈnɔːrweɪ/。 | The 2003 Heatwave，第 4 组（开头词表） |
 | records | 名词 /ˈrekərdz/；动词 /rɪˈkɔːrdz/ | temperature records 是名词复数，读 /ˈrekərdz/。 | The 2003 Heatwave，第 4 组（开头词表） |
+| data | /ˈdeɪtə/ | 重音在第一音节；英音多用 /ˈdeɪtə/，美音也有 /ˈdætə/。 | The 2003 Heatwave，第 5–6 组（方括号词表） |
+| context | /ˈkɑːntekst/ | 重音在第一音节；con-TEXT 是错的。 | The 2003 Heatwave，第 5–6 组（方括号词表） |
+| excess | 名词 /ɪkˈses/；形容词 /ˈekses/ | `That excess` 是名词，读 /ɪkˈses/；作形容词时重音在前。 | The 2003 Heatwave，第 5–6 组（方括号词表） |
+| realise | /ˈriːəlaɪz/ | 英式拼写；重音第一音节；美式 realize。 | The 2003 Heatwave，第 5–6 组（方括号词表） |
+| considered | /kənˈsɪdərd/ | 重音在第二音节 sid；con-SID-ered。 | The 2003 Heatwave，第 6 组（方括号词表） |
+| directly | /dəˈrektli/ | 重音在 rek；也可读 /daɪˈrektli/。 | The 2003 Heatwave，第 6 组（方括号词表） |
+| director | /dəˈrektər/ | 重音在 rek；也可读 /daɪˈrektər/。 | The 2003 Heatwave，第 6 组（方括号词表） |
+| climate | /ˈklaɪmət/ | 重音第一音节；结尾 -ate 弱读 /ət/，不是 /eɪt/。 | The 2003 Heatwave，第 6 组（方括号词表） |
+| variability | /ˌveriəˈbɪləti/ | 重音在 bil；va-ri-a-BIL-i-ty；词根 vary。 | The 2003 Heatwave，第 6 组（方括号词表） |
 
 ## 已复习
 
