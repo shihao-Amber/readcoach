@@ -32,6 +32,12 @@
 | philosophy | UK /fɪˈlɒsəfi/；US /fəˈlɑːsəfi/ | 重音在 los；phi-LOS-o-phy；不是 /ˈfɪləsəfi/。 | William Gilbert，第 26 组 |
 | physician | /fɪˈzɪʃən/ | 重音在第二音节 zish；phy-SI-cian；ph 读 /f/，-cian 读 /ʃən/。 | William Gilbert 词汇复习第 3 组（方括号标记） |
 | execute | /ˈeksɪkjuːt/ | 重音在第一音节 ex；EX-e-cute；不是 /ˌeksəˈkjuːt/。 | William Gilbert 词汇复习第 12 组（方括号标记） |
+| °C | /dɪˈɡriːz ˈselsiəs/ | 读作 degrees Celsius；3.78°C＝three point seven eight degrees Celsius。 | The 2003 Heatwave，第 4 组 |
+| southern | /ˈsʌðərn/ | south 是 /saʊθ/，但 southern 的 th 读 /ð/，重音在第一音节；不要读成 /ˈsaʊðərn/。 | The 2003 Heatwave，第 4 组（开头词表） |
+| from | 强读 /frɒm/；弱读 /frəm/ | 句中通常弱读；不要读成 /fɔːrm/。 | The 2003 Heatwave，第 4 组（开头词表） |
+| Italy | /ˈɪtəli/ | 重音在第一音节；不要读成 /aɪˈtæli/；Italian /ɪˈtæljən/。 | The 2003 Heatwave，第 4 组（开头词表） |
+| Norwich | UK /ˈnɔːrɪdʒ/；US /ˈnɔːrwɪtʃ/ | 文中是英国城市，读 /ˈnɔːrɪdʒ/；不是 Norway /ˈnɔːrweɪ/。 | The 2003 Heatwave，第 4 组（开头词表） |
+| records | 名词 /ˈrekərdz/；动词 /rɪˈkɔːrdz/ | temperature records 是名词复数，读 /ˈrekərdz/。 | The 2003 Heatwave，第 4 组（开头词表） |
 
 ## 已复习
 

@@ -370,3 +370,13 @@
 |---|---|---|---|
 | national | /ˈnæʃənəl/ | adj. 全国的、国家的 | record national highs＝全国最高气温纪录 |
 | international | /ˌɪntərˈnæʃənəl/ | adj. 国际的 | an international conference＝国际会议 |
+
+## 40. Switzerland / Norway / Norwich
+
+用户把 `Switzerland` 译成“威尔兰”，又把 `Norwich` 说成“挪威”。这三个不是同一个地方：Switzerland 是瑞士，Norway 是挪威，Norwich 是英国城市诺里奇。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| Switzerland | /ˈswɪtsərlənd/ | 瑞士 | record highs in Switzerland＝瑞士的最高气温纪录 |
+| Norway | /ˈnɔːrweɪ/ | 挪威 | Norway is in northern Europe＝挪威在北欧 |
+| Norwich | UK /ˈnɔːrɪdʒ/；US /ˈnɔːrwɪtʃ/ | 诺里奇（英国城市） | the University of East Anglia is in Norwich＝东英吉利大学在诺里奇 |
