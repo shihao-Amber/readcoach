@@ -47,6 +47,7 @@
 | director | /dəˈrektər/ | 重音在 rek；也可读 /daɪˈrektər/。 | The 2003 Heatwave，第 6 组（方括号词表） |
 | climate | /ˈklaɪmət/ | 重音第一音节；结尾 -ate 弱读 /ət/，不是 /eɪt/。 | The 2003 Heatwave，第 6 组（方括号词表） |
 | variability | /ˌveriəˈbɪləti/ | 重音在 bil；va-ri-a-BIL-i-ty；词根 vary。 | The 2003 Heatwave，第 6 组（方括号词表） |
+| meteorologist | UK /ˌmiːtiəˈrɒlədʒɪst/；US /ˌmiːtiəˈrɑːlədʒɪst/ | 重音在 rol；me-te-OR-ol-o-gist；气象学家；environmentalist 是环保人士。 | The 2003 Heatwave，第 7 组（方括号标记） |
 
 ## 已复习
 

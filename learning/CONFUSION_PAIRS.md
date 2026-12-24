@@ -407,3 +407,12 @@
 |---|---|---|---|
 | variability | /ˌveriəˈbɪləti/ | n. 变率、可变性 | natural climate variability＝自然气候变率 |
 | variety | /vəˈraɪəti/ | n. 多样性、种类 | a variety of…＝各种各样的…… |
+
+## 44. consistent ↔ continuous
+
+用户把 `consistent with predictions` 译成“持续的预测”。`consistent` 是“一致的、相符的”；`continuous` 是“持续的、连续的”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| consistent | /kənˈsɪstənt/ | adj. 一致的、相符的 | consistent with predictions＝与预测相符 |
+| continuous | /kənˈtɪnjuəs/ | adj. 持续的、连续的 | continuous rain＝持续不断的雨 |
