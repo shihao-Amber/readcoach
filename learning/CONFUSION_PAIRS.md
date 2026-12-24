@@ -425,3 +425,12 @@
 |---|---|---|---|
 | independent | /ˌɪndɪˈpendənt/ | adj. 独立的 | an independent country＝一个独立国家 |
 | dependent | /dɪˈpendənt/ | adj. 依赖的 | be dependent on…＝依赖…… |
+
+## 46. past ↔ last
+
+用户把 `in past summers` 译成“在上一个夏天”。`past summers` 是“过去的夏天、往年夏天”；`last summer` 是“去年夏天、上一个夏天”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| past | /pæst/ | adj. 过去的 | in past summers＝在过去的夏天 |
+| last | /læst/ | adj. 上一个的、最近的 | last summer＝去年夏天 |

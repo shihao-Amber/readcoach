@@ -53,6 +53,7 @@
 | similar | /ˈsɪmələr/ | 重音在第一音节；similar to＝与……相似；不是 same（相同）。 | The 2003 Heatwave，第 11 组（方括号词表） |
 | statistical | /stəˈtɪstɪkəl/ | 重音在第二音节 tis；sta-TIS-ti-cal；名词 statistics /stəˈtɪstɪks/。 | The 2003 Heatwave，第 12 组（方括号词表） |
 | iconic | UK /aɪˈkɒnɪk/；US /aɪˈkɑːnɪk/ | 重音在第二音节 con；icon 是 /ˈaɪkɒn/；意思“标志性的”。 | The 2003 Heatwave，第 12 组（方括号词表） |
+| admired | UK /ədˈmaɪəd/；US /ədˈmaɪərd/ | 来自 admire /ədˈmaɪər/；意为“受钦佩的、受赞赏的”；不是 admire 的过去式就一定翻成“钦佩”。 | The 2003 Heatwave，第 12 组词卡（方括号标记） |
 
 ## 已复习
 
