@@ -352,3 +352,12 @@
 | continental | /ˌkɑːntɪˈnentəl/ | adj. 大陆的、欧洲大陆的 | continental Europe＝欧洲大陆 |
 | continuous | /kənˈtɪnjuəs/ | adj. 持续的、连续的 | continuous rain＝持续不断的雨 |
 | continual | /kənˈtɪnjuəl/ | adj. 反复的、频繁的 | continual interruptions＝反复被打断 |
+
+## 38. remarkable ↔ iconic
+
+用户连续两次把 `remarkable` 译成“标志性的”。`remarkable` 是“非同寻常的、显著的”；“标志性的”是 `iconic`。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| remarkable | /rɪˈmɑːrkəbəl/ | adj. 非同寻常的、显著的 | a remarkable summer＝一个非同寻常的夏天 |
+| iconic | /aɪˈkɑːnɪk/ | adj. 标志性的、偶像级的 | an iconic building＝一座标志性建筑 |
