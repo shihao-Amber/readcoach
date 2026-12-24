@@ -361,3 +361,12 @@
 |---|---|---|---|
 | remarkable | /rɪˈmɑːrkəbəl/ | adj. 非同寻常的、显著的 | a remarkable summer＝一个非同寻常的夏天 |
 | iconic | /aɪˈkɑːnɪk/ | adj. 标志性的、偶像级的 | an iconic building＝一座标志性建筑 |
+
+## 39. national ↔ international
+
+用户把 `record national highs` 译成“国际新高记录”。`national` 是“全国的、国家的”，`international` 是“国际的”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| national | /ˈnæʃənəl/ | adj. 全国的、国家的 | record national highs＝全国最高气温纪录 |
+| international | /ˌɪntərˈnæʃənəl/ | adj. 国际的 | an international conference＝国际会议 |
