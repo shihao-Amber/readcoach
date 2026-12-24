@@ -416,3 +416,12 @@
 |---|---|---|---|
 | consistent | /kənˈsɪstənt/ | adj. 一致的、相符的 | consistent with predictions＝与预测相符 |
 | continuous | /kənˈtɪnjuəs/ | adj. 持续的、连续的 | continuous rain＝持续不断的雨 |
+
+## 45. independent ↔ dependent
+
+用户把 `The Independent` 译成“依赖”。`Independent` 是“独立的”；“依赖的”是 `dependent`。`The Independent` 是报纸名《独立报》。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| independent | /ˌɪndɪˈpendənt/ | adj. 独立的 | an independent country＝一个独立国家 |
+| dependent | /dɪˈpendənt/ | adj. 依赖的 | be dependent on…＝依赖…… |
