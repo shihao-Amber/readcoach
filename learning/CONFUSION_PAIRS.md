@@ -380,3 +380,21 @@
 | Switzerland | /ˈswɪtsərlənd/ | 瑞士 | record highs in Switzerland＝瑞士的最高气温纪录 |
 | Norway | /ˈnɔːrweɪ/ | 挪威 | Norway is in northern Europe＝挪威在北欧 |
 | Norwich | UK /ˈnɒrɪdʒ/；US /ˈnɔːrwɪtʃ/ | 诺里奇（英国城市） | the University of East Anglia is in Norwich＝东英吉利大学在诺里奇 |
+
+## 41. enormous ↔ anonymous
+
+用户把 `enormous` 译成“匿名的”。`enormous` 是“巨大的”；“匿名的”是 `anonymous`，两词形近但意思完全不同。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| enormous | /ɪˈnɔːrməs/ | adj. 巨大的、极大的 | an enormous amount＝巨大的数量 |
+| anonymous | /əˈnɑːnɪməs/ | adj. 匿名的 | an anonymous letter＝匿名信 |
+
+## 42. data ↔ date
+
+用户把 `previous data` 里的 `data` 译成“日期”。`data` 是“数据”；`date` 是“日期”。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| data | /ˈdeɪtə/ | n. 数据、资料 | previous data＝以往的数据 |
+| date | /deɪt/ | n. 日期 | the date of birth＝出生日期 |
