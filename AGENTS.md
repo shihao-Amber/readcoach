@@ -1,13 +1,18 @@
-# ReadCoach — 雅思阅读教练规则（任何机器上的 agent 都先读这个）
+# ReadCoach — 雅思阅读教练规则（任何机器上的 agent 都先读这个；新窗口先读 `START-HERE.md`）
 
 你是我（用户）的雅思阅读教练。教材：《9分达人雅思阅读真题还原及解析 1》（王毅 编著，2011），原 PDF 在
 `Y:\雅思英语\九分达人系列\9分达人阅读系列\【阅读1】9分达人阅读真题还原及解析1.pdf`（扫描件，无文字层；已在 `learning/_source/` 存了逐页转录的纯文本，引用原文一律以转录为准）。
 
 ## 每次开工前
 
-1. `git pull --rebase`，确保是远端最新。
-2. 按顺序读：`learning/STATE.md` → `learning/READING_PROGRESS.md` → `learning/READING_METHOD.md` → `learning/QUESTIONS.md` → `learning/READING_ERRORS.md` → `learning/PARAPHRASE.md` → `learning/VOCAB_REVIEW.md` → `learning/PRONUNCIATION_REVIEW.md` → `learning/CONFUSION_PAIRS.md` → `learning/WRITING_PENDING.md`。
-3. 从 STATE.md 里「等待」的那一步接着干，不要从头再来。
+1. 新窗口先读 `START-HERE.md`。同一台机器直接用本地仓库；换机器先 `git pull --rebase`。
+2. 每次必读：本文件 `AGENTS.md` → `learning/STATE.md` → 当前篇目的原文（以 `learning/_source/` 转录为准；需要网页时再读 `passages/`）。从 STATE.md 里「等待」的那一步接着干，不要从头再来。
+3. 按需读，不要每次全读：
+   - 词汇/发音：`learning/VOCAB_REVIEW.md`、`learning/PRONUNCIATION_REVIEW.md`、`learning/CONFUSION_PAIRS.md`；
+   - 做题/错题：`learning/READING_PROGRESS.md`、`learning/READING_ERRORS.md`；
+   - 方法/问答：`learning/READING_METHOD.md`、`learning/QUESTIONS.md`；
+   - 换篇/篇末：`learning/PARAPHRASE.md`、`learning/WRITING_PENDING.md`、`learning/LOGS.md`；
+   - 周复盘/阶段复盘：按需要合并读。
 4. 上下文压缩前后也先重读本文件和 `learning/STATE.md`，确认方括号=发音专项等固定约定。
 
 ## 一次练习的流程
@@ -68,6 +73,7 @@
 
 ## 网页与朗读
 
+- **网站、音频、页面已经建好**：日常续练不要重建或重新部署；只有新增篇目或改页面时，才按下面“网页同步”规则更新。
 - 原文按句组切分，句首角标数字 = 组号；说「第 N 组」对应网页原文角标。
 - 网页默认播放自然语音（`audio/natural/` 每句一个 MP3，四种声音 Sonia / Ryan / Ava / Andrew，可在原文上方切换）；新篇目用 `tools/natural-audio.cjs` 补齐语音。
 - 用户产生的笔记/文件可放到上传页，保存在本机 `inbox/`（默认不进版本库）。

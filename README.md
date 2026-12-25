@@ -4,6 +4,8 @@
 
 纯静态站，无构建步骤：`index.html` + `passages/*.html` + `assets/style.css`，可直接由 GitHub Pages 托管。教练规则（`AGENTS.md`）和学习进度（`learning/`）也在本仓库，换机器靠它们同步。
 
+> **新窗口入口：先读 `START-HERE.md`，再读 `AGENTS.md` + `learning/STATE.md`。** 网站已经建好，日常续练不需要重建/部署。
+
 ## 结构
 
 ```
@@ -12,6 +14,7 @@ library.html                   资料库（第 1–7 册 PDF + 封面，仅本�
 upload.html                    本地记录与上传（写笔记、传文件、看 inbox）
 voice-test.html                四种自然语音试听
 AGENTS.md / CLAUDE.md          教练规则与流程（任何机器上的 agent 先读）
+START-HERE.md                  新窗口入口：先读这个，再读 AGENTS.md + learning/STATE.md
 learning/                      学习状态、进度、错题、同义替换（跨机器同步）
 assets/style.css               样式
 assets/speech.js               网页朗读（优先自然语音 MP3，失败时退回浏览器语音）
