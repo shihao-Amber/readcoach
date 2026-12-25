@@ -63,6 +63,11 @@
 | minimum | /ˈmɪnɪməm/ | 重音第一音节 min；minimum 是“最小值、最低的”；maximum 是“最大值”；不是 /mɪˈnɪməm/。 | The 2003 Heatwave，第 19 组（方括号标记） |
 | mortality | /mɔːrˈtæləti/ | 重音在 tal；mor-TAL-i-ty；mortality rate＝死亡率。 | The 2003 Heatwave，第 19 组词卡（方括号标记） |
 | morality | /məˈræləti/ | 重音在 ral；mo-RAL-i-ty；morality＝道德；与 mortality 不同。 | The 2003 Heatwave，第 19 组词卡（方括号标记） |
+| doubt | /daʊt/ | 单音节；b 不发音；/daʊt/，不是 /dbaʊt/。 | The 2003 Heatwave，第 21–22 组（方括号词表） |
+| recorded | /rɪˈkɔːrdɪd/ | 重音在 cord；动词 record 的过去式/过去分词；不是名词 /ˈrekərd/。 | The 2003 Heatwave，第 22 组（方括号词表） |
+| occurred | /əˈkɜːrd/ | 重音在 cur；双写 r；occur 的过去式/过去分词；不要读成 /ˈoʊkɜːrd/。 | The 2003 Heatwave，第 22 组（方括号词表） |
+| European | /ˌjʊrəˈpiːən/ | 重音在 pe；Eu-ro-PE-an；不是 /ˌjʊrəˈpiːn/。 | The 2003 Heatwave，第 22 组（方括号词表） |
+| decade | /ˈdekeɪd/ | 重音在第一音节 dec；不是 /dɪˈkeɪd/。 | The 2003 Heatwave，第 22 组（方括号词表） |
 
 ## 已复习
 
