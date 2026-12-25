@@ -443,3 +443,12 @@
 |---|---|---|---|
 | the United Nations | /ðə juːˈnaɪtɪd ˈneɪʃənz/ | 联合国 | The United Nations predicted…＝联合国预测…… |
 | the United States | /ðə juːˈnaɪtɪd steɪts/ | 美国 | the United States economy＝美国经济 |
+
+## 48. mortality ↔ morality
+
+用户把 `mortality rate` 译成“陌生不讲道理的比率”。`mortality` 是“死亡率、死亡”；`morality` 是“道德”。两词形近但意思不同。
+
+| 词 | IPA | 意思 | 简短例句/搭配 |
+|---|---|---|---|
+| mortality | /mɔːrˈtæləti/ | n. 死亡、死亡率 | mortality rate＝死亡率 |
+| morality | /məˈræləti/ | n. 道德、道德准则 | public morality＝公共道德 |
