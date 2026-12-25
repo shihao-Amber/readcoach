@@ -76,6 +76,7 @@
 | repercussion | /ˌriːpərˈkʌʃən/ | 重音在 cus；re-per-CUS-sion；复数 repercussions。 | The 2003 Heatwave，第 24 组（方括号词表） |
 | land | /lænd/ | 单音节；land＝陆地；不要和 lend /lend/ 混。 | The 2003 Heatwave，第 24 组（方括号词表） |
 | archive | UK /ˈɑːkaɪv/；US /ˈɑːrkaɪv/ | 重音第一音节；ch 读 /k/，不读 /tʃ/；结尾 -ive 读 /aɪv/，不是 /ɪv/；名词“档案、档案馆”，动词“归档、存档”。 | 2026-12-25 用户方括号词（误当作命令，已记发音） |
+| advance | UK /ədˈvɑːns/；US /ədˈvæns/ | 重音在第二音节 vance；第一音节弱读 /əd/；不要读成 /ˈædvæns/；in advance＝提前。 | 2026-12-25 用户方括号词 |
 
 ## 已复习
 
