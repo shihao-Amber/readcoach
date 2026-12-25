@@ -101,3 +101,41 @@
 
 - 2026-12-25 已把 24 组核心词/搭配补入 `../VOCAB_REVIEW.md` 的“The 2003 Heatwave 待复习（按阅读组）”区。
 - 该词表是这篇词汇复习的入口；逐组完整词卡和原始翻译记录目前仍未全量写入仓库。
+
+
+## 8. 词汇复习记录与规则调整（2026-12-25）
+
+### 用户明确的工作方式要求
+
+- GitHub 仓库是 ReadCoach 的大本营和唯一事实源；用户提出的要求、流程纠正、教练做出的调整与实际结果，都必须留痕在仓库中，确保能迁移到大部分 agent / 模型 / 设备，不依赖聊天记录。
+- 评分从严：核心语义、词性、搭配或语境义不准确，不得因意思沾边而判完全正确；用户指出自己答得不准确时，尊重其自评并重新核对。
+- 词汇复习每轮以 5–8 个有实际价值的词项为目标；如果原组太短，就合并相邻组；筛选优先级是阅读价值、学术表达、固定搭配、熟词僻义、语境义与易混项，不为凑数塞低价值词。
+- 每组完整词卡按仓库规则提供，不因篇幅删掉核心项目。每次判定后同步维护星标队列、长期沉淀清单、STATE 与本篇日志。
+
+### 已完成复习轮次
+
+**轮次 1（原第 1 组，8 项）**
+
+用户原答：at last＝最终；unmistakably＝不容置疑地；make itself felt＝呈现显现；remarkable＝显著的；record high＝记录高；trickle＝伎俩；continental＝大陆的；continuous＝继续的。
+
+最终判定（用户对宽松判分作出纠正后）：at last、remarkable、continental 暂不加星；unmistakably、make itself felt、record high、trickle、continuous 加 ⭐ 并进入长期沉淀。
+
+**轮次 2（原第 2–3 组合并，6 项）**
+
+用户原答：just how＝只是多么；only now＝只有现在才；become clear＝变得清晰；Switzerland＝瑞士；national＝国家的；international＝国际的。
+
+判定：just how 加 ⭐ 并进入长期沉淀；only now、become clear、Switzerland、national、international 暂不加星。
+
+**轮次 3（原第 4 组，5 项）**
+
+用户原答：rectangular block＝方形块；long-term norm＝长期常态；Climatic Research Unit＝气候研究组；institution＝机构；area＝地区。
+
+判定：rectangular block、long-term norm 加 ⭐ 并进入长期沉淀；Climatic Research Unit、institution、area 暂不加星。
+
+### 当前词汇状态
+
+- 当前新增 ⭐ / 长期沉淀共 8 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm。
+- 当前复习队列与长期沉淀是两个不同状态：答对可以摘 ⭐，但不从长期沉淀删除。
+- 下轮待答：原第 5–6 组合并，共 8 项：enormous、anonymous、context、excess、realise、variability、attribute、content oneself with。
+- 题目 14–26 尚未开始；完成词汇复习后再安排。
+
