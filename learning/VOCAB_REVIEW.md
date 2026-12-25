@@ -9,6 +9,11 @@
 
 | 单词 / 音标 | 正确意思 / 简单英文解释 | 词根、衍生、记忆钩子（含辨析） |
 |---|---|---|
+| ⭐ unmistakably /ˌʌnmɪˈsteɪkəbli/ | 明确无疑地；显而易见地。EN: in a way that is impossible to mistake. | IPA：/ˌʌnmɪˈsteɪkəbli/；EX：an unmistakably clear signal（明确无误的信号）；ROOT：mistake, mistaken, mistakable；HOOK：un（不）+ mistake（弄错）→ 不可能弄错；NOTE：unmistakable 是形容词，unmistakably 是副词。 |
+| ⭐ make itself felt /meɪk ɪtˈself felt/ | 开始产生明显影响；让人切实感受到。EN: to have a noticeable effect. | IPA：/meɪk ɪtˈself felt/；EX：The effects of climate change are making themselves felt.（气候变化的影响正逐渐显现）；ROOT：feel, felt, feeling；HOOK：影响强到让人“感觉得到”；NOTE：重点是影响已被切实感受到，不只是“呈现”。 |
+| ⭐ record high /ˌrekərd ˈhaɪ/ | 纪录高位；历史新高；创纪录高温。EN: the highest level ever recorded. | IPA：/ˌrekərd ˈhaɪ/；EX：reach a record high（达到历史新高）；ROOT：record-breaking（破纪录的）、record holder（纪录保持者）；HOOK：record（纪录）+ high（高位）；NOTE：固定表达 record high，不说 high record。 |
+| ⭐ trickle /ˈtrɪkəl/ | v. 缓慢少量地流；n. 滴流、涓涓细流。EN: to flow slowly in a small amount. | IPA：/ˈtrɪkəl/；EX：Water trickled down the wall.（水沿墙慢慢流下来）；ROOT：trickle 可作动词或名词；HOOK：没拧紧的水龙头，一滴一滴往下流；NOTE：trickle 是少量缓慢地流；flow 是一般性流动；stream 通常流量更大。 |
+| ⭐ continuous /kənˈtɪnjuəs/ | 连续不断的；持续的。EN: happening without stopping or interruption. | IPA：/kənˈtɪnjuəs/；EX：continuous rainfall（持续降雨）；ROOT：continue, continuity, continuously；HOOK：一直 continue，中间没有中断；NOTE：continuous 强调不中断；continual 可指反复发生，中间可能有间隔；“继续的”更接近 continuing。 |
 
 
 
