@@ -5,9 +5,9 @@
 - 当前篇目：9分达人 1 · Test 1 · Passage 2《The 2003 Heatwave》
 - 材料：`learning/_source/9FD1_T1P2_The_2003_Heatwave.md`
 - 网页：`passages/the-2003-heatwave.html`
-- 当前阶段：全篇 24 组精读 + 整篇结构复盘完成；The 2003 Heatwave 词汇复习开始（第 1 组待答）；题目 14–26 下次做
-- 位置：等用户回答 P2 词汇复习第 1 组
-- 等待用户：第 1 组 8 个词的中文意思（不会就写问号，不查词）
+- 当前阶段：全篇 24 组精读 + 整篇结构复盘完成；词汇复习进行中（已完成合并复习轮次 1–3）；题目 14–26 下次做
+- 位置：等用户回答 P2 词汇复习第 5–6 组（合并轮次，8 项）；下一轮词项见本文件末尾
+- 等待用户：第 5–6 组 8 个高价值词项的中文意思（不会就写问号，不查词）
 - 词卡格式：恢复旧版六字段分列展开（正确意思 / 简单英文 / 例句或搭配 / 词根、衍生、词族 / 记忆钩子 / 必要辨析），不要压成一行；参照 `assets/sediment-details.js` 的固定格式
 - 翻译反馈顺序：收到用户翻译后，先给标准翻译，再给纠偏、词卡，最后给下一组（2026-12-24 用户明确要求）
 - 方括号规则：`[word]` 只记入发音专项并简短确认，不再重复解释或展开词卡；每次上下文压缩前后先重读 AGENTS.md 与 STATE.md
@@ -16,13 +16,13 @@
 - 学习问答库：`learning/QUESTIONS.md`（Q1–Q8，含 80% 单词读不懂长句、标准翻译顺序、结构复盘、学习日志、压缩上下文等）；跨项目问答在工作区 `.agents/QUESTIONS.md`。
 - 学习日志：每篇完成后写入 `learning/logs/<slug>.md` 并更新 `learning/LOGS.md`；模板 `learning/logs/_TEMPLATE.md`。内容含全文入口、精读、题目、错因、同义替换、核心词汇、易混/发音、每段概括、写作登记和下一步。The 2003 Heatwave 已建「阅读+结构复盘」版，题目与判分待补。
 - 上一篇：William Gilbert 精读与词汇复习完成；题目 1–13 用户要求下次做（未做）
-- 单词复习：`learning/VOCAB_REVIEW.md`（当前 0 个 ⭐；沉淀词 114 个；William Gilbert 全篇词汇复习完成；The 2003 Heatwave 24 组词表已补入，词汇复习第 1 组待答）
+- 单词复习：`learning/VOCAB_REVIEW.md`（The 2003 Heatwave 词汇复习进行中；当前新增 ⭐ 8 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm；长期沉淀清单已同步记录；William Gilbert 原有沉淀词继续保留）
 - 复习网页：`sediment-quiz.html`（114 个沉淀词，随机选择题；默认每轮 20 题；答后知识卡；可重做错题；斩/星记在本机浏览器并可下载）
-- 下一步：先做 P2 词汇复习第 1 组 → 后续按组推进；题目 14–26 仍留到下次
+- 下一步：先做 P2 词汇复习第 5–6 组（enormous、anonymous、context、excess、realise、variability、attribute、content oneself with）；之后继续按 5–8 个高价值词项合并相邻短组；题目 14–26 仍留到下次
 - 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London、was、election、president、royal、society、pole、Columbus、Odyssey、approach、because、proposal、method、used、pure、scientific、knowledge、magneto、experimentation、authoritative、philosophy、physician、execute、°C、southern、from、Italy、Norwich、records、data、context、excess、realise、considered、directly、director、climate、variability、meteorologist、area、anomaly、similar、statistical、iconic、admired、the United Nations、unprecedented、resort、dramatic、mercury、Fahrenheit、minimum、mortality、morality、doubt、recorded、occurred、European、decade、colleagues、either、executive、flood、revolutionise、repercussion、land、archive、advance；等用户安排专门时间）
 - 易混词对：`learning/CONFUSION_PAIRS.md`（conduct↔produce；genius↔genuine↔ingenious↔ingenuous；coin↔coincide；garlic↔onion；metal↔material↔gold；charge↔energy；pole↔polarity；method↔theory；deductive↔deceptive↔misleading；prior↔primary；possess↔produce；royal↔loyal；medicine↔pharmacy；college↔university；speculate↔predict；seafaring↔sea power；demonstrate↔reveal；object↔objective；positive/negative↔anode/cathode；astronomical↔cosmological；point north↔point out；analogy↔catalogue；in that↔therefore；foundation↔discovery；work↔works；conduct↔execute；electricity↔electric power；ancient↔ancients；chemistry↔chemist；iron↔steel；nothing more than↔no more than；property（性质）↔property（财产）；mineral/minor/minority；knight/night/knighted/lord/ended；magnetic potential↔magnetic properties）
 - 路线图：Test 1 P2《The 2003 Heatwave》进行中（#2）；William Gilbert 题目 1–13 待补（#21）
-- 上次更新：2026-12-24
+- 上次更新：2026-12-25
 
 ## 本题精读进度
 
@@ -40,3 +40,15 @@
 ## 下次开工第一步
 
 等用户确认开始题目 1–13 → 在对话里贴完整原文 + 题目；用户提交答案和定位后按六栏诊断。篇末写作继续统一延后。
+
+
+## The 2003 Heatwave 词汇复习状态（2026-12-25）
+
+- 已完成：合并复习轮次 1（原第 1 组）、轮次 2（原第 2–3 组合并）、轮次 3（原第 4 组）。
+- 当前等待：原第 5–6 组合并轮次，共 8 项：enormous、anonymous、context、excess、realise、variability、attribute、content oneself with。
+- 新增长期沉淀并当前带 ⭐：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm。
+- 原第 2–3 组合并轮次：just how 加 ⭐；only now、become clear、Switzerland、national、international 暂不加星。
+- 原第 4 组：rectangular block、long-term norm 加 ⭐；Climatic Research Unit、institution、area 暂不加星。
+- 评分要求：从严；核心语义或语境义不准确不得判完全正确。用户对评分的明确纠正优先于教练此前宽松判分。
+- 分组要求：每轮 5–8 个高价值词项；短组与相邻组按原文语义合并，不为保留组号而安排过短低价值轮次。
+- 仓库是跨 Agent 唯一事实源；规则、判分、调整、下一步不得只留在聊天里。
