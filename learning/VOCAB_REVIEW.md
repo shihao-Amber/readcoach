@@ -308,3 +308,34 @@ magnetic potential、nature、perfectly、all by itself、heavenly、electricity
 ## 已通过（2026-12-23，William Gilbert 第 25 组）
 
 knighted
+
+## The 2003 Heatwave 待复习（按阅读组，2026-12-25）
+
+> 2026-12-25 补录。此前这篇 24 组的核心词卡只在对话中，未写入仓库；这里先建立待复习词表。复习时按组出词，答错、答非所问或不确定记 ⭐，并进入沉淀。
+
+| 阅读组 | 待复习词/搭配 |
+|---|---|
+| 1 | at last、unmistakably、make itself felt、remarkable、record high、trickle、continental、continuous |
+| 2 | just how、only now、become clear |
+| 3 | Switzerland、national、international |
+| 4 | rectangular block、long-term norm、Climatic Research Unit、institution、area |
+| 5 | enormous、anonymous、data、date、context |
+| 6 | excess、realise、considered、directly、director、climate、variability、attribute |
+| 7 | meteorologist、content oneself with、hitherto、consistent、reliable、date back to |
+| 8 | baseline、departure、norm、anomaly、plot |
+| 9 | half a dozen、in terms of、denote、peak、such is...that |
+| 10 | remotely、nothing remotely like、nearly |
+| 11 | quite、The Independent、statistical、sense、similar |
+| 12 | series、distribution、return period、recur、iconic |
+| 13 | admired、degree、due to、likely、past、last |
+| 14 | in a sense、manifest、expect |
+| 15 | the United Nations、unprecedented、resort、dramatic、at all、mercury、Fahrenheit、die out、be bound to、sooner or later |
+| 16 | 重复见第 15 组：dramatic、at all、mercury、Fahrenheit |
+| 17 | figure、record-breaking、nighttime |
+| 18 | excess deaths、previous、gradually、peak at、fall off dramatically、minimum |
+| 19 | elderly、affected、mortality、aged、per cent |
+| 20 | as a whole、despite、come behind、intense、on course、go back to、collate |
+| 21 | nature、astonishing、in no doubt、occur、decade |
+| 22 | out of all proportion to、way beyond、enormously、exceptional |
+| 23 | range、diversity、impact、extreme |
+| 24 | leave its mark、as to、much as、flood、revolutionise、repercussion |
