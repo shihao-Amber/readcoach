@@ -68,6 +68,9 @@
 | occurred | /əˈkɜːrd/ | 重音在 cur；双写 r；occur 的过去式/过去分词；不要读成 /ˈoʊkɜːrd/。 | The 2003 Heatwave，第 22 组（方括号词表） |
 | European | /ˌjʊrəˈpiːən/ | 重音在 pe；Eu-ro-PE-an；不是 /ˌjʊrəˈpiːn/。 | The 2003 Heatwave，第 22 组（方括号词表） |
 | decade | /ˈdekeɪd/ | 重音在第一音节 dec；不是 /dɪˈkeɪd/。 | The 2003 Heatwave，第 22 组（方括号词表） |
+| colleagues | UK /ˈkɒliːɡz/；US /ˈkɑːliːɡz/ | 重音第一音节 col；col-leagues；单数 colleague。 | The 2003 Heatwave，第 23 组（方括号词表） |
+| either | UK /ˈaɪðər/ 或 /ˈiːðər/；US /ˈiːðər/ | 重音第一音节；either...or...＝要么……要么……/无论……还是……。 | The 2003 Heatwave，第 23 组（方括号词表） |
+| executive | /ɪɡˈzekjətɪv/ | 重音在 zec；ex-EC-u-tive；executive director＝执行主任。 | The 2003 Heatwave，第 23 组（方括号词表） |
 
 ## 已复习
 
