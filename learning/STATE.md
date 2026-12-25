@@ -12,6 +12,7 @@
 - 翻译反馈顺序：收到用户翻译后，先给标准翻译，再给纠偏、词卡，最后给下一组（2026-12-24 用户明确要求）
 - 方括号规则：`[word]` 只记入发音专项并简短确认，不再重复解释或展开词卡；每次上下文压缩前后先重读 AGENTS.md 与 STATE.md
 - 句子训练重点：用户词汇约 80% 但主干/逻辑常失；每轮采用 `learning/READING_METHOD.md` 的三刀法，反馈加“主干 + 逻辑 + 一个致命误区”。
+- 学习问答库：`learning/QUESTIONS.md`（Q1–Q8，含 80% 单词读不懂长句、标准翻译顺序、结构复盘、学习日志、压缩上下文等）；跨项目问答在工作区 `.agents/QUESTIONS.md`。
 - 学习日志：每篇完成后写入 `learning/logs/<slug>.md` 并更新 `learning/LOGS.md`；模板 `learning/logs/_TEMPLATE.md`。内容含全文入口、精读、题目、错因、同义替换、核心词汇、易混/发音、每段概括、写作登记和下一步。The 2003 Heatwave 已建「阅读+结构复盘」版，题目与判分待补。
 - 上一篇：William Gilbert 精读与词汇复习完成；题目 1–13 用户要求下次做（未做）
 - 单词复习：`learning/VOCAB_REVIEW.md`（当前 0 个 ⭐；沉淀词 114 个；第 25 组通过：knighted；William Gilbert 全篇词汇复习完成）

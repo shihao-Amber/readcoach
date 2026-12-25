@@ -6,7 +6,7 @@
 ## 每次开工前
 
 1. `git pull --rebase`，确保是远端最新。
-2. 按顺序读：`learning/STATE.md` → `learning/READING_PROGRESS.md` → `learning/READING_ERRORS.md` → `learning/PARAPHRASE.md` → `learning/VOCAB_REVIEW.md` → `learning/PRONUNCIATION_REVIEW.md` → `learning/CONFUSION_PAIRS.md` → `learning/WRITING_PENDING.md`。
+2. 按顺序读：`learning/STATE.md` → `learning/READING_PROGRESS.md` → `learning/READING_METHOD.md` → `learning/QUESTIONS.md` → `learning/READING_ERRORS.md` → `learning/PARAPHRASE.md` → `learning/VOCAB_REVIEW.md` → `learning/PRONUNCIATION_REVIEW.md` → `learning/CONFUSION_PAIRS.md` → `learning/WRITING_PENDING.md`。
 3. 从 STATE.md 里「等待」的那一步接着干，不要从头再来。
 4. 上下文压缩前后也先重读本文件和 `learning/STATE.md`，确认方括号=发音专项等固定约定。
 
@@ -43,8 +43,10 @@
 - 每组反馈在标准翻译后加 1–2 行：
   - 主干：谁/什么 + 做什么/是什么；
   - 逻辑：连接词 + 关系（转折、对比、因果、让步、否定、倒装等）。
+- 用户翻译明显离谱时，先重搭主干和逻辑关系，再进入词卡；不要用一堆卡片淹没句子骨架。
 - 只点 1 个最影响理解的致命误区。
 - 词卡只挑真正阻挡主干的 2–3 个核心词/搭配；其他细节需要时再补。
+- 平时训练：每篇只挑 1–2 个长句做主干/逻辑专项，不搞题海；长句分析也按“先主干，后逻辑，再细节”。
 - 题目诊断和长句分析也用同一框架：先主干，后逻辑，再细节。
 - 方法文件：`learning/READING_METHOD.md`。
 
@@ -88,6 +90,7 @@ A 定位失败 · B 同义替换没认出 · C 长句结构误读 · D 逻辑关
 - `learning/STATE.md`：现在进行到哪一段、哪个句组、等用户交什么。
 - `learning/WRITING_PENDING.md`：每篇读完后登记写作任务（先不写）；用户以后统一安排时集中处理。
 - `learning/logs/<slug>.md`：每篇完成后生成完整学习日志（全文入口/链接、精读、题目结果、错因、同义替换、核心词汇、易混/发音、每段概括、写作登记、复盘与下一步），并更新 `learning/LOGS.md` 索引。日志以精简流程为主，原始翻译是否逐句收录按用户要求处理。
+- `learning/QUESTIONS.md`：学习问答库。用户提出的有复用价值的问题，解决后记录“原问题—简答—可迁移方法—相关文件”；跨项目的问题放工作区 `.agents/QUESTIONS.md`。
 - 网页同步：在 `index.html` 改路线图状态（待开始 / 精读中 / 已完成），新增篇目就加 `passages/xxx.html` 并在卡片区挂链接；按 README 给新篇目加句组角标并生成自然语音。
 
 ## 规矩
