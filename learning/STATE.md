@@ -5,18 +5,18 @@
 - 当前篇目：9分达人 1 · Test 1 · Passage 2《The 2003 Heatwave》
 - 材料：`learning/_source/9FD1_T1P2_The_2003_Heatwave.md`
 - 网页：`passages/the-2003-heatwave.html`
-- 当前阶段：全篇 24 组精读完成；题目 14–26 下次做
+- 当前阶段：全篇 24 组精读 + 整篇结构复盘完成；题目 14–26 下次做
 - 位置：等用户做题目 14–26
 - 等待用户：题目 14–26 答案 + 每题定位句 + 用时 + 卡住题号 + 改过的题号
 - 词卡格式：恢复旧版六字段分列展开（正确意思 / 简单英文 / 例句或搭配 / 词根、衍生、词族 / 记忆钩子 / 必要辨析），不要压成一行；参照 `assets/sediment-details.js` 的固定格式
 - 翻译反馈顺序：收到用户翻译后，先给标准翻译，再给纠偏、词卡，最后给下一组（2026-12-24 用户明确要求）
 - 方括号规则：`[word]` 只记入发音专项并简短确认，不再重复解释或展开词卡；每次上下文压缩前后先重读 AGENTS.md 与 STATE.md
-- 学习日志：每篇完成后写入 `learning/logs/<slug>.md` 并更新 `learning/LOGS.md`；模板 `learning/logs/_TEMPLATE.md`。内容含全文入口、精读、题目、错因、同义替换、核心词汇、易混/发音、每段概括、写作登记和下一步。
+- 学习日志：每篇完成后写入 `learning/logs/<slug>.md` 并更新 `learning/LOGS.md`；模板 `learning/logs/_TEMPLATE.md`。内容含全文入口、精读、题目、错因、同义替换、核心词汇、易混/发音、每段概括、写作登记和下一步。The 2003 Heatwave 已建「阅读+结构复盘」版，题目与判分待补。
 - 上一篇：William Gilbert 精读与词汇复习完成；题目 1–13 用户要求下次做（未做）
 - 单词复习：`learning/VOCAB_REVIEW.md`（当前 0 个 ⭐；沉淀词 114 个；第 25 组通过：knighted；William Gilbert 全篇词汇复习完成）
 - 复习网页：`sediment-quiz.html`（114 个沉淀词，随机选择题；默认每轮 20 题；答后知识卡；可重做错题；斩/星记在本机浏览器并可下载）
 - 下一步：收题目 14–26 答案后判分诊断；之后补每段概括、同义替换、写作登记和完整学习日志
-- 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London、was、election、president、royal、society、pole、Columbus、Odyssey、approach、because、proposal、method、used、pure、scientific、knowledge、magneto、experimentation、authoritative、philosophy、physician、execute、°C、southern、from、Italy、Norwich、records、data、context、excess、realise、considered、directly、director、climate、variability、meteorologist、area、anomaly、similar、statistical、iconic、admired、the United Nations、unprecedented、resort、dramatic、mercury、Fahrenheit、minimum、mortality、morality、doubt、recorded、occurred、European、decade、colleagues、either、executive；等用户安排专门时间）
+- 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London、was、election、president、royal、society、pole、Columbus、Odyssey、approach、because、proposal、method、used、pure、scientific、knowledge、magneto、experimentation、authoritative、philosophy、physician、execute、°C、southern、from、Italy、Norwich、records、data、context、excess、realise、considered、directly、director、climate、variability、meteorologist、area、anomaly、similar、statistical、iconic、admired、the United Nations、unprecedented、resort、dramatic、mercury、Fahrenheit、minimum、mortality、morality、doubt、recorded、occurred、European、decade、colleagues、either、executive、flood、revolutionise、repercussion、land；等用户安排专门时间）
 - 易混词对：`learning/CONFUSION_PAIRS.md`（conduct↔produce；genius↔genuine↔ingenious↔ingenuous；coin↔coincide；garlic↔onion；metal↔material↔gold；charge↔energy；pole↔polarity；method↔theory；deductive↔deceptive↔misleading；prior↔primary；possess↔produce；royal↔loyal；medicine↔pharmacy；college↔university；speculate↔predict；seafaring↔sea power；demonstrate↔reveal；object↔objective；positive/negative↔anode/cathode；astronomical↔cosmological；point north↔point out；analogy↔catalogue；in that↔therefore；foundation↔discovery；work↔works；conduct↔execute；electricity↔electric power；ancient↔ancients；chemistry↔chemist；iron↔steel；nothing more than↔no more than；property（性质）↔property（财产）；mineral/minor/minority；knight/night/knighted/lord/ended；magnetic potential↔magnetic properties）
 - 路线图：Test 1 P2《The 2003 Heatwave》进行中（#2）；William Gilbert 题目 1–13 待补（#21）
 - 上次更新：2026-12-24

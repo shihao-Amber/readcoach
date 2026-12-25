@@ -71,6 +71,10 @@
 | colleagues | UK /ˈkɒliːɡz/；US /ˈkɑːliːɡz/ | 重音第一音节 col；col-leagues；单数 colleague。 | The 2003 Heatwave，第 23 组（方括号词表） |
 | either | UK /ˈaɪðər/ 或 /ˈiːðər/；US /ˈiːðər/ | 重音第一音节；either...or...＝要么……要么……/无论……还是……。 | The 2003 Heatwave，第 23 组（方括号词表） |
 | executive | /ɪɡˈzekjətɪv/ | 重音在 zec；ex-EC-u-tive；executive director＝执行主任。 | The 2003 Heatwave，第 23 组（方括号词表） |
+| flood | /flʌd/ | 单音节；flood＝洪水；注意不要读成 food。 | The 2003 Heatwave，第 24 组（方括号词表） |
+| revolutionise | /ˌrevəˈluːʃənaɪz/ | 重音在 lu；rev-o-LU-tion-ise；英式拼写；美式 revolutionize。 | The 2003 Heatwave，第 24 组（方括号词表） |
+| repercussion | /ˌriːpərˈkʌʃən/ | 重音在 cus；re-per-CUS-sion；复数 repercussions。 | The 2003 Heatwave，第 24 组（方括号词表） |
+| land | /lænd/ | 单音节；land＝陆地；不要和 lend /lend/ 混。 | The 2003 Heatwave，第 24 组（方括号词表） |
 
 ## 已复习
 

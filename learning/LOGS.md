@@ -6,4 +6,4 @@
 |---|---|---|
 | How to spot a liar? | 已完成，历史日志待补 | — |
 | William Gilbert and Magnetism | 精读与词汇完成，题目 1–13 未做 | — |
-| The 2003 Heatwave | 精读完成；题目 14–26 待做 | 题目完成并判分后生成 |
+| The 2003 Heatwave | 精读 + 结构复盘完成；题目 14–26 待做 | [the-2003-heatwave.md](logs/the-2003-heatwave.md) |
