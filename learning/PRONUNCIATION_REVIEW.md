@@ -54,6 +54,10 @@
 | statistical | /stəˈtɪstɪkəl/ | 重音在第二音节 tis；sta-TIS-ti-cal；名词 statistics /stəˈtɪstɪks/。 | The 2003 Heatwave，第 12 组（方括号词表） |
 | iconic | UK /aɪˈkɒnɪk/；US /aɪˈkɑːnɪk/ | 重音在第二音节 con；icon 是 /ˈaɪkɒn/；意思“标志性的”。 | The 2003 Heatwave，第 12 组（方括号词表） |
 | admired | UK /ədˈmaɪəd/；US /ədˈmaɪərd/ | 来自 admire /ədˈmaɪər/；意为“受钦佩的、受赞赏的”；不是 admire 的过去式就一定翻成“钦佩”。 | The 2003 Heatwave，第 12 组词卡（方括号标记） |
+| the United Nations | /ðə juːˈnaɪtɪd ˈneɪʃənz/ | 联合国；the United States 才是美国；nations 是“国家”的复数。 | The 2003 Heatwave，第 15–16 组（方括号词表） |
+| unprecedented | /ʌnˈpresɪdentɪd/ | 重音在 pres；un- + precedent（先例）+ -ed；前所未有的。 | The 2003 Heatwave，第 15–16 组（方括号词表） |
+| resort | /rɪˈzɔːrt/ | 重音在 zort；名词“度假胜地、手段”；ski resort＝滑雪胜地。 | The 2003 Heatwave，第 15–16 组（方括号词表） |
+| dramatic | /drəˈmætɪk/ | 重音在 mat；drama + -tic；dramatic＝引人注目的、戏剧性的。 | The 2003 Heatwave，第 16 组（方括号词表） |
 
 ## 已复习
 
