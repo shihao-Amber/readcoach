@@ -58,6 +58,8 @@
 | unprecedented | /ʌnˈpresɪdentɪd/ | 重音在 pres；un- + precedent（先例）+ -ed；前所未有的。 | The 2003 Heatwave，第 15–16 组（方括号词表） |
 | resort | /rɪˈzɔːrt/ | 重音在 zort；名词“度假胜地、手段”；ski resort＝滑雪胜地。 | The 2003 Heatwave，第 15–16 组（方括号词表） |
 | dramatic | /drəˈmætɪk/ | 重音在 mat；drama + -tic；dramatic＝引人注目的、戏剧性的。 | The 2003 Heatwave，第 16 组（方括号词表） |
+| mercury | /ˈmɜːrkjəri/ | 重音第一音节 mer；不要读成 /məˈkjuːri/；小写指水银，大写 Mercury 指水星/墨丘利。 | The 2003 Heatwave，第 17 组（方括号词表） |
+| Fahrenheit | /ˈfærənhaɪt/ | 重音第一音节 Fa；Fahr-en-hite；缩写 °F；不是 /ˈfɑːrənhaɪt/。 | The 2003 Heatwave，第 17 组（方括号词表） |
 
 ## 已复习
 
