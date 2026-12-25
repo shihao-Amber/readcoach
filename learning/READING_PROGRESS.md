@@ -22,3 +22,12 @@
 ## 路线图状态
 
 见 `index.html` 的 21 篇表格（待开始 / 精读中 / 已完成）。
+
+
+## Test 1 · P2 · The 2003 Heatwave 词汇复习（2026-12-25）
+
+- 全篇 24 组精读与结构复盘已完成；词汇复习继续进行。
+- 已完成合并轮次：原第 1 组；原第 2–3 组合并；原第 4 组。
+- 当前待答：原第 5–6 组合并轮次（8 项），详见 `learning/STATE.md`。
+- 当前新增星标/沉淀 8 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm。
+- 下一步：继续按每轮 5–8 个高价值词项推进；短组与相邻组合理合并。题目 14–26 尚未开始。
