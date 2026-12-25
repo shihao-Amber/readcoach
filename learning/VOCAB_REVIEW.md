@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-23：复习 William Gilbert 全篇词汇，第 25 组已评。当前 0 个 ⭐；沉淀词 114 个（knighted 已答对并摘星，但仍保留在沉淀中；全部 ⭐ 清空）。篇末写作统一延后。
+> 2026-12-23：复习 William Gilbert 全篇词汇，第 25 组已评。原有沉淀词 114 个；2026-12-25 The 2003 Heatwave 复习新增沉淀 8 个，当前累计 122 个（其中本篇新增 8 个带 ⭐）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -14,6 +14,9 @@
 | ⭐ record high /ˌrekərd ˈhaɪ/ | 纪录高位；历史新高；创纪录高温。EN: the highest level ever recorded. | IPA：/ˌrekərd ˈhaɪ/；EX：reach a record high（达到历史新高）；ROOT：record-breaking（破纪录的）、record holder（纪录保持者）；HOOK：record（纪录）+ high（高位）；NOTE：固定表达 record high，不说 high record。 |
 | ⭐ trickle /ˈtrɪkəl/ | v. 缓慢少量地流；n. 滴流、涓涓细流。EN: to flow slowly in a small amount. | IPA：/ˈtrɪkəl/；EX：Water trickled down the wall.（水沿墙慢慢流下来）；ROOT：trickle 可作动词或名词；HOOK：没拧紧的水龙头，一滴一滴往下流；NOTE：trickle 是少量缓慢地流；flow 是一般性流动；stream 通常流量更大。 |
 | ⭐ continuous /kənˈtɪnjuəs/ | 连续不断的；持续的。EN: happening without stopping or interruption. | IPA：/kənˈtɪnjuəs/；EX：continuous rainfall（持续降雨）；ROOT：continue, continuity, continuously；HOOK：一直 continue，中间没有中断；NOTE：continuous 强调不中断；continual 可指反复发生，中间可能有间隔；“继续的”更接近 continuing。 |
+| ⭐ just how /dʒʌst haʊ/ | 究竟有多么；到底有多么。EN: how much or to what extent. | IPA：/dʒʌst haʊ/；EX：Just how serious is the problem?（问题究竟有多严重？）；ROOT：just（此处加强语气）+ how；HOOK：just 在此不是“只是”，而是加强 how；NOTE：just how = 究竟多么，不要直译成“只是多么”。 |
+| ⭐ rectangular block /rekˈtæŋɡjələr blɑːk/ | 长方形区块；矩形区域。EN: an area shaped like a rectangle. | IPA：/rekˈtæŋɡjələr blɑːk/；EX：a rectangular block of land（一个长方形区域）；ROOT：rectangle、rectangular；HOOK：rectangle 是长方形，rectangular 是长方形的；NOTE：不要把 rectangular 误记成 square（正方形的）；原文指地理上的大块矩形区域。 |
+| ⭐ long-term norm /ˌlɔːŋ tɜːrm nɔːrm/ | 长期平均水平；长期基准值。EN: the usual average level over a long period. | IPA：/ˌlɔːŋ tɜːrm nɔːrm/；EX：3.78°C above the long-term norm（高于长期平均水平 3.78°C）；ROOT：normal、normally、normalize；HOOK：norm 是用来比较的“常态基准”；NOTE：在气候数据语境中指长期平均值/基准，不只是笼统的“长期常态”。 |
 
 
 
@@ -107,6 +110,14 @@ iron、magnetic properties、nothing more than、King James
 St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal Science Society` 中＝学会（不是一般“社会”）。
 
 > 以下“已通过”只表示 ⭐ 已摘，不代表长期掌握；部分词仍在上面的沉淀词中。
+
+### The 2003 Heatwave 词汇复习新增沉淀（2026-12-25）
+
+本篇复习截至原第 4 组，以下 8 项因首次回答语义不准确而进入长期沉淀；当前均带 ⭐：
+
+unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm
+
+> 说明：⭐ 是当前复习队列状态；沉淀是长期记录。以后答对摘 ⭐，但这些词仍留在沉淀清单中。组别、用户原答与判定详见 `learning/logs/the-2003-heatwave.md`。
 
 ## 已通过（2026-12-17）
 
