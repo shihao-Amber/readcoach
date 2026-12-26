@@ -409,3 +409,10 @@ code { font-family: Consolas, "SFMono-Regular", monospace; font-size: 15px; back
 .quiz-progress { margin-bottom: 12px; }
 .quiz-mark { margin-top: 12px; }
 .quiz-actions { margin-top: 10px; }
+
+.quiz-word-row { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 4px 0 14px; }
+.quiz-word-row .quiz-word { margin: 0; }
+.quiz-inline-ipa { font-size: 17px; line-height: 1.4; color: var(--ink-soft); }
+.quiz-reveal { margin: 0 0 14px; }
+.quiz-reveal button { padding: 8px 16px; }
+.quiz-reveal-hint { margin: 8px 0 0; font-size: 13px; color: var(--ink-soft); line-height: 1.6; }

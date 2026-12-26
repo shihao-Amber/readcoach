@@ -25,6 +25,9 @@
   var progressEl = $("quiz-progress");
   var quizStarCountEl = $("quiz-star-count");
   var wordEl = $("quiz-word");
+  var inlineIpaEl = $("quiz-inline-ipa");
+  var revealWrap = $("quiz-reveal");
+  var revealBtn = $("quiz-reveal-btn");
   var optionsEl = $("quiz-options");
   var feedbackEl = $("quiz-feedback");
   var knowledgeEl = $("quiz-knowledge");
@@ -174,6 +177,11 @@
     positionEl.textContent = "第 " + (round.index + 1) + " / " + round.total + " 题";
     progressEl.style.width = ((round.index + (round.answered > round.index ? 1 : 0)) / round.total * 100) + "%";
     wordEl.textContent = item.w;
+    inlineIpaEl.textContent = "";
+    inlineIpaEl.hidden = true;
+    optionsEl.hidden = true;
+    revealWrap.hidden = false;
+    revealBtn.disabled = false;
 
     var starCount = parseInt(progress.stars[item.w], 10) || 0;
     if (starCount > 0) {
@@ -203,8 +211,22 @@
     });
   }
 
+  function revealCurrent() {
+    if (!round) return;
+    if (round.answered > round.index) return;
+    var item = round.items[round.index];
+    if (!item) return;
+    var d = DETAILS[item.w] || {};
+    inlineIpaEl.textContent = d.ipa || "—";
+    inlineIpaEl.hidden = false;
+    revealWrap.hidden = true;
+    optionsEl.hidden = false;
+    revealBtn.disabled = true;
+  }
+
   function handleAnswer(option, btn) {
     if (!round) return;
+    if (optionsEl.hidden) return;
     var item = round.items[round.index];
     if (round.answered > round.index) return;
 
@@ -405,6 +427,8 @@
     nextBtn.disabled = true;
     nextQuestion();
   });
+
+  revealBtn.addEventListener("click", revealCurrent);
 
   cutBtn.addEventListener("click", function () { markWord("cut"); });
   starBtn.addEventListener("click", function () { markWord("star"); });

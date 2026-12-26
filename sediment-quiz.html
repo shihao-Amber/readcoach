@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>沉淀词 · 选择题 · ReadCoach</title>
-<link rel="stylesheet" href="assets/style.css?v=20261223">
+<link rel="stylesheet" href="assets/style.css?v=20261226">
 </head>
 <body>
 
@@ -45,8 +45,15 @@
     <div class="quiz-progress"><span id="quiz-progress"></span></div>
 
     <div class="quiz-card">
-      <h2 class="quiz-word" id="quiz-word"></h2>
-      <div class="quiz-options" id="quiz-options"></div>
+      <div class="quiz-word-row">
+        <h2 class="quiz-word" id="quiz-word"></h2>
+        <span class="quiz-inline-ipa" id="quiz-inline-ipa" hidden></span>
+      </div>
+      <div class="quiz-reveal" id="quiz-reveal">
+        <button type="button" id="quiz-reveal-btn">显示音标和选项</button>
+        <p class="quiz-reveal-hint">先自己读一遍、想一想意思，再点开；点开后才会出现音标和四个选项。</p>
+      </div>
+      <div class="quiz-options" id="quiz-options" hidden></div>
       <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
 
       <div class="quiz-mark" id="quiz-mark" hidden>
@@ -101,7 +108,7 @@
       <button type="button" class="btn-link" id="quiz-reset-local">清除本机斩/星</button>
       <span class="quiz-local-status" id="quiz-local-status"></span>
     </div>
-    <p class="quiz-local-note">英译中选择题；选项随机，同一轮不重复；答题后显示知识卡。“斩/星”保存在本机浏览器，要同步回仓库词表就下载记录发我。</p>
+    <p class="quiz-local-note">先看单词、自己读和想义；点“显示音标和选项”后再选答案；答后显示知识卡。“斩/星”保存在本机浏览器，要同步回仓库词表就下载记录发我。</p>
   </section>
 
 </div>
@@ -110,8 +117,8 @@
   <div class="wrap">ReadCoach · 静态站，由 GitHub Pages 托管</div>
 </footer>
 
-<script src="assets/sediment-data.js"></script>
-<script src="assets/sediment-details.js"></script>
-<script src="assets/quiz.js"></script>
+<script src="assets/sediment-data.js?v=20261226"></script>
+<script src="assets/sediment-details.js?v=20261226"></script>
+<script src="assets/quiz.js?v=20261226"></script>
 </body>
 </html>
