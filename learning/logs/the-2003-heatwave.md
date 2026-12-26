@@ -289,3 +289,109 @@
 ### 下一步
 
 继续原第 12 组及相邻高价值词项，按 5–8 个词项合并；词汇复习完成后做题目 14–26。
+
+
+## 11. 词汇复习轮次 8（2026-12-26）
+
+原第 12 组及第 13 组相邻高价值词项，共 7 项。用户原答与严格判定：
+
+- **series**：一系列 → 通过；本文指一组连续的数据/数据序列。
+- **distribution**：分发 → ⭐ 需复习；本文 statistical distribution 指统计分布，不是“分发”这一动作。
+- **return period**：回溯期 → ⭐ 需复习；正确为重现期，指某类事件预计再次发生的时间间隔。
+- **recur**：发生 → ⭐ 需复习；recur 强调再次发生、反复出现，不只是一般的 occur。
+- **iconic**：核心的 → ⭐ 需复习；正确为标志性的、具有代表性的，不等于 core/central。
+- **due to**：归因于 → 通过；在 be due to... 中可表示“由……造成/归因于”；单独 due to 常译“由于”。
+- **likely**：可能地 → ⭐ 需复习；likely 是形容词“很可能的”，副词“可能地”通常为 probably。
+
+本轮通过 2 项，新增 ⭐ / 长期沉淀：distribution、return period、recur、iconic、likely；无摘星。本篇累计新增 ⭐ 27 项。
+
+### 本轮完整词卡
+
+### distribution /ˌdɪstrɪˈbjuːʃən/
+
+**正确意思：** 本文为名词“分布”，尤其是统计分布；常见其他义项还有“分配、分发”。
+
+**简单英文解释：** the way something is spread over an area or shared among people or things.
+
+**例句 / 搭配：**
+- 分布：statistical distribution（统计分布）；the distribution of temperatures（温度分布）。
+- 分配/分发：the distribution of food（食物分发）；income distribution（收入分配）。
+
+**词根 / 衍生 / 词族：** distribute（v. 分配、分发）；distributor（n. 分销商/分发者）；redistribute（v. 重新分配）。
+
+**记忆钩子：** 想象把一批东西摊开或分到不同位置：关注“分到哪里、呈现什么分布”。
+
+**重点辨析：** distribution 是名词；distribute 是动词。本文的 statistical distribution 是数据呈现的“分布形态”，不是把东西发给别人。
+
+**本文语境：** E 段 If this series had a normal statistical distribution...，指这组气温数据若符合正态统计分布。
+
+### return period /rɪˈtɜːrn ˌpɪriəd/
+
+**正确意思：** 重现期；某种规模的事件预计再次发生的平均间隔。不是“回溯过去的时期”。
+
+**简单英文解释：** the expected average time between events of a certain size.
+
+**例句 / 搭配：** a 100-year return period（百年一遇的重现期）；estimate the return period of a flood（估算洪水的重现期）。
+
+**词根 / 衍生 / 词族：** return（返回、再次出现）；period（时期、间隔）；recur（再次发生）；recurrence（再次发生、重现）。
+
+**记忆钩子：** 把事件想成“过一段时间又回来一次”，return period 就是两次出现之间的时间尺度。
+
+**重点辨析：** return period ≠ look-back period（回溯期）。前者关注事件多久重现；后者才是向过去回看的一段时间。统计/灾害风险中“百年一遇”也不是说每一百年准时发生一次，而是概率意义上的平均重现间隔。
+
+**本文语境：** E 段讨论极端高温在统计意义上多久可能再次出现；括号解释的是事件预计多常重现。
+
+### recur /rɪˈkɜːr/
+
+**正确意思：** 动词，再次发生；反复出现；（问题、主题、症状等）一再出现。
+
+**简单英文解释：** to happen again, often more than once.
+
+**例句 / 搭配：** the problem may recur（问题可能再次出现）；a recurring pattern（反复出现的模式）；recurrent headaches（反复发作的头痛）。
+
+**词根 / 衍生 / 词族：** recurrence（n. 再次发生）；recurrent（adj. 反复出现的）；recurring（adj. 反复发生的）。
+
+**记忆钩子：** 看到 re- 先想到“再一次”：recur 不是只发生一次，而是又出现。
+
+**重点辨析：** occur＝发生；recur＝再次发生/反复发生。例：The error occurred once（错误发生过一次）；The error keeps recurring（错误不断重现）。
+
+**本文语境：** return period 后的解释涉及极端事件预计多常 recur，即再次出现。
+
+### iconic /aɪˈkɑːnɪk/
+
+**正确意思：** 形容词，标志性的；具有代表性的；因广为人知而成为某个时代、文化或领域的象征。
+
+**简单英文解释：** very famous and strongly connected with a particular person, place, or time.
+
+**例句 / 搭配：** an iconic image（标志性影像）；an iconic landmark（标志性地标）；an iconic figure（标志性人物）。
+
+**词根 / 衍生 / 词族：** icon（n. 象征、偶像、图标）；iconography（n. 图像学/象征图像）。
+
+**记忆钩子：** icon 是图标或象征；iconic 就是“有资格成为一个时代图标的”。
+
+**重点辨析：** iconic ≠ core/central（核心的）。core 强调事物最重要的内部部分；iconic 强调公众熟悉、能代表某个对象的象征性。core issue（核心问题）；an iconic building（标志性建筑）。
+
+**本文语境：** 本轮词表中的 iconic 不对应当前已核对的原文句子，按通用义掌握；不要虚构文章中的具体指代。
+
+### likely /ˈlaɪkli/
+
+**正确意思：** 形容词，很可能的；有较大可能发生的。常见结构 be likely to do、It is likely that...；副词“可能地”通常用 probably。
+
+**简单英文解释：** probable or expected to happen.
+
+**例句 / 搭配：**
+- 可能性较大：It is likely to rain.（很可能下雨。）
+- 很可能做某事：She is likely to agree.（她很可能会同意。）
+- 可能性：a likely explanation（一个很可能成立的解释）。
+
+**词根 / 衍生 / 词族：** likelihood（n. 可能性）；unlikely（adj. 不太可能的）；likelihood ratio（似然比，统计学术语）。
+
+**记忆钩子：** likely 描述“某事很有可能”，先记住它通常站在 be 后面作形容词。
+
+**重点辨析：** likely（adj. 很可能的）≠ probably（adv. 很可能地）。比较：It is likely to happen（这事很可能发生）；It will probably happen（这事可能会发生）。
+
+**本文语境：** 本轮来自相邻词汇组；如在 likely to be due to... 结构中，表示“很可能是由……造成的”，likely 修饰整个判断。
+
+### 下一步
+
+《The 2003 Heatwave》词汇复习第 8 轮完成。下一步做题目 14–26，建议限时 20 分钟；按题目要求提交答案和定位，不查答案。
