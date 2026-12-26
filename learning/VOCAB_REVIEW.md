@@ -61,6 +61,12 @@
 
 
 
+| ⭐ distribution /ˌdɪstrɪˈbjuːʃən/ | n. 分布；分配、分发。EN: the way something is spread or shared. | EX: statistical distribution（统计分布）；the distribution of resources（资源分配）；ROOT: distribute, distributor, distributable；HOOK: 看东西如何“分散/分派”到各处；NOTE: 本文 statistical distribution 是“统计分布”，不是动作“分发”。 |
+| ⭐ return period /rɪˈtɜːrn ˌpɪriəd/ | 重现期；某类事件预计再次发生的平均间隔。EN: the expected time between events of a certain size. | EX: a 100-year return period（百年一遇的重现期）；estimate the return period（估算重现期）；ROOT: return, recur, period；HOOK: 事件“回来”一次，通常要隔多久；NOTE: 不是回溯过去的时期，而是事件再次出现的间隔。 |
+| ⭐ recur /rɪˈkɜːr/ | 再次发生；反复出现。EN: to happen again, often more than once. | EX: the problem may recur（问题可能再次出现）；a recurring pattern（反复出现的模式）；ROOT: recurrence, recurrent；HOOK: re-（再次）+ cur（发生/运行的词根形式）→ 再来一次；NOTE: occur＝发生；recur＝再次发生/反复发生。 |
+| ⭐ iconic /aɪˈkɑːnɪk/ | 标志性的；具有代表性的；广为人知且能代表某个时代/文化的。EN: very famous and strongly connected with a person, place, or time. | EX: an iconic image（标志性影像）；an iconic building（地标性建筑）；ROOT: icon（象征、偶像、图标）；HOOK: iconic 就像一个时代的“图标”，一看到就能联想到它；NOTE: 不等于 core/central（核心的）；iconic 强调象征性和代表性。 |
+| ⭐ likely /ˈlaɪkli/ | adj. 很可能的；有希望发生的；be likely to do＝很可能做……。EN: probable or expected to happen. | EX: It is likely to rain.（很可能下雨。）; be likely to be caused by human activity（很可能由人类活动造成）；ROOT: likelihood（可能性）；HOOK: likely 描述一件事发生的概率高；NOTE: likely 通常是形容词；副词“可能地”是 probably，二者词性不同。 |
+
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
 **曾带过 ⭐ 的 10 个：**
@@ -125,7 +131,7 @@ St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal
 
 > 以下“已通过”只表示 ⭐ 已摘，不代表长期掌握；部分词仍在上面的沉淀词中。
 
-### The 2003 Heatwave 词汇复习新增沉淀（2026-12-25）
+### The 2003 Heatwave 词汇复习新增沉淀（更新至 2026-12-26）
 
 
 **轮次 6 新增沉淀（原第 8–9 组合并，2026-12-26）：**
@@ -377,3 +383,10 @@ knighted
 
 **The 2003 Heatwave 轮次 7 新增沉淀（2026-12-26）：**
 remotely、sense
+
+
+### The 2003 Heatwave 轮次 8 新增沉淀（2026-12-26）
+
+distribution、return period、recur、iconic、likely
+
+本轮新增 ⭐ 均已加入上方待复习队列；due to、series 通过。
