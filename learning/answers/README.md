@@ -35,3 +35,17 @@
 | 2026-12-26 | The 2003 Heatwave 词汇复习第 8 轮 | [vocabulary-round-08](2026-12-26-the-2003-heatwave-vocabulary-round-08.md) |
 
 说明：The 2003 Heatwave 词汇复习第 1–7 轮的完整助手回复在另一个 Agent 工具中完成，无法从本机 DSH 会话恢复；词表和判定记录保存在 `learning/VOCAB_REVIEW.md` 与 `learning/logs/the-2003-heatwave.md`。
+
+## 独立复核补档
+
+- [how-to-spot-a-liar · 篇末写作](2026-12-18-how-to-spot-a-liar-tasks.md)
+
+- [william-gilbert · 首组任务](2026-12-21-william-gilbert-tasks.md)
+
+- [the-2003-heatwave · 首组与第十五组任务](2026-12-25-the-2003-heatwave-tasks.md)
+
+- [detour 发音](2026-12-26-pronunciation-detour.md)
+
+## 历史链接说明
+
+旧对话有六处路径按当时工作区书写。现用 [词库](../VOCAB_REVIEW.md)、[教学规则](../../AGENTS.md)、[Claude 入口](../../CLAUDE.md) 和 [项目问答](../QUESTIONS.md)。三处 .agents 路径属于仓库外资源，本库无法还原。原回答不改写。

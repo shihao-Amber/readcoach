@@ -68,19 +68,3 @@ C Happiness
 11 The whole eyebrows lowered
 12 Lines formed around eyes
 13 Lines formed above eyebrows
-
-## Answer key (原书)
-
-1 Yes
-2 Yes
-3 Not Given
-4 No
-5 Yes
-6 C
-7 D
-8 B
-9 D
-10 A
-11 B
-12 C
-13 A
