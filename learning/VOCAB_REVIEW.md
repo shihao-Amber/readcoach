@@ -20,6 +20,11 @@
 | ⭐ meteorologist /ˌmiːtiəˈrɑːlədʒɪst/ | 气象学家；气象专家。EN: a scientist who studies weather and atmospheric conditions. | EX: meteorologists predict heavy rain（气象学家预测有强降雨）；ROOT: meteorology（气象学）、meteorological（气象的）；HOOK: meteor（大气现象/流星）+ -logist（研究者）；NOTE: meteorologist 是研究天气的人，不是普通的 weather reporter（天气播报员）。 |
 | ⭐ consistent /kənˈsɪstənt/ | 一致的；连贯的；始终如一的；consistent with＝与……一致/相符。EN: staying the same, or agreeing with something. | EX: consistent with predictions（与预测相符）；consistent results（一致的结果）；ROOT: consist, consistency, consistently；HOOK: con（共同）+ sist（站立）→ 站在同一立场；NOTE: continuous 强调时间上不中断；consistent 强调前后一致、相符或稳定。 |
 | ⭐ reliable /rɪˈlaɪəbəl/ | 可靠的；可信赖的。EN: able to be trusted or depended on. | EX: reliable temperature records（可靠的温度记录）；a reliable source（可靠的信息来源）；ROOT: rely, reliably, reliability；HOOK: rely on（依靠）→ reliable（值得依靠的）；NOTE: reliable 强调可依赖、可信；credible 更强调说法/证据可信。 |
+| ⭐ departure /dɪˈpɑːrtʃər/ | 偏离；离开；departure from the norm＝偏离常态。EN: the act of leaving, or a difference from what is usual. | IPA：/dɪˈpɑːrtʃər/；EX：a departure from the usual pattern（偏离通常模式）；ROOT：depart、department（词形相关但义项不同）；HOOK：从原来的位置或常态“离开”；NOTE：本文语境重在“偏离基准”，不只是离开某地。 |
+| ⭐ anomaly /əˈnɑːməli/ | 异常；反常现象；偏离常态的数据点。EN: something that is different from what is usual or expected. | IPA：/əˈnɑːməli/；EX：a temperature anomaly（温度异常）；ROOT：anomalous（异常的）、anomalously（反常地）；HOOK：不是平常模式里的那个点；NOTE：anomaly 是名词；anomalous 是形容词；anomalously 才是副词“反常地”。 |
+| ⭐ plot /plɑːt/ (v./n.) | v. 绘制（数据/图表）；n. 图表、曲线图；也可指情节。EN: to mark or show information on a graph. | IPA：/plɑːt/；EX：plot the temperature data on a graph（把温度数据绘制成图）；ROOT：plotter（绘图设备/绘图者）；HOOK：把数据点标到图上；NOTE：本文数据语境中不是“阴谋”或“情节”，而是绘制/图示数据。 |
+| ⭐ in terms of /ɪn ˈtɜːrmz əv/ | 就……而言；从……角度；以……来衡量。EN: when considering something in a particular way. | IPA：/ɪn ˈtɜːrmz əv/；EX：in terms of temperature（就温度而言）；in terms of cost（从成本角度）；ROOT：term、terms；HOOK：先限定“用什么标准/角度来谈”；NOTE：不是“相反地”；“相反地”是 conversely / on the contrary。 |
+| ⭐ denote /dɪˈnoʊt/ | 表示；指代；意味着（作为符号或标记）。EN: to be a sign or symbol of something. | IPA：/dɪˈnoʊt/；EX：The red line denotes the long-term average.（红线表示长期平均值。）; ROOT：denotation、denotative；HOOK：符号或标记“代表”某个意思；NOTE：不是 donate（捐赠）；denote＝表示/指代，donate＝捐赠。 |
 | ⭐ enormous /ɪˈnɔːrməs/ | 巨大的；极大的。EN: very large in size, amount, or degree. | EX: an enormous difference（巨大的差异）；ROOT: enormousness；HOOK: 超出通常尺度的大；NOTE: enormous 强调规模/程度巨大，不只是“多”。 |
 | ⭐ realise /ˈrɪəlaɪz/ | 意识到；认识到；也可表示实现。EN: to become aware of something or understand it clearly. | EX: realise the importance of context（意识到语境的重要性）；realise a dream（实现梦想）；ROOT: real, reality, realization；HOOK: 从“真实”到“认识到真实”；NOTE: 本文 C 段是“意识到它巨大”，不是“实现”。 |
 | ⭐ variability /ˌveriəˈbɪləti/ | 可变性；变异性；变化幅度。EN: the tendency or capacity to change or differ. | EX: natural climate variability（自然气候变率）；ROOT: vary, variable, variation, various；HOOK: variable（会变化的）+ -ity（性质）→ 可变性；NOTE: diversity 是多样性，variability 强调变化/波动，不是种类丰富。 |
@@ -120,9 +125,13 @@ St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal
 
 ### The 2003 Heatwave 词汇复习新增沉淀（2026-12-25）
 
-本篇复习截至轮次 5（原第 7 组），以下 15 项因首次回答语义不准确、不确定或未作答而进入长期沉淀；当前均带 ⭐：
 
-unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable
+**轮次 6 新增沉淀（原第 8–9 组合并，2026-12-26）：**
+departure、anomaly、plot、in terms of、denote
+
+本篇复习截至轮次 6（原第 8–9 组合并），以下 15 项因首次回答语义不准确、不确定或未作答而进入长期沉淀；当前均带 ⭐：
+
+unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable、departure、anomaly、plot、in terms of、denote
 
 > 说明：⭐ 是当前复习队列状态；沉淀是长期记录。以后答对摘 ⭐，但这些词仍留在沉淀清单中。组别、用户原答与判定详见 `learning/logs/the-2003-heatwave.md`。
 
