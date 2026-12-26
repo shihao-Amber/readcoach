@@ -173,3 +173,65 @@
 - 第 4 轮已完成：原第 5–6 组合并；第 5 轮已完成：原第 7 组。第 5 轮新增星标为 meteorologist、consistent、reliable。下一轮待答：原第 8–9 组合并，8 项：baseline、departure、norm、anomaly、plot、half a dozen、in terms of、denote。
 - 题目 14–26 尚未开始；完成词汇复习后再安排。
 
+
+
+## 9. 词汇复习轮次 6（2026-12-26）
+
+原第 8–9 组合并，共 8 项。用户原答与严格判定：
+
+- **baseline**：基准线 → 通过；意为基线、比较依据。
+- **departure**：离开 → ⭐ 需复习；本文重点是 departure from the norm，即“偏离常态/基准”。
+- **norm**：正常 → 通过；概念正确，本文更准确为“常态/正常水平”。
+- **anomaly**：反常地 → ⭐ 需复习；词性不符，anomaly 是名词“异常/反常现象”，反常地是 anomalously。
+- **plot**：问号/未答 → ⭐ 需复习；本文指绘制数据、作图或图表。
+- **half a dozen**：六个 → 通过。
+- **in terms of**：相反地 → ⭐ 需复习；正确为“就……而言/从……角度”。
+- **denote**：捐献、贡献 → ⭐ 需复习；正确为“表示/指代/意味着”，不要与 donate（捐赠）混淆。
+
+本轮新增 ⭐ / 长期沉淀：departure、anomaly、plot、in terms of、denote。无摘星。本篇累计新增 ⭐ 20 项。
+
+### 本轮需要掌握的词卡
+
+**departure /dɪˈpɑːrtʃər/**
+- 正确意思：偏离；离开。本文常见结构 departure from the norm＝偏离常态。
+- 简单英文解释：the act of leaving, or a difference from what is usual.
+- 例句 / 搭配：a departure from the usual pattern（偏离通常模式）。
+- 词根 / 词族：depart；department（词形相关，注意语义不同）。
+- 记忆钩子：从原来的位置或常态“离开”。
+- 必要辨析：本文语境重在“偏离基准”，不只是离开某地。
+
+**anomaly /əˈnɑːməli/**
+- 正确意思：异常；反常现象；偏离常态的数据点。
+- 简单英文解释：something that is different from what is usual or expected.
+- 例句 / 搭配：a temperature anomaly（温度异常）。
+- 词根 / 词族：anomalous（异常的）、anomalously（反常地）。
+- 记忆钩子：不是平常模式里的那个点。
+- 必要辨析：anomaly 是名词；anomalous 是形容词；anomalously 才是副词“反常地”。
+
+**plot /plɑːt/**
+- 正确意思：动词“绘制（数据/图表）”；名词“图表、曲线图”；也可指情节。
+- 简单英文解释：to mark or show information on a graph.
+- 例句 / 搭配：plot the temperature data on a graph（把温度数据绘制成图）。
+- 词根 / 词族：plotter（绘图设备/绘图者）。
+- 记忆钩子：把数据点标到图上。
+- 必要辨析：本文数据语境中不是“阴谋”或“情节”，而是绘制/图示数据。
+
+**in terms of /ɪn ˈtɜːrmz əv/**
+- 正确意思：就……而言；从……角度；以……来衡量。
+- 简单英文解释：when considering something in a particular way.
+- 例句 / 搭配：in terms of temperature（就温度而言）；in terms of cost（从成本角度）。
+- 词根 / 词族：term、terms。
+- 记忆钩子：先限定“用什么标准/角度来谈”。
+- 必要辨析：不是“相反地”；“相反地”是 conversely / on the contrary。
+
+**denote /dɪˈnoʊt/**
+- 正确意思：表示；指代；意味着（作为符号或标记）。
+- 简单英文解释：to be a sign or symbol of something.
+- 例句 / 搭配：The red line denotes the long-term average.（红线表示长期平均值。）
+- 词根 / 词族：denotation、denotative。
+- 记忆钩子：符号或标记“代表”某个意思。
+- 必要辨析：不要与 donate（捐赠）混淆；denote＝表示/指代，donate＝捐赠。
+
+### 下一步
+
+下一轮按 5–8 个高价值词项继续合并原第 10–11 组；词汇复习完成后再做题目 14–26。
