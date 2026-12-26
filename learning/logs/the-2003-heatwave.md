@@ -132,10 +132,27 @@
 
 判定：rectangular block、long-term norm 加 ⭐ 并进入长期沉淀；Climatic Research Unit、institution、area 暂不加星。
 
+
+**轮次 4（原第 5–6 组合并，8 项）**
+
+用户原答：enormous＝问号/未答；anonymous＝匿名的；context＝上下文、背景、语境；excess＝超量；realise＝意识到或实现（带疑问）；variability＝多样性；attribute＝贡献、归功于；content oneself with＝满意于。
+
+严格判定：
+- enormous：未答，加 ⭐，长期沉淀；意为“巨大的、极大的”。
+- anonymous：匿名的，正确，不加星。
+- context：上下文、背景、语境，正确，不加星。
+- excess：超量，核心义正确，不加星；文中指超出长期平均值的部分/温差。
+- realise：答案列出“意识到”这一正确义，但同时对“实现”存疑；按不确定规则加 ⭐，长期沉淀。本文 C 段是“意识到/认识到它巨大”。
+- variability：“多样性”不准确；本文 natural climate variability 是“自然气候变率/可变性”，加 ⭐，长期沉淀。
+- attribute：本文 be directly attributed to 是“被直接归因于”；“贡献”不对，“归功于”容易偏向 credit，未准确表达因果归因，加 ⭐，长期沉淀。
+- content oneself with：“满意于”基本接近；更准确为“满足于；仅以……为满足；将就于”，本文是“满足于/仅停留在这一说法”，暂不加星。
+
+本轮新增 ⭐ / 长期沉淀：enormous、realise、variability、attribute。累计本篇新增 12 项。
+
 ### 当前词汇状态
 
-- 当前新增 ⭐ / 长期沉淀共 8 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm。
+- 当前新增 ⭐ / 长期沉淀共 12 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute。
 - 当前复习队列与长期沉淀是两个不同状态：答对可以摘 ⭐，但不从长期沉淀删除。
-- 下轮待答：原第 5–6 组合并，共 8 项：enormous、anonymous、context、excess、realise、variability、attribute、content oneself with。
+- 第 4 轮已完成：原第 5–6 组合并，共 8 项；新增星标为 enormous、realise、variability、attribute。下一轮待答：原第 7 组 6 项：meteorologist、content oneself with、hitherto、consistent、reliable、date back to。
 - 题目 14–26 尚未开始；完成词汇复习后再安排。
 
