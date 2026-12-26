@@ -235,3 +235,57 @@
 ### 下一步
 
 下一轮按 5–8 个高价值词项继续合并原第 10–11 组；词汇复习完成后再做题目 14–26。
+
+
+## 10. 词汇复习轮次 7（2026-12-26）
+
+原第 10–11 组合并，共 8 项。用户原答与严格判定：
+
+- **remotely**：偏僻的、遥远的 → ⭐ 需复习；一般可表示“远程地/遥远地”，但本文固定短语 nothing remotely like... 中表示“丝毫/完全”，用于加强否定。
+- **nothing remotely like**：从未像这样过 → 通过；整体意思抓对了，指“以前从未有过任何与 2003 年相近的情况/完全没有类似 2003 年的情况”。
+- **nearly**：几乎 → 通过。
+- **quite**：相当 → 通过；本文 quite remarkable＝相当/非常 remarkable。
+- **The Independent**：独立报 → 通过；报纸名称写作《独立报》。
+- **statistical**：数据上的 → 通过；本文 statistical sense 是“统计学意义上的”。
+- **sense**：感觉、方面 → ⭐ 需复习；本文 in a statistical sense / in a sense 均表示“从……意义上说”，核心义是“意义、含义”，而非身体感觉。
+- **similar**：相似的 → 通过。
+
+本轮通过 6 项，新增 ⭐ / 长期沉淀：remotely、sense；无摘星。本篇累计新增 ⭐ 22 项。
+
+### 本轮完整词卡
+
+### remotely /rɪˈmoʊtli/
+
+**正确意思：** 本文短语中表示“丝毫、完全”（加强否定）；一般也可表示“远程地、遥远地”。
+
+**简单英文解释：** by even a small amount; or from a distance.
+
+**例句 / 搭配：** not remotely interested（丝毫不感兴趣）；The office can be accessed remotely.（可以远程访问办公室。）
+
+**词根 / 衍生 / 词族：** remote（adj. 遥远的；偏远的；远程的）；remoteness（n. 遥远；偏远）。
+
+**记忆钩子：** 在 not remotely... 这样的否定结构里，想成“连一点点都谈不上”，语气比普通 not 更强。
+
+**重点辨析：** remote 是形容词“遥远的/偏远的”；remotely 是副词。本文不是“偏僻地”，而是 nothing remotely like...＝“完全没有任何类似……的情况”。
+
+**本文语境：** D 段 there has been nothing remotely like 2003，意思是“此前从未出现过任何与 2003 年相近的情况”；remotely 用来加强 nothing like 的否定语气。
+
+### sense /sens/
+
+**正确意思：** 意义；含义；感觉；判断力；感官。本文重点是“意义、含义”。
+
+**简单英文解释：** a meaning, feeling, or way of understanding something.
+
+**例句 / 搭配：** in a statistical sense（从统计学意义上说）；in a sense（从某种意义上说）；make sense（有道理、讲得通）。
+
+**词根 / 衍生 / 词族：** sensible（adj. 明智的；合理的）；sensitivity（n. 敏感性）；sensory（adj. 感官的）。
+
+**记忆钩子：** 问“这句话在什么 sense 下成立”，就是问它在什么意义/角度上成立。
+
+**重点辨析：** sense 可以指身体的“感觉/感官”，也可以指抽象的“意义/含义”。in a ... sense 通常应译为“从……意义上说”，不能机械地译成“感觉上”。
+
+**本文语境：** E 段 in a statistical sense＝“从统计学意义上说”；F 段 in a sense＝“从某种意义上说”。两个位置都不是身体感觉。
+
+### 下一步
+
+继续原第 12 组及相邻高价值词项，按 5–8 个词项合并；词汇复习完成后做题目 14–26。
