@@ -149,10 +149,27 @@
 
 本轮新增 ⭐ / 长期沉淀：enormous、realise、variability、attribute。累计本篇新增 12 项。
 
+
+**轮次 5（原第 7 组，6 项）**
+
+用户原答：meteorologist＝未答；content oneself with＝满足于；hitherto＝至今；consistent＝持续不断的、持久的；reliable＝可靠的、可信的（带问号）；date back to＝回溯到。
+
+严格判定：
+- meteorologist：未答，加 ⭐ 并进入长期沉淀；意为“气象学家”。
+- content oneself with：满足于，通过；本文中意为“满足于/仅以……为满足”。
+- hitherto：至今、迄今为止，通过。
+- consistent：“持续不断的、持久的”不准确；应为“一致的、连贯的、始终如一的”，consistent with＝“与……一致/相符”。加 ⭐ 并进入长期沉淀。
+- reliable：“可靠的、可信的”意思正确，但用户加问号表示不确定，按问号规则加 ⭐ 并进入长期沉淀。
+- date back to：回溯到、追溯至，通过。
+
+本轮新增 ⭐ / 长期沉淀：meteorologist、consistent、reliable。
+
+用户对上一轮英文释义中的词另行提问：aware＝意识到/知道的；capacity＝能力/容量；differ＝不同、有差异；diversity＝多样性。
+
 ### 当前词汇状态
 
-- 当前新增 ⭐ / 长期沉淀共 12 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute。
+- 当前新增 ⭐ / 长期沉淀共 15 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable。
 - 当前复习队列与长期沉淀是两个不同状态：答对可以摘 ⭐，但不从长期沉淀删除。
-- 第 4 轮已完成：原第 5–6 组合并，共 8 项；新增星标为 enormous、realise、variability、attribute。下一轮待答：原第 7 组 6 项：meteorologist、content oneself with、hitherto、consistent、reliable、date back to。
+- 第 4 轮已完成：原第 5–6 组合并；第 5 轮已完成：原第 7 组。第 5 轮新增星标为 meteorologist、consistent、reliable。下一轮待答：原第 8–9 组合并，8 项：baseline、departure、norm、anomaly、plot、half a dozen、in terms of、denote。
 - 题目 14–26 尚未开始；完成词汇复习后再安排。
 
