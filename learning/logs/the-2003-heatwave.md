@@ -5,8 +5,8 @@
 - 全文：[9FD1_T1P2_The_2003_Heatwave.md](../_source/9FD1_T1P2_The_2003_Heatwave.md)
 - 题号：14–26
 - 题型：YES/NO/NOT GIVEN 14–19；简答 20–21；摘要填空 22–25；四选一 26
-- 状态：全篇 24 组精读完成；整篇结构复盘完成；题目 14–26 待做
-- 记录日期：2026-12-25
+- 状态：全篇 24 组精读完成；整篇结构复盘完成；词汇复习第 1–8 轮完成；题目 14–26 待做
+- 记录日期：2026-12-25（2026-12-26 补迁移链接与状态）
 
 ## 1. 整体逻辑结构
 
@@ -399,7 +399,13 @@
 
 ## 完整回答归档
 
-- [The 2003 Heatwave｜词汇复习第 8 轮](../answers/2026-12-26-the-2003-heatwave-vocabulary-round-08.md)：保存本轮交付给用户的完整 Markdown 反馈与五张词卡。
+- [全篇精读完整回答](../answers/2026-12-25-the-2003-heatwave-reading.md)：24 组精读，含用户原译、标准翻译、纠偏、词卡与发音记录。
+- [整篇结构复盘完整回答](../answers/2026-12-25-the-2003-heatwave-structure.md)。
+- [阅读方法、主干逻辑与学习问答库](../answers/2026-12-25-reading-method-and-question-base.md)。
+- [词卡、翻译顺序与学习日志要求](../answers/2026-12-25-learning-requirements-and-logging.md)。
+- [发音专项：archive / advance](../answers/2026-12-25-pronunciation-archive-advance.md)。
+- [词汇复习第 8 轮](../answers/2026-12-26-the-2003-heatwave-vocabulary-round-08.md)：保存本轮交付给用户的完整 Markdown 反馈与五张词卡。
+- 说明：词汇复习第 1–7 轮的完整助手回复在另一个 Agent 工具中完成，本机 DSH 会话无法访问；仓库保留了 `VOCAB_REVIEW.md` 与日志中的判定、词表和词卡记录。
 
 ## 沉淀词题库同步（2026-12-26）
 

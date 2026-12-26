@@ -17,3 +17,21 @@
 4. 不用摘要替代原回答。必要的学习日志可另写摘要，并链接到本目录的完整回答。
 5. 不提前加入插件专属 Cloze 标记。知识点先保持清楚、独立、可拆分，待用户选定插件后再适配。
 6. 仓库公开，禁止写入密码、token、账户标识或不希望公开的私人信息。
+
+## 已归档完整回答
+
+| 日期 | 主题 | 文件 |
+|---|---|---|
+| 2026-12-18 | How to spot a liar? 精读 | [how-to-spot-a-liar-reading](2026-12-18-how-to-spot-a-liar-reading.md) |
+| 2026-12-18 | How to spot a liar? 题目 1–13 | [how-to-spot-a-liar-questions](2026-12-18-how-to-spot-a-liar-questions.md) |
+| 2026-12-20 | How to spot a liar? 词汇复习 | [how-to-spot-a-liar-vocabulary-review](2026-12-20-how-to-spot-a-liar-vocabulary-review.md) |
+| 2026-12-22 | William Gilbert 精读 | [william-gilbert-reading](2026-12-22-william-gilbert-reading.md) |
+| 2026-12-23 | William Gilbert 词汇复习 | [william-gilbert-vocabulary-review](2026-12-23-william-gilbert-vocabulary-review.md) |
+| 2026-12-25 | The 2003 Heatwave 精读 | [the-2003-heatwave-reading](2026-12-25-the-2003-heatwave-reading.md) |
+| 2026-12-25 | The 2003 Heatwave 结构复盘 | [the-2003-heatwave-structure](2026-12-25-the-2003-heatwave-structure.md) |
+| 2026-12-25 | 阅读方法与学习问答库 | [reading-method-and-question-base](2026-12-25-reading-method-and-question-base.md) |
+| 2026-12-25 | 词卡、翻译顺序与学习日志要求 | [learning-requirements-and-logging](2026-12-25-learning-requirements-and-logging.md) |
+| 2026-12-25 | 发音专项 archive / advance | [pronunciation-archive-advance](2026-12-25-pronunciation-archive-advance.md) |
+| 2026-12-26 | The 2003 Heatwave 词汇复习第 8 轮 | [vocabulary-round-08](2026-12-26-the-2003-heatwave-vocabulary-round-08.md) |
+
+说明：The 2003 Heatwave 词汇复习第 1–7 轮的完整助手回复在另一个 Agent 工具中完成，无法从本机 DSH 会话恢复；词表和判定记录保存在 `learning/VOCAB_REVIEW.md` 与 `learning/logs/the-2003-heatwave.md`。

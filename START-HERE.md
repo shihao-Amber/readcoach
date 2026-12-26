@@ -24,6 +24,8 @@
 - 做题/错题：`learning/READING_PROGRESS.md`、`learning/READING_ERRORS.md`
 - 方法/问答：`learning/READING_METHOD.md`、`learning/QUESTIONS.md`
 - 换篇/篇末：`learning/PARAPHRASE.md`、`learning/WRITING_PENDING.md`、`learning/LOGS.md`
+- 历史迁移与缺口：`learning/HISTORY_MIGRATION.md`
+- 完整回答索引：`learning/answers/README.md`
 - 周复盘/阶段复盘：按需要合并读
 
 
