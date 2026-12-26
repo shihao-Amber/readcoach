@@ -20,7 +20,7 @@
 
 其他文件按需读，不要每次全读：
 
-- 词汇/发音：`learning/VOCAB_REVIEW.md`、`learning/PRONUNCIATION_REVIEW.md`、`learning/CONFUSION_PAIRS.md`
+- 词汇/发音：`learning/VOCAB_REVIEW.md`、`learning/VOCAB_REVIEW_TEMPLATE.md`（反馈版式模板）、`learning/PRONUNCIATION_REVIEW.md`、`learning/CONFUSION_PAIRS.md`
 - 做题/错题：`learning/READING_PROGRESS.md`、`learning/READING_ERRORS.md`
 - 方法/问答：`learning/READING_METHOD.md`、`learning/QUESTIONS.md`
 - 换篇/篇末：`learning/PARAPHRASE.md`、`learning/WRITING_PENDING.md`、`learning/LOGS.md`
@@ -42,3 +42,9 @@
 - 词汇判定后必须同时维护星标队列和长期沉淀清单；评分从严，答错/答非所问/语义不准确/不确定均按规则沉淀。
 - 每轮词汇复习目标 5–8 个高价值词项；短组与相邻组合理合并，不为凑数保留低价值小组。
 - 接手 agent 必须先读 `AGENTS.md` 与 `learning/STATE.md`，以仓库状态为准；聊天内容只作补充，不覆盖仓库中已确认的规则。
+
+
+## 词汇复习反馈格式（2026-12-26）
+
+- 用户确认喜欢简约、精炼但详实的词汇反馈版式。新 agent 请先参照 `learning/VOCAB_REVIEW_TEMPLATE.md`，保持一致。
+- 方括号中的英语词表示发音和/或词义不确定；回复时必须同时给 IPA 音标和中文释义，并按规则记录发音专项。
