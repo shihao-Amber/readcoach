@@ -45,9 +45,7 @@ python tools/serve.py
 
 这个仓库同时装三样东西：网站、教练规则（`AGENTS.md`）、学习进度（`learning/`）。换机器不丢上下文靠的是它们，不靠聊天记录。
 
-- 开工前：`git pull --rebase`，然后按 `AGENTS.md` 的顺序读 `learning/STATE.md` → `READING_PROGRESS.md` → `READING_ERRORS.md` → `PARAPHRASE.md`。
-- 收工后：更新 `learning/STATE.md`（写到「下一句该干什么」）和进度记录，`git add -A && git commit -m "..." && git push`。
-- 只在一边改同一文件；两边都改了就先 `git pull --rebase`，冲突在网页文件上时以最新一遍内容为准重生成。
+- 每次先获取最新 main，按 [协作协议](AGENTS.md) 和 [分层入口](START-HERE.md) 接续。更新须附 [工程报告](WORKFLOW.md)，仅提交相关文件。
 - 网页内容同步：新篇目加 `passages/xxx.html`，并在 `index.html` 的路线图改状态。
 - `inbox/` 和 `library/` 默认不进版本库：练习笔记留在本机，原书 PDF 太大且有版权；另一台设备需要时单独放一份。
 
@@ -63,7 +61,7 @@ python tools/serve.py
 1. 索引表：题号范围、题型组合、答案来源页（原书页 + PDF 页）
 2. 原文：按段排列，段落字母/编号与书一致；原文按句组切分，句首角标数字 = 组号
 3. 题目：全部题干与选项
-4. 答案与定位：默认折叠，点开才看
+4. 旧页面折叠答案与定位，新篇答案仅存 learning/keys/，作答后核对
 5. 精读进度 / 核心词：随练习推进补充
 6. 朗读：原文上方可「逐句朗读全文」，精读进度里每句有单独的 ▶；默认播放自然语音，可在上方切换 Sonia / Ryan / Ava / Andrew
 7. 字号：原文上方可选小 / 中 / 大 / 特大，控制原文与题目字号；选择会保存在浏览器里
@@ -108,7 +106,7 @@ python tools/serve.py
 
 ## 加一篇新文章
 
-1. 在 `passages/` 复制现有页面，改标题、索引表、原文、题目、答案；
+1. 在 `passages/` 复制现有页面，去掉旧答案区及其导航，改标题、索引表、原文、题目；
 2. 原文按句组切成 `<span class="sg"><sup class="gmark">组号</sup>...</span>`，并给 `.passage` 设置 `data-audio-dir`；
 3. 运行 `node tools/natural-audio.cjs --slug=新页面` 生成四个声音的逐句音频；
 4. 把新页面加进 `index.html` 的「已备料的篇目」卡片和路线图对应行的链接；

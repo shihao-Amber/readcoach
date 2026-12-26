@@ -61,17 +61,3 @@ C Metals can be magnetized.
 D Stars are at different distances from the earth.
 E The earth wobbles on its axis.
 F There are two charges of electricity.
-
-## Answer key (原书)
-
-1 v
-2 i
-3 vi
-4 x
-5 ix
-6 iv
-7 ii
-8 True
-9 True
-10 Not Given
-11–13 C, D, E (in any order)
