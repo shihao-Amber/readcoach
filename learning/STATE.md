@@ -5,8 +5,8 @@
 - 当前篇目：9分达人 1 · Test 1 · Passage 2《The 2003 Heatwave》
 - 材料：`learning/_source/9FD1_T1P2_The_2003_Heatwave.md`
 - 网页：`passages/the-2003-heatwave.html`
-- 当前阶段：全篇 24 组精读 + 整篇结构复盘完成；词汇复习进行中（已完成复习轮次 1–7）；题目 14–26 下次做
-- 位置：P2 词汇复习原第 10–11 组合并轮次已完成；下一轮继续原第 12 组及相邻高价值词项
+- 当前阶段：全篇 24 组精读 + 整篇结构复盘完成；词汇复习进行中（已完成复习轮次 1–8）；题目 14–26 下次做
+- 位置：P2 词汇复习原第 12–13 组已完成；下一步继续检查剩余词项并准备题目 14–26
 - 等待用户：下一轮词汇复习题（5–8 项），按顺序英译中；不会就写问号，不查词
 - 词卡格式：恢复旧版六字段分列展开（正确意思 / 简单英文 / 例句或搭配 / 词根、衍生、词族 / 记忆钩子 / 必要辨析），不要压成一行；参照 `assets/sediment-details.js` 的固定格式
 - 翻译反馈顺序：收到用户翻译后，先给标准翻译，再给纠偏、词卡，最后给下一组（2026-12-24 用户明确要求）
@@ -17,9 +17,9 @@
 - 学习问答库：`learning/QUESTIONS.md`（Q1–Q8，含 80% 单词读不懂长句、标准翻译顺序、结构复盘、学习日志、压缩上下文等）；跨项目问答在工作区 `.agents/QUESTIONS.md`。
 - 学习日志：每篇完成后写入 `learning/logs/<slug>.md` 并更新 `learning/LOGS.md`；模板 `learning/logs/_TEMPLATE.md`。内容含全文入口、精读、题目、错因、同义替换、核心词汇、易混/发音、每段概括、写作登记和下一步。The 2003 Heatwave 已建「阅读+结构复盘」版，题目与判分待补。
 - 上一篇：William Gilbert 精读与词汇复习完成；题目 1–13 用户要求下次做（未做）
-- 单词复习：`learning/VOCAB_REVIEW.md`（The 2003 Heatwave 词汇复习进行中；当前新增 ⭐ 22 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable、departure、anomaly、plot、in terms of、denote、remotely、sense；长期沉淀清单已同步记录；William Gilbert 原有沉淀词继续保留）
+- 单词复习：`learning/VOCAB_REVIEW.md`（The 2003 Heatwave 词汇复习进行中；当前新增 ⭐ 27 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable、departure、anomaly、plot、in terms of、denote、remotely、sense、distribution、return period、recur、iconic、likely；长期沉淀清单已同步记录；William Gilbert 原有沉淀词继续保留）
 - 复习网页：`sediment-quiz.html`（114 个沉淀词，随机选择题；默认每轮 20 题；答后知识卡；可重做错题；斩/星记在本机浏览器并可下载）
-- 下一步：继续 P2 词汇复习原第 12 组及相邻高价值词项，按 5–8 个高价值词项合并；词汇复习完成后做题目 14–26
+- 下一步：P2 词汇复习第 8 轮已完成；安排题目 14–26（建议限时 20 分钟）
 - 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London、was、election、president、royal、society、pole、Columbus、Odyssey、approach、because、proposal、method、used、pure、scientific、knowledge、magneto、experimentation、authoritative、philosophy、physician、execute、°C、southern、from、Italy、Norwich、records、data、context、excess、realise、considered、directly、director、climate、variability、meteorologist、area、anomaly、similar、statistical、iconic、admired、the United Nations、unprecedented、resort、dramatic、mercury、Fahrenheit、minimum、mortality、morality、doubt、recorded、occurred、European、decade、colleagues、either、executive、flood、revolutionise、repercussion、land、archive、advance；等用户安排专门时间）
 - 易混词对：`learning/CONFUSION_PAIRS.md`（conduct↔produce；genius↔genuine↔ingenious↔ingenuous；coin↔coincide；garlic↔onion；metal↔material↔gold；charge↔energy；pole↔polarity；method↔theory；deductive↔deceptive↔misleading；prior↔primary；possess↔produce；royal↔loyal；medicine↔pharmacy；college↔university；speculate↔predict；seafaring↔sea power；demonstrate↔reveal；object↔objective；positive/negative↔anode/cathode；astronomical↔cosmological；point north↔point out；analogy↔catalogue；in that↔therefore；foundation↔discovery；work↔works；conduct↔execute；electricity↔electric power；ancient↔ancients；chemistry↔chemist；iron↔steel；nothing more than↔no more than；property（性质）↔property（财产）；mineral/minor/minority；knight/night/knighted/lord/ended；magnetic potential↔magnetic properties）
 - 路线图：Test 1 P2《The 2003 Heatwave》进行中（#2）；William Gilbert 题目 1–13 待补（#21）
@@ -75,3 +75,11 @@
 - 严格判定：remotely 加 ⭐，因为本文 nothing remotely like... 中 remotely 是加强否定，表示“丝毫/完全”，不是“偏僻地”；nothing remotely like＝从未有过任何与……相近的情况，用户整体意思正确，通过；nearly＝几乎，通过；quite＝相当/颇为，通过；The Independent＝《独立报》，通过；statistical＝统计上的，通过；sense 加 ⭐，本文 in a statistical sense / in a sense 都是“从……意义上说”，用户所答“感觉、方面”未覆盖本文核心义；similar＝相似的，通过。
 - 本轮通过 6 项，新增 ⭐ / 长期沉淀 2 项：remotely、sense；无摘星。本篇累计新增 ⭐ 22 项。
 - 下一轮继续原第 12 组及相邻高价值词项，目标 5–8 项；词汇复习完成后做题目 14–26。
+
+
+## The 2003 Heatwave 词汇复习轮次 8（2026-12-26）
+- 原第 12 组及第 13 组相邻高价值词项，共 7 项。用户原答：series＝一系列；distribution＝分发；return period＝回溯期；recur＝发生；iconic＝核心的；due to＝归因于；likely＝可能地。
+- 严格判定：series＝一系列，通过；在本文数据语境更准确为“一组数据/数据序列”。distribution＝分发，错误；本文 statistical distribution 是“统计分布”，加 ⭐ 并进入长期沉淀。return period＝回溯期，错误；应为“重现期”，即事件预计再次发生的间隔，加 ⭐ 并进入长期沉淀。recur＝发生，核心意思未体现 re- 的“再次/反复”，加 ⭐ 并进入长期沉淀。iconic＝核心的，错误；应为“标志性的/具有代表性的”，加 ⭐ 并进入长期沉淀。due to＝归因于，在 be due to... 结构中可表达“由……造成/归因于”，通过；常规 due to 也可译为“由于”。likely＝可能地，词性不符；likely 是形容词“很可能的”，副词“可能地”通常为 probably，加 ⭐ 并进入长期沉淀。
+- 本轮通过 2 项，新增 ⭐ / 长期沉淀 5 项：distribution、return period、recur、iconic、likely；无摘星。本篇累计新增 ⭐ 27 项。
+- 用户新增多义词讲解偏好已按规则执行：本轮词卡需覆盖重要常见义项、词性及对应搭配，不只给本文义。
+- 下一步：完成本篇词汇复习后，做题目 14–26，建议限时 20 分钟。
