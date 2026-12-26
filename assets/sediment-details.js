@@ -1,5 +1,5 @@
 /* ReadCoach · 沉淀词知识卡
- * 字段：ipa 音标；en 简单英文解释；ex 例句/搭配；root 词根/词族；hook 记忆钩子；note 辨析。
+ * 字段：ipa 音标；en 简单英文解释；ex 例句/搭配；root 词根/词族；hook 记忆钩子；note 辨析；ctx 本文语境。
  * 只在作答后显示，避免提前泄题。
  */
 window.SEDIMENT_DETAILS = {
@@ -920,5 +920,248 @@ window.SEDIMENT_DETAILS = {
     root: "conduct n. 行为 /ˈkɑːndʌkt/；conductor n.",
     hook: "con-（共同）+ duc（引导）",
     note: "conduct＝进行/实施；execute＝执行命令/计划。"
+  },
+  "unmistakably": {
+    ipa: "/ˌʌnmɪˈsteɪkəbli/",
+    en: "clearly; in a way that cannot be doubted",
+    ex: "made itself unmistakably felt＝无可置疑地显现出来",
+    root: "unmistakable adj.；mistake n./v.；un- + mistake + -able",
+    hook: "un-（不）+ mistake（弄错）→ 不会认错 → 明显",
+    note: "unmistakably＝明显地/无可置疑地；remarkable＝非凡的、显著的，不等于“很明显”。",
+    ctx: "A 段：global warming at last made itself unmistakably felt，全球变暖终于无可置疑地显现。"
+  },
+  "make itself felt": {
+    ipa: "/meɪk ɪtˈself felt/",
+    en: "to become noticeable or have an effect",
+    ex: "The effects soon made themselves felt.＝影响很快显现出来。",
+    root: "make + itself + felt（feel 的过去分词）",
+    hook: "让自身被感觉到 → 显现",
+    note: "make oneself felt＝显现/产生影响；不是“感觉自己正确”。",
+    ctx: "A 段：全球变暖终于明显显现。"
+  },
+  "record high": {
+    ipa: "/ˈrekɔːd haɪ/",
+    en: "the highest level ever recorded",
+    ex: "record high temperature＝历史最高气温",
+    root: "record n. 记录 /ˈrekɔːd/；record v. 记录 /rɪˈkɔːd/；high n. 高位",
+    hook: "record 作名词时重音在前",
+    note: "record high＝历史最高纪录；record 作动词时重音在后。",
+    ctx: "A 段 Britain experienced its record high temperature；B 段 record national highs。"
+  },
+  "trickle": {
+    ipa: "/ˈtrɪkl/",
+    en: "a small slow flow of liquid",
+    ex: "great rivers drying to a trickle＝大河干涸成细流",
+    root: "trickle v./n.",
+    hook: "想象水一滴一滴流成细流",
+    note: "trickle＝细流；trick＝伎俩，拼写和意思都不同。",
+    ctx: "A 段：great rivers drying to a trickle。"
+  },
+  "continuous": {
+    ipa: "/kənˈtɪnjuəs/",
+    en: "continuing without a break",
+    ex: "continuous record＝连续记录；continuous rain＝持续降雨",
+    root: "continue v.；continuously adv.；continuity n.",
+    hook: "continue 去掉 e + -ous → 连续不断的",
+    note: "continuous＝连续不断；continual＝反复发生、有间隔；本题按通用义。",
+    ctx: "本文未直接出现；P2 词汇复习易混补充，按通用义掌握。"
+  },
+  "just how": {
+    ipa: "/dʒʌst haʊ/",
+    en: "exactly how / to what degree",
+    ex: "just how remarkable is only now becoming clear＝究竟有多非凡，现在才清楚",
+    root: "just adv. 恰好/究竟 + how",
+    hook: "just how＝到底有多……",
+    note: "just how 强调程度；just 在这里不是“刚刚”。",
+    ctx: "A 段：But just how remarkable is only now becoming clear。"
+  },
+  "rectangular block": {
+    ipa: "/rekˈtæŋɡjələr blɒk/",
+    en: "a rectangular area or region",
+    ex: "a great rectangular block of the earth＝地球上很大的一块长方形区域",
+    root: "rectangle n.；rectangular adj.；block n. 区块",
+    hook: "rect- 直 → rectangle 长方形；block＝块",
+    note: "rectangular＝长方形的；block 在这里是“区域”，不是“障碍”。",
+    ctx: "B 段：Over a great rectangular block of the earth..."
+  },
+  "long-term norm": {
+    ipa: "/ˌlɒŋ tɜːm nɔːm/",
+    en: "the usual long-term average level",
+    ex: "3.78°C above the long-term norm＝比长期平均值高 3.78°C",
+    root: "long-term adj.；norm n. 常态/标准；normal adj.",
+    hook: "norm＝正常标准 → long-term norm＝长期常态",
+    note: "norm＝长期平均值/常态；normal 是形容词。",
+    ctx: "B 段：3.78°C above the long-term norm。"
+  },
+  "enormous": {
+    ipa: "/ɪˈnɔːməs/",
+    en: "very large; huge",
+    ex: "an enormous amount＝巨量；an enormous difference＝巨大差异",
+    root: "enormously adv.；enormity n.",
+    hook: "e- + norm（标准）→ 超出标准 → 巨大",
+    note: "enormous＝巨大的；不是“异常的”（abnormal）。",
+    ctx: "C 段：...but then you realise it is enormous。"
+  },
+  "realise": {
+    ipa: "/ˈriəlaɪz/",
+    en: "to become aware of; to achieve",
+    ex: "realise it is enormous＝意识到它很大；realise a dream＝实现梦想",
+    root: "real adj.；realisation n.",
+    hook: "real（真实的）→ 使成真：实现；变成真实认知：意识到",
+    note: "realise 有两个常见义：意识到（本文）/实现；不要只记“实现”。",
+    ctx: "C 段 you realise it is enormous；A 段 scientists now realise。"
+  },
+  "variability": {
+    ipa: "/ˌveəriəˈbɪləti/",
+    en: "the quality of changing or varying",
+    ex: "natural climate variability＝自然气候变率",
+    root: "vary v.；variable adj./n.；variation n.",
+    hook: "vary → variability",
+    note: "variability＝变率/可变性；不是 diversity（多样性）。",
+    ctx: "C 段与 E 段：natural climate variability。"
+  },
+  "attribute": {
+    ipa: "/əˈtrɪbjuːt/",
+    en: "to say that something is caused by",
+    ex: "attribute the heat to global warming＝把高温归因于全球变暖",
+    root: "attribution n.；attribute n. 属性 /ˈætrɪbjuːt/",
+    hook: "at- + tribute（给予）→ 把原因“给”某物",
+    note: "attribute A to B＝把 A 归因于 B；contribute to＝促成，不等于归因。",
+    ctx: "C 段：may be directly attributed ... to global warming。"
+  },
+  "meteorologist": {
+    ipa: "/ˌmiːtiəˈrɒlədʒɪst/",
+    en: "a scientist who studies weather",
+    ex: "Meteorologists have hitherto...＝气象学家迄今……",
+    root: "meteorology n.；meteorological adj.",
+    hook: "meteor（气象）+ -ologist（学者）",
+    note: "meteorologist＝气象学家；不是 astronomer（天文学家）。",
+    ctx: "D 段：Meteorologists have hitherto contented themselves with...。"
+  },
+  "consistent": {
+    ipa: "/kənˈsɪstənt/",
+    en: "agreeing with something; continuing in the same way",
+    ex: "consistent with predictions＝与预测一致",
+    root: "consist v.；consistency n.",
+    hook: "con-（一起）+ sist（站）→ 站在一起 → 一致",
+    note: "consistent with＝与……一致；consistent 不只表示“持续的”。",
+    ctx: "D 段：temperatures are “consistent with predictions” of climate change。"
+  },
+  "reliable": {
+    ipa: "/rɪˈlaɪəbl/",
+    en: "able to be trusted or depended on",
+    ex: "reliable records＝可靠记录；reliable evidence＝可信证据",
+    root: "rely v.；reliability n.；reliably adv.",
+    hook: "rely（依赖）→ 可靠的",
+    note: "reliable＝可靠的；rely on＝依赖。",
+    ctx: "D 段：the CRU has reliable temperature records。"
+  },
+  "departure": {
+    ipa: "/dɪˈpɑːtʃər/",
+    en: "a difference from what is usual; the act of leaving",
+    ex: "departures from the norm＝偏离常态",
+    root: "depart v.；department n.",
+    hook: "depart（离开）→ 偏离",
+    note: "departure from the norm＝偏离常态；不要只记“离开”。",
+    ctx: "D 段：departures from the temperature norm。"
+  },
+  "anomaly": {
+    ipa: "/əˈnɒməli/",
+    en: "something unusual or different from what is expected",
+    ex: "temperature anomaly＝温度异常；a statistical anomaly＝统计异常",
+    root: "anomalous adj.；anomalously adv.",
+    hook: "a-（不）+ nom（正常）→ 不正常",
+    note: "anomaly 是名词“异常”；anomalous 是形容词；anomalously 是副词。",
+    ctx: "D/E 段：departures from the temperature norm, or “anomalies”。"
+  },
+  "plot": {
+    ipa: "/plɒt/",
+    en: "to mark data on a graph; a story; a piece of land",
+    ex: "can easily be plotted＝很容易绘制成图；a plot of land＝一块地",
+    root: "plotter n.；plotting n.",
+    hook: "在地图上点点 → 绘制；故事线 → 情节",
+    note: "plot 作动词是绘制/标绘；不要只记“情节”。",
+    ctx: "D 段：departures ... can easily be plotted。"
+  },
+  "in terms of": {
+    ipa: "/ɪn tɜːmz əv/",
+    en: "as far as something is concerned; expressed using something",
+    ex: "in terms of temperature＝就温度而言",
+    root: "term n. 术语/方面；固定短语",
+    hook: "in terms of＝从……角度/就……而言",
+    note: "in terms of＝就……而言；不是“相反地”。",
+    ctx: "D 段：in terms of excess temperature。"
+  },
+  "denote": {
+    ipa: "/dɪˈnəʊt/",
+    en: "to mean or represent",
+    ex: "peaks denoting very hot years＝表示酷热年份的峰值",
+    root: "denotation n.；denote vs. donate",
+    hook: "de- + note（标记）→ 标出意思",
+    note: "denote＝表示/指代；donate＝捐赠。",
+    ctx: "D 段：the peaks on the graph denoting very hot years。"
+  },
+  "remotely": {
+    ipa: "/rɪˈməʊtli/",
+    en: "at all; slightly; from a distance",
+    ex: "nothing remotely like 2003＝完全不像 2003；work remotely＝远程工作",
+    root: "remote adj.；remoteness n.",
+    hook: "remote（遥远）→ remotely；否定句中＝丝毫",
+    note: "nothing remotely like＝完全不像；remotely 在否定/比较中常表“丝毫”。",
+    ctx: "D 段：there has been nothing remotely like 2003。"
+  },
+  "sense": {
+    ipa: "/sens/",
+    en: "meaning; feeling; good judgement",
+    ex: "in a statistical sense＝在统计意义上；the five senses＝五种感官；common sense＝常识",
+    root: "sensory adj.；sensible adj.；sensitive adj.",
+    hook: "sense 既“意义”，也“感觉/判断力”",
+    note: "sense 多义：意义/角度；感觉/感官；判断力/常识；感受/意识。",
+    ctx: "E 段：very unusual in a statistical sense。"
+  },
+  "distribution": {
+    ipa: "/ˌdɪstrɪˈbjuːʃən/",
+    en: "the way something is spread or shared",
+    ex: "normal statistical distribution＝正态统计分布；income distribution＝收入分配",
+    root: "distribute v.；distributor n.",
+    hook: "distribute → distribution",
+    note: "本文 statistical distribution＝统计分布；不是“分发”这个动作。",
+    ctx: "E 段：If this series had a normal statistical distribution...。"
+  },
+  "return period": {
+    ipa: "/rɪˈtɜːn ˌpɪəriəd/",
+    en: "the average time between repeated events",
+    ex: "a 100-year return period＝百年一遇的重现期",
+    root: "return v.；period n.",
+    hook: "事件“回来”的时间间隔",
+    note: "return period＝重现期；不是 look-back period（回溯期）或“返回期限”。",
+    ctx: "E 段：The return period ... one in a thousand years。"
+  },
+  "recur": {
+    ipa: "/rɪˈkɜːr/",
+    en: "to happen again",
+    ex: "events that recur＝反复发生的事件",
+    root: "recurrence n.；recurrent adj.；recurring adj.",
+    hook: "re-（再）+ cur（跑）→ 再次发生",
+    note: "recur＝再次发生；不要漏掉 re- 表达的“再次”。",
+    ctx: "E 段：how often it could be expected to recur。"
+  },
+  "iconic": {
+    ipa: "/aɪˈkɒnɪk/",
+    en: "representing something in a recognizable or celebrated way",
+    ex: "an iconic image＝标志性影像；an iconic landmark＝标志性地标",
+    root: "icon n.；iconically adv.",
+    hook: "icon 图标/偶像 → iconic 标志性的",
+    note: "iconic＝标志性的/有代表性的；不是 core/central（核心的）。",
+    ctx: "本文未直接出现；P2 词汇复习词表按通用义掌握。"
+  },
+  "likely": {
+    ipa: "/ˈlaɪkli/",
+    en: "probable; probably",
+    ex: "is likely to be due to...＝很可能是……；most likely＝很可能",
+    root: "like v./prep. + -ly；likelihood n.",
+    hook: "like（像）→ likely（很可能）",
+    note: "likely 常作形容词：be likely to do；作副词多见于 most likely。",
+    ctx: "E 段：the final degree ... is likely to be due to global warming。"
   }
 };

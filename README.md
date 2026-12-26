@@ -93,7 +93,7 @@ python tools/serve.py
 
 ## 沉淀词选择题
 
-`sediment-quiz.html` 是 114 个长期沉淀词的选择题练习；每轮默认随机 20 题，选项随机、即时判断、可重做错题。答完后显示知识卡（音标、词意、英文解释、例句、词根/词族、记忆钩子、辨析），并可选择“斩”（移出本机沉淀库）或“星”（不确定，再记一笔）。斩/星保存在本机浏览器，支持下载记录。题库在 `assets/sediment-data.js`，知识卡在 `assets/sediment-details.js`，交互在 `assets/quiz.js`。
+`sediment-quiz.html` 是 141 个长期沉淀词的选择题练习（旧 114 + The 2003 Heatwave 新增 27）；每轮默认随机 20 题，选项随机、即时判断、可重做错题。答完后显示知识卡（音标、词意、英文解释、例句、词根/词族、记忆钩子、辨析、本文语境），并可选择“斩”（移出本机沉淀库）或“星”（不确定，再记一笔）。斩/星保存在本机浏览器，支持下载记录。题库在 `assets/sediment-data.js`，知识卡在 `assets/sediment-details.js`，交互在 `assets/quiz.js`。
 
 ## 易混词对比
 

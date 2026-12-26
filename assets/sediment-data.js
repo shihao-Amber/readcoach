@@ -1,5 +1,5 @@
 /* ReadCoach · 沉淀词选择题题库
- * 来源：learning/VOCAB_REVIEW.md（114 个长期沉淀词）
+ * 来源：learning/VOCAB_REVIEW.md（141 个长期沉淀词：旧 114 + The 2003 Heatwave 新增 27）
  * 每个条目：w = 英文词/短语；m = 本篇语境中的中文意思；src = 出处。
  * syn 是近义/同义分组，用于避免同一题的干扰项出现两个都说得通的答案。
  */
@@ -120,5 +120,34 @@ window.SEDIMENT_WORDS = [
   { w: "magnetic properties", m: "磁性质；磁性", src: "William Gilbert and Magnetism" },
   { w: "nothing more than", m: "不过是；仅仅是", src: "William Gilbert and Magnetism" },
   { w: "King James", m: "詹姆斯国王；詹姆士一世", src: "William Gilbert and Magnetism" },
-  { w: "conduct", m: "进行；实施", src: "William Gilbert and Magnetism" }
+  { w: "conduct", m: "进行；实施", src: "William Gilbert and Magnetism" },
+
+  /* The 2003 Heatwave */
+  { w: "unmistakably", m: "明显地；无可置疑地", src: "The 2003 Heatwave" },
+  { w: "make itself felt", m: "显现出来；产生影响", src: "The 2003 Heatwave" },
+  { w: "record high", m: "历史最高纪录", src: "The 2003 Heatwave" },
+  { w: "trickle", m: "细流；涓涓细流", src: "The 2003 Heatwave" },
+  { w: "continuous", m: "连续的；持续的", src: "The 2003 Heatwave" },
+  { w: "just how", m: "究竟多么；到底如何", src: "The 2003 Heatwave" },
+  { w: "rectangular block", m: "长方形区块", src: "The 2003 Heatwave" },
+  { w: "long-term norm", m: "长期平均；长期常态", src: "The 2003 Heatwave" },
+  { w: "enormous", m: "巨大的；极大的", src: "The 2003 Heatwave" },
+  { w: "realise", m: "意识到；认识到；实现", src: "The 2003 Heatwave" },
+  { w: "variability", m: "变率；可变性", src: "The 2003 Heatwave" },
+  { w: "attribute", m: "把……归因于", src: "The 2003 Heatwave" },
+  { w: "meteorologist", m: "气象学家", src: "The 2003 Heatwave" },
+  { w: "consistent", m: "一致的；相符的；连贯的", src: "The 2003 Heatwave" },
+  { w: "reliable", m: "可靠的；可信的", src: "The 2003 Heatwave" },
+  { w: "departure", m: "偏离；背离", src: "The 2003 Heatwave" },
+  { w: "anomaly", m: "异常；反常现象", src: "The 2003 Heatwave" },
+  { w: "plot", m: "绘制；标绘；情节", src: "The 2003 Heatwave" },
+  { w: "in terms of", m: "就……而言；在……方面", src: "The 2003 Heatwave" },
+  { w: "denote", m: "表示；指代；意味着", src: "The 2003 Heatwave" },
+  { w: "remotely", m: "丝毫；远程地", src: "The 2003 Heatwave" },
+  { w: "sense", m: "意义；角度；感觉；判断力", src: "The 2003 Heatwave" },
+  { w: "distribution", m: "分布；分配；分发", src: "The 2003 Heatwave" },
+  { w: "return period", m: "重现期", src: "The 2003 Heatwave" },
+  { w: "recur", m: "再次发生；反复出现", src: "The 2003 Heatwave" },
+  { w: "iconic", m: "标志性的；有代表性的", src: "The 2003 Heatwave" },
+  { w: "likely", m: "可能的；很可能", src: "The 2003 Heatwave" }
 ];

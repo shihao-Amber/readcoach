@@ -48,7 +48,8 @@
     ex: $("quiz-k-ex"),
     root: $("quiz-k-root"),
     hook: $("quiz-k-hook"),
-    note: $("quiz-k-note")
+    note: $("quiz-k-note"),
+    ctx: $("quiz-k-ctx")
   };
 
   var round = null;
@@ -156,7 +157,7 @@
 
   function renderKnowledge(item) {
     var d = DETAILS[item.w] || {};
-    var fields = ["ipa", "en", "ex", "root", "hook", "note"];
+    var fields = ["ipa", "en", "ex", "root", "hook", "note", "ctx"];
     fields.forEach(function (field) {
       if (kEls[field]) kEls[field].textContent = d[field] || "—";
     });
