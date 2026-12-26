@@ -5,9 +5,9 @@
 - 当前篇目：9分达人 1 · Test 1 · Passage 2《The 2003 Heatwave》
 - 材料：`learning/_source/9FD1_T1P2_The_2003_Heatwave.md`
 - 网页：`passages/the-2003-heatwave.html`
-- 当前阶段：全篇 24 组精读 + 整篇结构复盘完成；词汇复习进行中（已完成复习轮次 1–5）；题目 14–26 下次做
-- 位置：等用户回答 P2 词汇复习原第 8–9 组合并轮次（8 项）：baseline、departure、norm、anomaly、plot、half a dozen、in terms of、denote
-- 等待用户：原第 8–9 组合并轮次 8 个高价值词项的中文意思（不会就写问号，不查词）
+- 当前阶段：全篇 24 组精读 + 整篇结构复盘完成；词汇复习进行中（已完成复习轮次 1–6）；题目 14–26 下次做
+- 位置：P2 词汇复习原第 8–9 组合并轮次已完成；下一轮继续原第 10–11 组按高价值词项合并
+- 等待用户：下一轮词汇复习题（5–8 项），按顺序英译中；不会就写问号，不查词
 - 词卡格式：恢复旧版六字段分列展开（正确意思 / 简单英文 / 例句或搭配 / 词根、衍生、词族 / 记忆钩子 / 必要辨析），不要压成一行；参照 `assets/sediment-details.js` 的固定格式
 - 翻译反馈顺序：收到用户翻译后，先给标准翻译，再给纠偏、词卡，最后给下一组（2026-12-24 用户明确要求）
 - 方括号规则（2026-12-26 修订）：`[word]` 表示该词读音和/或词义不确定；必须同时给出 IPA 音标与准确中文释义，并记入发音专项；若词义也不确定，按规则加 ⭐/进入长期沉淀。不得只记录发音而省略词义。每次上下文压缩前后先重读 AGENTS.md 与 STATE.md
@@ -17,13 +17,13 @@
 - 学习问答库：`learning/QUESTIONS.md`（Q1–Q8，含 80% 单词读不懂长句、标准翻译顺序、结构复盘、学习日志、压缩上下文等）；跨项目问答在工作区 `.agents/QUESTIONS.md`。
 - 学习日志：每篇完成后写入 `learning/logs/<slug>.md` 并更新 `learning/LOGS.md`；模板 `learning/logs/_TEMPLATE.md`。内容含全文入口、精读、题目、错因、同义替换、核心词汇、易混/发音、每段概括、写作登记和下一步。The 2003 Heatwave 已建「阅读+结构复盘」版，题目与判分待补。
 - 上一篇：William Gilbert 精读与词汇复习完成；题目 1–13 用户要求下次做（未做）
-- 单词复习：`learning/VOCAB_REVIEW.md`（The 2003 Heatwave 词汇复习进行中；当前新增 ⭐ 15 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable；长期沉淀清单已同步记录；William Gilbert 原有沉淀词继续保留）
+- 单词复习：`learning/VOCAB_REVIEW.md`（The 2003 Heatwave 词汇复习进行中；当前新增 ⭐ 20 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable、departure、anomaly、plot、in terms of、denote；长期沉淀清单已同步记录；William Gilbert 原有沉淀词继续保留）
 - 复习网页：`sediment-quiz.html`（114 个沉淀词，随机选择题；默认每轮 20 题；答后知识卡；可重做错题；斩/星记在本机浏览器并可下载）
-- 下一步：先做 P2 词汇复习原第 8–9 组合并轮次（baseline、departure、norm、anomaly、plot、half a dozen、in terms of、denote）；之后继续按 5–8 个高价值词项合并相邻短组；题目 14–26 仍留到下次
+- 下一步：继续 P2 词汇复习原第 10–11 组，按 5–8 个高价值词项合并；词汇复习完成后做题目 14–26
 - 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London、was、election、president、royal、society、pole、Columbus、Odyssey、approach、because、proposal、method、used、pure、scientific、knowledge、magneto、experimentation、authoritative、philosophy、physician、execute、°C、southern、from、Italy、Norwich、records、data、context、excess、realise、considered、directly、director、climate、variability、meteorologist、area、anomaly、similar、statistical、iconic、admired、the United Nations、unprecedented、resort、dramatic、mercury、Fahrenheit、minimum、mortality、morality、doubt、recorded、occurred、European、decade、colleagues、either、executive、flood、revolutionise、repercussion、land、archive、advance；等用户安排专门时间）
 - 易混词对：`learning/CONFUSION_PAIRS.md`（conduct↔produce；genius↔genuine↔ingenious↔ingenuous；coin↔coincide；garlic↔onion；metal↔material↔gold；charge↔energy；pole↔polarity；method↔theory；deductive↔deceptive↔misleading；prior↔primary；possess↔produce；royal↔loyal；medicine↔pharmacy；college↔university；speculate↔predict；seafaring↔sea power；demonstrate↔reveal；object↔objective；positive/negative↔anode/cathode；astronomical↔cosmological；point north↔point out；analogy↔catalogue；in that↔therefore；foundation↔discovery；work↔works；conduct↔execute；electricity↔electric power；ancient↔ancients；chemistry↔chemist；iron↔steel；nothing more than↔no more than；property（性质）↔property（财产）；mineral/minor/minority；knight/night/knighted/lord/ended；magnetic potential↔magnetic properties）
 - 路线图：Test 1 P2《The 2003 Heatwave》进行中（#2）；William Gilbert 题目 1–13 待补（#21）
-- 上次更新：2026-12-25
+- 上次更新：2026-12-26
 
 ## 本题精读进度
 
@@ -34,7 +34,7 @@
 - E 段：第 13–18 组已完成
 - F 段：第 19–23 组已完成
 - G 段：第 24–26 组已完成；全篇精读完成
-- 本篇词汇复习：全部完成，⭐ 清空；题目 1–13 未开始
+- 本篇词汇复习：进行中；当前新增 ⭐ 20 项；题目 14–26 未开始
 - 题目 1–13：未开始
 - 篇末写作：统一延后；本篇读完后登记 `WRITING_PENDING.md`
 
@@ -60,3 +60,11 @@
 - 本轮新增 ⭐：meteorologist、consistent、reliable。累计本篇新增 15 项。
 - 用户同时询问知识卡英文释义中的 aware、capacity、differ、diversity：aware＝意识到/知道的；capacity＝能力/容量；differ＝不同、有差异；diversity＝多样性。
 - 下一轮：原第 8–9 组合并，8 项 baseline、departure、norm、anomaly、plot、half a dozen、in terms of、denote。
+
+
+## The 2003 Heatwave 词汇复习轮次 6（2026-12-26）
+- 原第 8–9 组合并，共 8 项。用户原答：baseline＝基准线；departure＝离开；norm＝正常；anomaly＝反常地；plot＝问号/未答；half a dozen＝六个；in terms of＝相反地；denote＝捐献、贡献。
+- 判定：baseline＝基准线，通过；departure＝离开，本文语境需准确理解为“偏离（常态/基准）”，加 ⭐ 并进入长期沉淀；norm＝正常，核心概念正确，通过，语境中更自然译为“常态/正常水平”；anomaly＝反常地，词性不对，anomaly 是名词“异常/反常现象”，加 ⭐ 并进入长期沉淀；plot＝未答，加 ⭐ 并进入长期沉淀，本文指绘制/图示数据或图表；half a dozen＝六个，通过；in terms of＝相反地，错误，应为“就……而言/从……角度”，加 ⭐ 并进入长期沉淀；denote＝捐献、贡献，错误，意为“表示/指代/意味着”，加 ⭐ 并进入长期沉淀。
+- 本轮新增 ⭐ / 长期沉淀：departure、anomaly、plot、in terms of、denote。当前本篇累计新增 ⭐ 20 项。
+- 本轮没有摘星。下一轮按 5–8 个高价值词项继续合并原第 10–11 组；题目 14–26 仍待做。
+- 用户反馈：收到中文释义后应直接按顺序核对，不要拖延或把简单判定复杂化；先快速给判定与必要词卡，GitHub 同步在反馈后批量完成，不应拖慢当轮答复。
