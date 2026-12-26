@@ -25,6 +25,8 @@
 | ⭐ plot /plɑːt/ (v./n.) | v. 绘制（数据/图表）；n. 图表、曲线图；也可指情节。EN: to mark or show information on a graph. | IPA：/plɑːt/；EX：plot the temperature data on a graph（把温度数据绘制成图）；ROOT：plotter（绘图设备/绘图者）；HOOK：把数据点标到图上；NOTE：本文数据语境中不是“阴谋”或“情节”，而是绘制/图示数据。 |
 | ⭐ in terms of /ɪn ˈtɜːrmz əv/ | 就……而言；从……角度；以……来衡量。EN: when considering something in a particular way. | IPA：/ɪn ˈtɜːrmz əv/；EX：in terms of temperature（就温度而言）；in terms of cost（从成本角度）；ROOT：term、terms；HOOK：先限定“用什么标准/角度来谈”；NOTE：不是“相反地”；“相反地”是 conversely / on the contrary。 |
 | ⭐ denote /dɪˈnoʊt/ | 表示；指代；意味着（作为符号或标记）。EN: to be a sign or symbol of something. | IPA：/dɪˈnoʊt/；EX：The red line denotes the long-term average.（红线表示长期平均值。）; ROOT：denotation、denotative；HOOK：符号或标记“代表”某个意思；NOTE：不是 donate（捐赠）；denote＝表示/指代，donate＝捐赠。 |
+| ⭐ remotely /rɪˈmoʊtli/ | 本文短语中表示“丝毫、完全”（用于加强否定）；一般也可表示“远程地、遥远地”。EN: by even a small amount; or from a distance. | IPA：/rɪˈmoʊtli/；EX：not remotely interested（丝毫不感兴趣）；ROOT：remote（遥远的）、remoteness（遥远）；HOOK：放进否定句，意思常变成“连一点点都不”；NOTE：本文 nothing remotely like... 中不是“偏僻地”，而是加强否定比较。 |
+| ⭐ sense /sens/ | 意义；含义；感觉；判断力；感官。本文 in a statistical sense＝从统计学意义上说；in a sense＝从某种意义上说。EN: a meaning, feeling, or way of understanding something. | IPA：/sens/；EX：in a statistical sense（从统计学意义上）；make sense（有道理、讲得通）；ROOT：sensible（明智的/合理的）、sensitivity（敏感性）；HOOK：问“这句话在什么 sense 下成立？”就是问它在什么意义/角度上成立；NOTE：sense 不只表示身体感觉，也常表示“意义、含义、理解”；本文两个位置都应理解为“意义”。 |
 | ⭐ enormous /ɪˈnɔːrməs/ | 巨大的；极大的。EN: very large in size, amount, or degree. | EX: an enormous difference（巨大的差异）；ROOT: enormousness；HOOK: 超出通常尺度的大；NOTE: enormous 强调规模/程度巨大，不只是“多”。 |
 | ⭐ realise /ˈrɪəlaɪz/ | 意识到；认识到；也可表示实现。EN: to become aware of something or understand it clearly. | EX: realise the importance of context（意识到语境的重要性）；realise a dream（实现梦想）；ROOT: real, reality, realization；HOOK: 从“真实”到“认识到真实”；NOTE: 本文 C 段是“意识到它巨大”，不是“实现”。 |
 | ⭐ variability /ˌveriəˈbɪləti/ | 可变性；变异性；变化幅度。EN: the tendency or capacity to change or differ. | EX: natural climate variability（自然气候变率）；ROOT: vary, variable, variation, various；HOOK: variable（会变化的）+ -ity（性质）→ 可变性；NOTE: diversity 是多样性，variability 强调变化/波动，不是种类丰富。 |
@@ -371,3 +373,7 @@ knighted
 | 22 | out of all proportion to、way beyond、enormously、exceptional |
 | 23 | range、diversity、impact、extreme |
 | 24 | leave its mark、as to、much as、flood、revolutionise、repercussion |
+
+
+**The 2003 Heatwave 轮次 7 新增沉淀（2026-12-26）：**
+remotely、sense
