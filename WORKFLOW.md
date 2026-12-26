@@ -34,3 +34,9 @@
 使用 Python 3.10+ 标准库。先运行 python -B tools/check.py，复核历史链接警告、标题层级、表格渲染、词卡内容、答案隔离和隐私。逐项 git add，核对 git status --short 和 git diff --cached，确保没有遗漏或夹带未暂存工作。运行 python -B tools/check.py --base origin/main 和 git diff --cached --check。提交后用同一基线复验，普通推送并从 GitHub 核实报告。无写权时明确标为待同步。
 
 检查器针对本仓库的 Markdown 子集，检查相对链接、围栏、归档属性、重复正文与回合、七字段顺序、当前状态、题号、旧篇网页组界和新篇档案。--base 另外要求新报告并保护既有回答。不能代替 OCR 校对、语义审查、完整 YAML 解析或 Obsidian 客户端实测。
+
+## 第一册本地扫描练习
+
+原件与整书转录仅保存在本地，不要提交整本教材、OCR 文本、逐篇扫描、答案包或临时文件。标准扫描版 229 页，页码从封面起算。需要 Python 3.10+ 与 pypdf（本次为 7.4.1）。将自己的原件放在 library/reading-1.pdf，运行 python -B tools/split_book.py。脚本核对文件摘要，只拆分已核实的版本，目标为 inbox/ReadCoach-1/scans/，遇重名拒绝覆盖。它仅生成练习 PDF，不执行 OCR。其他版本必须先复核页码。
+
+本机另有 inbox/ReadCoach-1/index.html 与 开始学习.md。新对话只附单篇 scans/ 原卷及 chat/ 学习稿。不要给教学 Agent 整书或 private/。附录三篇未附书内答案。首次激活 OCR 草稿前，Codex 应逐页核对原句与组界，尤其是表格、连字符、填空和字数限制。未获公开发布许可的材料仅在本地备料，线上工程报告使用编号和验证统计。自有或已获授权的材料再按上方新文章流程入库。
