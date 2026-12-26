@@ -5,8 +5,8 @@
 - 当前篇目：9分达人 1 · Test 1 · Passage 2《The 2003 Heatwave》
 - 材料：`learning/_source/9FD1_T1P2_The_2003_Heatwave.md`
 - 网页：`passages/the-2003-heatwave.html`
-- 当前阶段：全篇 24 组精读 + 整篇结构复盘完成；词汇复习进行中（已完成复习轮次 1–6）；题目 14–26 下次做
-- 位置：P2 词汇复习原第 8–9 组合并轮次已完成；下一轮继续原第 10–11 组按高价值词项合并
+- 当前阶段：全篇 24 组精读 + 整篇结构复盘完成；词汇复习进行中（已完成复习轮次 1–7）；题目 14–26 下次做
+- 位置：P2 词汇复习原第 10–11 组合并轮次已完成；下一轮继续原第 12 组及相邻高价值词项
 - 等待用户：下一轮词汇复习题（5–8 项），按顺序英译中；不会就写问号，不查词
 - 词卡格式：恢复旧版六字段分列展开（正确意思 / 简单英文 / 例句或搭配 / 词根、衍生、词族 / 记忆钩子 / 必要辨析），不要压成一行；参照 `assets/sediment-details.js` 的固定格式
 - 翻译反馈顺序：收到用户翻译后，先给标准翻译，再给纠偏、词卡，最后给下一组（2026-12-24 用户明确要求）
@@ -17,9 +17,9 @@
 - 学习问答库：`learning/QUESTIONS.md`（Q1–Q8，含 80% 单词读不懂长句、标准翻译顺序、结构复盘、学习日志、压缩上下文等）；跨项目问答在工作区 `.agents/QUESTIONS.md`。
 - 学习日志：每篇完成后写入 `learning/logs/<slug>.md` 并更新 `learning/LOGS.md`；模板 `learning/logs/_TEMPLATE.md`。内容含全文入口、精读、题目、错因、同义替换、核心词汇、易混/发音、每段概括、写作登记和下一步。The 2003 Heatwave 已建「阅读+结构复盘」版，题目与判分待补。
 - 上一篇：William Gilbert 精读与词汇复习完成；题目 1–13 用户要求下次做（未做）
-- 单词复习：`learning/VOCAB_REVIEW.md`（The 2003 Heatwave 词汇复习进行中；当前新增 ⭐ 20 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable、departure、anomaly、plot、in terms of、denote；长期沉淀清单已同步记录；William Gilbert 原有沉淀词继续保留）
+- 单词复习：`learning/VOCAB_REVIEW.md`（The 2003 Heatwave 词汇复习进行中；当前新增 ⭐ 22 项：unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable、departure、anomaly、plot、in terms of、denote、remotely、sense；长期沉淀清单已同步记录；William Gilbert 原有沉淀词继续保留）
 - 复习网页：`sediment-quiz.html`（114 个沉淀词，随机选择题；默认每轮 20 题；答后知识卡；可重做错题；斩/星记在本机浏览器并可下载）
-- 下一步：继续 P2 词汇复习原第 10–11 组，按 5–8 个高价值词项合并；词汇复习完成后做题目 14–26
+- 下一步：继续 P2 词汇复习原第 12 组及相邻高价值词项，按 5–8 个高价值词项合并；词汇复习完成后做题目 14–26
 - 发音专项：`learning/PRONUNCIATION_REVIEW.md`（待复习：continent、and、eventually、London、was、election、president、royal、society、pole、Columbus、Odyssey、approach、because、proposal、method、used、pure、scientific、knowledge、magneto、experimentation、authoritative、philosophy、physician、execute、°C、southern、from、Italy、Norwich、records、data、context、excess、realise、considered、directly、director、climate、variability、meteorologist、area、anomaly、similar、statistical、iconic、admired、the United Nations、unprecedented、resort、dramatic、mercury、Fahrenheit、minimum、mortality、morality、doubt、recorded、occurred、European、decade、colleagues、either、executive、flood、revolutionise、repercussion、land、archive、advance；等用户安排专门时间）
 - 易混词对：`learning/CONFUSION_PAIRS.md`（conduct↔produce；genius↔genuine↔ingenious↔ingenuous；coin↔coincide；garlic↔onion；metal↔material↔gold；charge↔energy；pole↔polarity；method↔theory；deductive↔deceptive↔misleading；prior↔primary；possess↔produce；royal↔loyal；medicine↔pharmacy；college↔university；speculate↔predict；seafaring↔sea power；demonstrate↔reveal；object↔objective；positive/negative↔anode/cathode；astronomical↔cosmological；point north↔point out；analogy↔catalogue；in that↔therefore；foundation↔discovery；work↔works；conduct↔execute；electricity↔electric power；ancient↔ancients；chemistry↔chemist；iron↔steel；nothing more than↔no more than；property（性质）↔property（财产）；mineral/minor/minority；knight/night/knighted/lord/ended；magnetic potential↔magnetic properties）
 - 路线图：Test 1 P2《The 2003 Heatwave》进行中（#2）；William Gilbert 题目 1–13 待补（#21）
@@ -68,3 +68,10 @@
 - 本轮新增 ⭐ / 长期沉淀：departure、anomaly、plot、in terms of、denote。当前本篇累计新增 ⭐ 20 项。
 - 本轮没有摘星。下一轮按 5–8 个高价值词项继续合并原第 10–11 组；题目 14–26 仍待做。
 - 用户反馈：收到中文释义后应直接按顺序核对，不要拖延或把简单判定复杂化；先快速给判定与必要词卡，GitHub 同步在反馈后批量完成，不应拖慢当轮答复。
+
+
+## The 2003 Heatwave 词汇复习轮次 7（2026-12-26）
+- 原第 10–11 组合并，共 8 项。用户原答：remotely＝偏僻的、遥远的；nothing remotely like＝从未像这样过；nearly＝几乎；quite＝相当；The Independent＝独立报；statistical＝数据上的；sense＝感觉、方面；similar＝相似的。
+- 严格判定：remotely 加 ⭐，因为本文 nothing remotely like... 中 remotely 是加强否定，表示“丝毫/完全”，不是“偏僻地”；nothing remotely like＝从未有过任何与……相近的情况，用户整体意思正确，通过；nearly＝几乎，通过；quite＝相当/颇为，通过；The Independent＝《独立报》，通过；statistical＝统计上的，通过；sense 加 ⭐，本文 in a statistical sense / in a sense 都是“从……意义上说”，用户所答“感觉、方面”未覆盖本文核心义；similar＝相似的，通过。
+- 本轮通过 6 项，新增 ⭐ / 长期沉淀 2 项：remotely、sense；无摘星。本篇累计新增 ⭐ 22 项。
+- 下一轮继续原第 12 组及相邻高价值词项，目标 5–8 项；词汇复习完成后做题目 14–26。
