@@ -1,0 +1,17 @@
+# the-2003-heatwave
+
+## Answer key (原书)
+
+14 YES
+15 YES
+16 NO
+17 NOT GIVEN
+18 YES
+19 NOT GIVEN
+20 1976, 1995
+21 2000 floods
+22 1998 and 2002
+23 1990
+24 1856
+25 France
+26 D

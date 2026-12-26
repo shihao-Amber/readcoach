@@ -1,8 +1,8 @@
 # 9分达人阅读 1 · Test 1 · Passage 2 — The 2003 Heatwave
 
 - 来源：《9分达人雅思阅读真题还原及解析 1》王毅 编著，中国对外翻译出版公司，2011 年 1 月第 1 版
-- 题目页：书页 p5–p8（PDF 第 17–20 页）
-- 解析页：真题解析 Test 1 Passage 2（书页待核对）
+- 题目页：书页 p5–p8（PDF 第 18–21 页）
+- 解析页：真题解析 Test 1 Passage 2（书页 p106 起，PDF 第 118 页起）
 - 答案页：Answer Keys 书页 p194 起（PDF 第 206 页起）
 - 说明：原书为扫描件；以下英文据 Test 1 Passage 2 转录，原文无段落字母，下文 A–J 为教练编号。
 
@@ -39,12 +39,12 @@
 18 There were milder winters rather than hotter summers before 2003.
 19 Governments are building new high-altitude ski resorts.
 
-### Questions 20–21 (NO MORE THAN TWO WORDS AND/OR NUMBERS)
+### Questions 20–21 (NO MORE THAN TWO WORDS)
 
 20 What are the other two hottest years in Britain besides 2003?
 21 What will also influence government policies in the future like the hot summer in 2003?
 
-### Questions 22–25 (NO MORE THAN THREE WORDS)
+### Questions 22–25 (NO MORE THAN TWO WORDS)
 
 22 The other two hottest years around the globe were .................... .
 23 The ten hottest years on record all come after the year .................... .
@@ -58,19 +58,3 @@ A Global Warming
 B What Caused Global Warming
 C The Effects of Global Warming
 D That Hot Year in Europe
-
-## Answer key (原书)
-
-14 YES
-15 YES
-16 NO
-17 NOT GIVEN
-18 YES
-19 NOT GIVEN
-20 1976, 1995
-21 2000 floods
-22 1998 and 2002
-23 1990
-24 1856
-25 France
-26 D
