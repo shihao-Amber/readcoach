@@ -3,7 +3,7 @@
 > 规则：第一次没答上来/答错 → 一颗 ⭐；以后复习再错不追加，仍只留一颗；答对就摘星。下次复习先考带 ⭐ 的词。
 > 错词格式：单词 + 音标 + 正确意思；再给简单英文解释、词根/衍生词/词族、记忆钩子；必要处做简短辨析。不列“你原本接近的意思/缺了什么”复盘表。
 > How to spot a liar? 全篇复习完成（2026-12-20）；沉淀词标准：答错一次、答得风马牛不相及、或打了问号（含曾带 ⭐ 的词）都进入长期沉淀清单，⭐ 摘掉后仍保留，之后间隔抽考。
-> 2026-12-23：复习 William Gilbert 全篇词汇，第 25 组已评。原有沉淀词 114 个；2026-12-25 The 2003 Heatwave 复习新增沉淀 8 个，当前累计 129 个（其中本篇新增 15 个带 ⭐）。篇末写作统一延后。
+> 2026-12-23：复习 William Gilbert 全篇词汇，第 25 组已评。原有沉淀词 114 个；The 2003 Heatwave 词汇复习新增沉淀 27 个，当前累计约 141 个（本篇 27 个当前均带 ⭐）。篇末写作统一延后。
 
 ## ⭐ 待复习
 
@@ -31,41 +31,40 @@
 | ⭐ realise /ˈrɪəlaɪz/ | 意识到；认识到；也可表示实现。EN: to become aware of something or understand it clearly. | EX: realise the importance of context（意识到语境的重要性）；realise a dream（实现梦想）；ROOT: real, reality, realization；HOOK: 从“真实”到“认识到真实”；NOTE: 本文 C 段是“意识到它巨大”，不是“实现”。 |
 | ⭐ variability /ˌveriəˈbɪləti/ | 可变性；变异性；变化幅度。EN: the tendency or capacity to change or differ. | EX: natural climate variability（自然气候变率）；ROOT: vary, variable, variation, various；HOOK: variable（会变化的）+ -ity（性质）→ 可变性；NOTE: diversity 是多样性，variability 强调变化/波动，不是种类丰富。 |
 | ⭐ attribute /əˈtrɪbjuːt/ (v.) | attribute A to B：把 A 归因于 B；认为 A 是由 B 引起的。EN: to say that something is caused by or results from something. | EX: attribute the extreme heat to global warming（把极端高温归因于全球变暖）；ROOT: attribution, attributable, attribute (n. 属性/特征，重音不同)；HOOK: 把现象“归到”某个原因名下；NOTE: 本文是因果归因，不是“贡献”或单纯“归功于”。 |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 | ⭐ distribution /ˌdɪstrɪˈbjuːʃən/ | n. 分布；分配、分发。EN: the way something is spread or shared. | EX: statistical distribution（统计分布）；the distribution of resources（资源分配）；ROOT: distribute, distributor, distributable；HOOK: 看东西如何“分散/分派”到各处；NOTE: 本文 statistical distribution 是“统计分布”，不是动作“分发”。 |
 | ⭐ return period /rɪˈtɜːrn ˌpɪriəd/ | 重现期；某类事件预计再次发生的平均间隔。EN: the expected time between events of a certain size. | EX: a 100-year return period（百年一遇的重现期）；estimate the return period（估算重现期）；ROOT: return, recur, period；HOOK: 事件“回来”一次，通常要隔多久；NOTE: 不是回溯过去的时期，而是事件再次出现的间隔。 |
 | ⭐ recur /rɪˈkɜːr/ | 再次发生；反复出现。EN: to happen again, often more than once. | EX: the problem may recur（问题可能再次出现）；a recurring pattern（反复出现的模式）；ROOT: recurrence, recurrent；HOOK: re-（再次）+ cur（发生/运行的词根形式）→ 再来一次；NOTE: occur＝发生；recur＝再次发生/反复发生。 |
 | ⭐ iconic /aɪˈkɑːnɪk/ | 标志性的；具有代表性的；广为人知且能代表某个时代/文化的。EN: very famous and strongly connected with a person, place, or time. | EX: an iconic image（标志性影像）；an iconic building（地标性建筑）；ROOT: icon（象征、偶像、图标）；HOOK: iconic 就像一个时代的“图标”，一看到就能联想到它；NOTE: 不等于 core/central（核心的）；iconic 强调象征性和代表性。 |
 | ⭐ likely /ˈlaɪkli/ | adj. 很可能的；有希望发生的；be likely to do＝很可能做……。EN: probable or expected to happen. | EX: It is likely to rain.（很可能下雨。）; be likely to be caused by human activity（很可能由人类活动造成）；ROOT: likelihood（可能性）；HOOK: likely 描述一件事发生的概率高；NOTE: likely 通常是形容词；副词“可能地”是 probably，二者词性不同。 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 沉淀词（长期易错，不随 ⭐ 清除）
 
@@ -137,9 +136,15 @@ St. John's College＝圣约翰学院（College 是学院）；society 在 `Royal
 **轮次 6 新增沉淀（原第 8–9 组合并，2026-12-26）：**
 departure、anomaly、plot、in terms of、denote
 
-本篇复习截至轮次 6（原第 8–9 组合并），以下 15 项因首次回答语义不准确、不确定或未作答而进入长期沉淀；当前均带 ⭐：
+**轮次 7 新增沉淀（原第 10–11 组合并，2026-12-26）：**
+remotely、sense
 
-unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable、departure、anomaly、plot、in terms of、denote
+**轮次 8 新增沉淀（原第 12–13 组相邻词项，2026-12-26）：**
+distribution、return period、recur、iconic、likely
+
+本篇复习截至轮次 8，以下 27 项因首次回答语义不准确、不确定或未作答而进入长期沉淀；当前均带 ⭐：
+
+unmistakably、make itself felt、record high、trickle、continuous、just how、rectangular block、long-term norm、enormous、realise、variability、attribute、meteorologist、consistent、reliable、departure、anomaly、plot、in terms of、denote、remotely、sense、distribution、return period、recur、iconic、likely
 
 > 说明：⭐ 是当前复习队列状态；沉淀是长期记录。以后答对摘 ⭐，但这些词仍留在沉淀清单中。组别、用户原答与判定详见 `learning/logs/the-2003-heatwave.md`。
 
