@@ -176,6 +176,7 @@
       const next = match.index + match[0].length;
       if (!/[A-Z0-9"“'‘(\[]/.test(text.charAt(next))) continue;
       const before = text.slice(start, match.index + 1).trimEnd();
+      if (/\b[A-Z][a-z]+ [A-Z]\.$/.test(before) && /^[A-Z][a-z]/.test(text.slice(next))) continue;
       if (/\b(?:Mr|Mrs|Ms|Dr|Prof|St|Jr|Sr|vs|etc|e\.g|i\.e|No|Nos|Fig|U\.S)\.$/i.test(before)) continue;
       sentences.push(text.slice(start, next).trim());
       start = next;
