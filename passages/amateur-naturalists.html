@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amateur Naturalists · Test 1 Passage 3 · ReadCoach</title>
-<link rel="stylesheet" href="../assets/style.css?v=20261223">
+<link rel="stylesheet" href="../assets/style.css?v=20261227c">
 </head>
-<body>
+<body class="reader">
 
 <header class="site">
   <div class="inner">
-    <span class="brand"><a href="../index.html">ReadCoach</a></span>
+    <span class="brand"><a href="../index.html"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C9 3 5 3 2 4v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-3-1-7-1-10 2Zm0 0v14"/></svg>ReadCoach</a></span>
     <nav>
       <a href="../index.html">路线图</a>
       <a href="#passage">原文</a>
@@ -23,33 +23,40 @@
 
 <div class="wrap">
 
-  <h1>Amateur Naturalists</h1>
-  <p class="sub">9 分达人阅读 1 · Test 1 · Passage 3 · 生态与公民科学</p>
+  <div class="reader-intro" id="passage">
+    <p class="reader-kicker">Test 1 · Passage 3 · 生态与公民科学 · 31 组</p>
+    <h1 lang="en">Amateur Naturalists</h1>
+    <details class="reading-info">
+      <summary>题型与说明</summary>
+      <p class="sub">9 分达人阅读 1 · Test 1 · Passage 3 · 生态与公民科学</p>
+      <table>
+        <tbody>
+          <tr><th style="width:140px">阅读材料</th><td>导语与 A–H 八段 · 31 组 · 书页 9–13（PDF 22–26）</td></tr>
+          <tr><th>题型索引</th><td><a href="#q27">27–33 段落信息匹配</a> · <a href="#q34">34–36 句子填空</a> · <a href="#q37">37–40 四选一</a></td></tr>
+          <tr><th>答案来源</th><td>Answer Keys · Test 1 · Reading Passage 3 · 书页 194（PDF 206）</td></tr>
+          <tr><th>练习状态</th><td><span class="tag">精读中</span>导语 G01 待译 · 14 题 · 建议 20 分钟</td></tr>
+        </tbody>
+      </table>
 
-  <table>
-    <tbody>
-      <tr><th style="width:140px">阅读材料</th><td>导语与 A–H 八段 · 31 组 · 书页 9–13（PDF 22–26）</td></tr>
-      <tr><th>题型索引</th><td><a href="#q27">27–33 段落信息匹配</a> · <a href="#q34">34–36 句子填空</a> · <a href="#q37">37–40 四选一</a></td></tr>
-      <tr><th>答案来源</th><td>Answer Keys · Test 1 · Reading Passage 3 · 书页 194（PDF 206）</td></tr>
-      <tr><th>练习状态</th><td><span class="tag todo">已备料</span>尚未精读 · 14 题 · 建议 20 分钟</td></tr>
-    </tbody>
-  </table>
 
-  <h2 id="passage">原文</h2>
-  <p class="sub" lang="en">READING PASSAGE 3<br>You should spend about 20 minutes on Questions 27-40 which are based on Reading Passage 3 below.</p>
+      <p class="sub" lang="en">READING PASSAGE 3<br>You should spend about 20 minutes on Questions 27-40 which are based on Reading Passage 3 below.</p>
+    </details>
+  </div>
+
   <div class="speech-bar">
-    <button type="button" id="read-all">▶ 逐句朗读全文</button>
-    <button type="button" id="read-stop">■ 停止</button>
+    <button type="button" id="read-all">▶ 朗读全文</button>
+    <button type="button" id="read-stop">停止</button>
     <select id="voice-select" aria-label="朗读声音"></select>
     <select id="font-size-select" aria-label="字体大小">
       <option value="0.88">字号：小</option>
-      <option value="1" selected>字号：中</option>
+      <option value="1" selected>字号：舒适</option>
       <option value="1.15">字号：大</option>
       <option value="1.3">字号：特大</option>
+      <option value="1.5">字号：超大</option>
     </select>
-    <span class="speech-status" id="speech-status"></span>
+    <span class="speech-status" id="speech-status" role="status"></span>
   </div>
-  <p class="legend">句首角标数字 = 句组编号；点数字连读整组，点句子单独读那一句。</p>
+  <p class="legend">点组号听整组，点原句听单句。</p>
 
   <div class="passage" lang="en" data-audio-dir="../audio/natural/amateur-naturalists">
     <p class="para" id="p1"><span class="para-label">导语</span>
@@ -168,6 +175,6 @@
 <footer class="site">
   <div class="wrap">ReadCoach · GitHub Pages</div>
 </footer>
-<script src="../assets/speech.js?v=20261221" defer></script>
+<script src="../assets/speech.js?v=20261227b" defer></script>
 </body>
 </html>
