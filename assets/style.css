@@ -12,7 +12,8 @@
   --radius: 10px;
   --serif: Georgia, "Times New Roman", "Songti SC", serif;
   --sans: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
-  --reading-base: 20px;
+  --reading-base: 1.625rem;
+  --question-base: 1.375rem;
   --reading-scale: 1;
 }
 
@@ -70,26 +71,23 @@ tbody tr:hover { background: #fffdf8; }
 td.num, th.num { width: 44px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 
 /* 原文 */
-.passage { font-family: var(--serif); font-size: calc(var(--reading-base) * var(--reading-scale)); line-height: 1.85; }
-.passage .para { margin: 0 0 24px; position: relative; padding-left: 60px; }
+.passage { font-family: var(--serif); font-size: calc(var(--reading-base) * var(--reading-scale)); line-height: 1.65; overflow-wrap: anywhere; }
+.passage .para { margin: 0 0 24px; position: relative; padding-left: 44px; }
 .para-label {
   font-family: var(--sans);
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--accent);
   letter-spacing: .08em;
   display: block;
-  position: absolute;
-  left: 0;
-  top: .25em;
+  margin: 0 0 .5rem;
+  line-height: 1.4;
 }
 .passage .sg {
   display: block;
   position: relative;
-  margin: 0 0 .4em;
-  text-align: justify;
-  text-justify: inter-word;
-  text-align-last: left;
+  margin: 0 0 .85em;
+  text-align: left;
   hyphens: auto;
   -webkit-hyphens: auto;
 }
@@ -101,10 +99,10 @@ td.num, th.num { width: 44px; color: var(--ink-soft); font-variant-numeric: tabu
   color: var(--accent);
   line-height: 1;
   position: absolute;
-  left: -2rem;
-  top: .3rem;
-  width: 1.4rem;
-  text-align: right;
+  left: -42px;
+  top: 0;
+  width: 36px;
+  text-align: center;
   vertical-align: baseline;
 }
 .legend { margin: -3px 0 16px; font-size: 14px; color: var(--ink-soft); }
@@ -116,7 +114,7 @@ td.num, th.num { width: 44px; color: var(--ink-soft); font-variant-numeric: tabu
   padding: 14px 18px;
   border-radius: 0 var(--radius) var(--radius) 0;
   margin: 0 0 18px;
-  font-size: calc(17px * var(--reading-scale));
+  font-size: calc(var(--question-base) * var(--reading-scale));
 }
 .group .g-title {
   font-family: var(--sans);
@@ -129,9 +127,13 @@ td.num, th.num { width: 44px; color: var(--ink-soft); font-variant-numeric: tabu
 }
 
 /* 题目 */
-.q { margin: 0 0 18px; font-size: calc(17px * var(--reading-scale)); }
+section#questions, section#questions :is(.sub, .note), h2#questions ~ :is(p, .sub, .note) {
+  font-size: calc(var(--question-base) * var(--reading-scale));
+  overflow-wrap: anywhere;
+}
+.q { overflow-wrap: anywhere; margin: 0 0 18px; font-size: calc(var(--question-base) * var(--reading-scale)); }
 .q .stem { margin: 0 0 6px; }
-.q .opts { list-style: none; margin: 0; padding: 0; font-size: calc(17px * var(--reading-scale)); color: var(--ink-soft); }
+.q .opts { list-style: none; margin: 0; padding: 0; font-size: calc(var(--question-base) * var(--reading-scale)); color: var(--ink-soft); }
 .q .opts li { padding: 1px 0 1px 24px; text-indent: -24px; }
 .q .letter { display: inline-block; width: 24px; text-indent: 0; font-weight: 600; color: var(--ink); }
 
@@ -264,10 +266,10 @@ code { font-family: Consolas, "SFMono-Regular", monospace; font-size: 15px; back
 
 /* 朗读 */
 .speech-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0 8px; }
-.speech-bar button { padding: 6px 12px; font-size: 14px; }
-.speech-bar select { max-width: 280px; font: inherit; font-size: 13px; color: var(--ink-soft); background: var(--paper-2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
+.speech-bar button { padding: 6px 12px; font-size: 16px; min-height: 44px; }
+.speech-bar select { max-width: 280px; min-height: 44px; font: inherit; font-size: 16px; color: var(--ink-soft); background: var(--paper-2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
 .speech-status { font-size: 13px; color: var(--ink-soft); }
-.gmark.gplay { border: 0; background: none; padding: 0; cursor: pointer; font-family: var(--sans); font-size: 12px; font-weight: 700; color: var(--accent); line-height: 1; }
+.gmark.gplay { border: 0; background: none; padding: 0; cursor: pointer; font-family: var(--sans); font-size: 16px; font-weight: 700; color: var(--accent); line-height: 1; min-height: 36px; }
 .gmark.gplay:hover { color: #1d4a3e; text-decoration: underline; }
 .passage .sg .snt { cursor: pointer; border-radius: 4px; transition: background .12s; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .passage .sg .snt:hover { background: #eef3ec; }
@@ -275,13 +277,14 @@ code { font-family: Consolas, "SFMono-Regular", monospace; font-size: 15px; back
 .passage .sg .snt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .sentence { margin: 0 0 6px; }
 .speak-btn { padding: 2px 9px; font-size: 12px; margin-right: 8px; vertical-align: 2px; border-radius: 999px; }
-.ipa { font-family: "Segoe UI", "Lucida Grande", "Doulos SIL", sans-serif; font-size: calc(16px * var(--reading-scale)); color: var(--ink-soft); margin: -2px 0 12px; word-break: break-word; }
+.ipa { font-family: "Segoe UI", "Lucida Grande", "Doulos SIL", sans-serif; font-size: calc(1.25rem * var(--reading-scale)); color: var(--ink-soft); margin: -2px 0 12px; word-break: break-word; }
 
 @media (max-width: 600px) {
   h1 { font-size: 25px; }
-  :root { --reading-base: 18.5px; }
-  .passage .para { padding-left: 52px; }
-  .gmark { left: -1.75rem; width: 1.2rem; }
+  :root { --reading-base: 1.4375rem; --question-base: 1.25rem; }
+  .passage .para { padding-left: 32px; }
+  .gmark { left: -36px; width: 32px; }
+  .speech-bar select { max-width: 100%; }
   header.site nav { margin-left: 0; }
   header.site nav a { margin: 0 12px 0 0; }
 }
