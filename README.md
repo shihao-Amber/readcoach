@@ -1,5 +1,7 @@
 # ReadCoach
 
+> 2027-01-01 起以 [Codex 文字学习](START-HERE.md) 为主，手机可用原 ChatGPT 窗口。听读暂停。以下网页与语音说明仅供日后恢复时参考。
+
 雅思阅读精读训练台。路线图教材：《9分达人雅思阅读真题还原及解析 1》（王毅 编著，中国对外翻译出版公司，2011）；本地资料库另含第 1–7 册扫描版。
 
 纯静态站，无构建步骤：`index.html` + `passages/*.html` + `assets/style.css`，可直接由 GitHub Pages 托管。教练规则（`AGENTS.md`）和学习进度（`learning/`）也在本仓库，换机器靠它们同步。
@@ -48,7 +50,7 @@ python tools/serve.py
 - 开工前：`git pull --rebase`，然后按 `AGENTS.md` 的顺序读 `learning/STATE.md` → `READING_PROGRESS.md` → `READING_ERRORS.md` → `PARAPHRASE.md`。
 - 收工后：更新 `learning/STATE.md`（写到「下一句该干什么」）和进度记录，`git add -A && git commit -m "..." && git push`。
 - 只在一边改同一文件；两边都改了就先 `git pull --rebase`，冲突在网页文件上时以最新一遍内容为准重生成。
-- 网页内容同步：新篇目加 `passages/xxx.html`，并在 `index.html` 的路线图改状态。
+- 仅恢复听读后同步网页：新篇目加 `passages/xxx.html`，并在 `index.html` 的路线图改状态。
 - `inbox/` 和 `library/` 默认不进版本库：练习笔记留在本机，原书 PDF 太大且有版权；另一台设备需要时单独放一份。
 
 ## 资料库（本地原书）
